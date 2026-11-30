@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25</title>
+<link>https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25</link>
+<guid isPermaLink="false">c9102bce3d8c2e6d34a2cbce15deba88760fbd1bb5baeb375821bc795274e9c7</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Sun, 29 Nov 2026 20:17:39 +0000</pubDate>
+<description>NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg?w=1618" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg?w=1618" medium="image"/>
+</item>
+<item>
 <title>Early humans collected strange stones 500,000 years ago. Scientists may know why</title>
 <link>https://www.sciencedaily.com/releases/2026/11/261128014244.htm</link>
 <guid isPermaLink="false">0d8ae52d968ee722a6e8e1e848b13ba65a955c99331477c98f2223353833d6fb</guid>
@@ -625,17 +636,6 @@
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/11/lrs00622.jpg?w=2048" medium="image"/>
 </item>
 <item>
-<title>NASA Eyes Crop Candidates for Future Menus</title>
-<link>https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus</link>
-<guid isPermaLink="false">2cdf27b08a75a07c39a97e09a76d6df31d77299ac5381f23a176211e49637df8</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 25 Nov 2026 17:53:42 +0000</pubDate>
-<description>As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving. Recent testing points to strawberries, […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/bps/space-crops/SpaceCrops_thanksgiving.jpg?w=1366&amp;h=618&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/bps/space-crops/SpaceCrops_thanksgiving.jpg?w=1366&amp;h=618&amp;fit=clip" medium="image"/>
-</item>
-<item>
 <title>Common sleep and anxiety drugs could be harming aging brains</title>
 <link>https://www.sciencedaily.com/releases/2026/11/261124055854.htm</link>
 <guid isPermaLink="false">a2bf285ae0eb5f9358a31e1b8c76321c974ec382e6494605ae170a34211811f2</guid>
@@ -969,13 +969,13 @@
 <description>Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03835-0 Awe, anxiety and opportunity: mathematics community shares mixed emotions following the solution of the field’s biggest unsolved problem.</description>
 </item>
 <item>
-<title>Just eight universities dominate Nobel and other top economics prizes</title>
+<title>Just eight universities dominate economics Nobel and other top prizes in the field</title>
 <link>https://www.nature.com/articles/d41586-026-03333-3</link>
 <guid isPermaLink="false">8b930910531fdb49f76b9e8101a099fa258896be9da883e06028e40571c77b1b</guid>
 <source>Nature News</source>
 <category>science</category>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03333-3 Economics is the outlier — top prizes in science, engineering and other social sciences go to researchers at a greater variety of institutions.</description>
+<description>Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03333-3 But economics is an outlier — top prizes in science, engineering and other social sciences go to researchers from a greater number of institutions.</description>
 </item>
 <item>
 <title>An enduring climatic burden from past peatland drainage</title>
