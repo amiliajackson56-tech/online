@@ -4,6 +4,28 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>NASA, Italy to Provide Update on Moon Base Plans</title>
+<link>https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans</link>
+<guid isPermaLink="false">19c03abc2b91a942fc9d551afd0b0800c8a383f5b4ebf7e18b0bcda35b61329e</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 04 Dec 2026 15:22:27 +0000</pubDate>
+<description>NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080" medium="image"/>
+</item>
+<item>
+<title>NASA Volunteers Tracked Artemis II, Could Help Future Missions</title>
+<link>https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions</link>
+<guid isPermaLink="false">a0710df519979b09ad5121399de91d48ad6a07528bbdf1d8a44f638d02c49c6d</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 04 Dec 2026 15:01:22 +0000</pubDate>
+<description>As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]</description>
+<enclosure url="https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&amp;h=1440&amp;fit=clip&amp;crop=faces%2Cfocalpoint" type="image/jpeg"/>
+<media:content url="https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&amp;h=1440&amp;fit=clip&amp;crop=faces%2Cfocalpoint" medium="image"/>
+</item>
+<item>
 <title>Scientists discover a hidden bone-building switch that could fight osteoporosis</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261202040430.htm</link>
 <guid isPermaLink="false">09deec568ebcd9595d6f8139fee763805cbe85ee1f4ee6a465d44b67f52c5fb8</guid>
@@ -71,6 +93,15 @@
 <description>New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training, while silencing it prevented further endurance gains.</description>
 </item>
 <item>
+<title>Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor</title>
+<link>https://www.nature.com/articles/s41586-026-11503-6</link>
+<guid isPermaLink="false">70701ddc3cf33f411e7d6cf0e386c256c28c138f6f49b6e5684e6144e3ad2d96</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 04 December 2026; doi:10.1038/s41586-026-11503-6 Author Correction: Delayed electron–hole recombination in a pseudo-direct semiconductor</description>
+</item>
+<item>
 <title>A rare runaway pulsar hurtles away from home</title>
 <link>https://www.nature.com/articles/d41586-026-03915-1</link>
 <guid isPermaLink="false">63b7243468fea63ebc837ad795f28bc5614b7e0888bf7dc07d291604865803a4</guid>
@@ -78,6 +109,42 @@
 <category>science</category>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03915-1 A supernova propelled the object at such a high speed that it escaped its stellar habitat — and earned the nickname Speedy.</description>
+</item>
+<item>
+<title>Why AI alone can’t end language inequality in science</title>
+<link>https://www.nature.com/articles/d41586-026-03959-3</link>
+<guid isPermaLink="false">03a0a092e1cb76eb2436d0282efc7acd6924dce96bca39c5ca207ce2e320f59e</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03959-3 Language support should be treated as shared scientific infrastructure, not a privilege available only to those who can afford it.</description>
+</item>
+<item>
+<title>What the world’s biggest AI research conference reveals about the future of the field</title>
+<link>https://www.nature.com/articles/d41586-026-02726-8</link>
+<guid isPermaLink="false">91f7b01e8563b0088ca157aeea998324e23cdfa7c109e7b513670c32a60d99ae</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.</description>
+</item>
+<item>
+<title>‘Academic locusts’ are swarming conference lunch tables. But are they listening to the lectures?</title>
+<link>https://www.nature.com/articles/d41586-026-03759-9</link>
+<guid isPermaLink="false">7e7a3caca35b0baa0256f78c3b9a2da42ef4acf0d21c3c8da5febd5da080d883</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03759-9 Sweet and savoury treats can help graduate students to feel at ease in what can be an intimidating environment, according to a Chinese social-media trend.</description>
+</item>
+<item>
+<title>The suns of Jupiter</title>
+<link>https://www.nature.com/articles/d41586-026-03526-w</link>
+<guid isPermaLink="false">2f197e787c88c87851ba8ed42969de0fd7a361b94b5afd2f9533f07439ed1ec7</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-03526-w Gas pressure.</description>
 </item>
 <item>
 <title>NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years</title>
@@ -107,8 +174,8 @@
 <category>science</category>
 <pubDate>Thu, 03 Dec 2026 19:27:00 +0000</pubDate>
 <description>When water is scarce, knowing exactly how it’s been used can make all the difference.</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=300&amp;h=300&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=300&amp;h=300&amp;fit=clip" medium="image"/>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300&amp;h=300&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300&amp;h=300&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>First Portion of NASA Hybrid Jet Engine Project Yields Successes</title>
@@ -227,17 +294,6 @@
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&amp;h=1024&amp;fit=clip" medium="image"/>
 </item>
 <item>
-<title>Curiosity Blog, Sols 5077-5083: Investigating the Layers</title>
-<link>https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers</link>
-<guid isPermaLink="false">239c060df9024e0b63c914faf6d3e6d6439858e7dc5b33fb9363e2e6d8aa8a3b</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Thu, 03 Dec 2026 07:12:31 +0000</pubDate>
-<description>Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree Mastcam panorama providing broader context of the buttes […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&amp;h=896&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&amp;h=896&amp;fit=clip" medium="image"/>
-</item>
-<item>
 <title>Popular brain-boosting supplement ingredient linked to shorter lifespan in men</title>
 <link>https://www.sciencedaily.com/releases/2026/11/261130220504.htm</link>
 <guid isPermaLink="false">2de6c7625d7f0d6f49f1830508c970152af27f29ecc3b2dd25070f0511ea550c</guid>
@@ -245,17 +301,6 @@
 <category>science</category>
 <pubDate>Thu, 03 Dec 2026 05:41:43 +0000</pubDate>
 <description>Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.</description>
-</item>
-<item>
-<title>APOD: 2026 December 3 – The Dragon’s Egg</title>
-<link>https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg</link>
-<guid isPermaLink="false">9945cafcd8f49eea3d22d29e510f5bb05f12f0ae4a97ad2d23c4ed75dd28fb5f</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Thu, 03 Dec 2026 05:05:00 +0000</pubDate>
-<description>APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Dragon’s […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>Heart stents may not prevent heart attacks or help patients live longer</title>
@@ -1131,15 +1176,6 @@
 <description>Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03887-2 The gap between computational prediction and how a molecule functions in a living system needs better measurement and reporting.</description>
 </item>
 <item>
-<title>Daily briefing: All about Anthropic’s code-breaking algorithm</title>
-<link>https://www.nature.com/articles/d41586-026-03927-x</link>
-<guid isPermaLink="false">4cc0ad54b93fdb3b4ed943c1a19ccebb15ca34b8bda0190207de8e44a2f38913</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03927-x An Anthropic algorithm could, in principle, break advanced encryption systems — but the Internet is safe for now. Plus, a beautiful deep-sea worm and how to choose the right mentor.</description>
-</item>
-<item>
 <title>One of the most widely used food additives may trigger gut inflammation</title>
 <link>https://www.sciencedaily.com/releases/2026/11/261128014312.htm</link>
 <guid isPermaLink="false">bf1e3bfd1954fd7f381cfc3793449b6b4d85aef2874aebe35d552b7e203904c2</guid>
@@ -1237,42 +1273,6 @@
 <category>science</category>
 <pubDate>Mon, 30 Nov 2026 00:19:07 +0000</pubDate>
 <description>A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could support cardiovascular health.</description>
-</item>
-<item>
-<title>Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition</title>
-<link>https://www.nature.com/articles/s41586-026-11468-6</link>
-<guid isPermaLink="false">0dfb0990b5db00a2c7435c8fa0d9ce077ee1813bd82bde32048b08a00e7537b3</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11468-6 Author Correction: A cell identity switch allows residual BCC to survive Hedgehog pathway inhibition</description>
-</item>
-<item>
-<title>Author Correction: Assembly of functionally integrated human forebrain spheroids</title>
-<link>https://www.nature.com/articles/s41586-026-11472-w</link>
-<guid isPermaLink="false">ac3de02d5a9464b6930ba4bdc7c1a37f92af2dc2d95effe3cee7a0c39952ec2c</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 30 November 2026; doi:10.1038/s41586-026-11472-w Author Correction: Assembly of functionally integrated human forebrain spheroids</description>
-</item>
-<item>
-<title>Biologists are learning to love quantum computers. Here’s why</title>
-<link>https://www.nature.com/articles/d41586-026-03882-7</link>
-<guid isPermaLink="false">1f2c0367c05e1147c41eae3fead69242f3aa840b8caecd2eea39dbb7f03cacfa</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03882-7 Quantum computing is starting to assist developments in the life sciences — and might even have found its killer application.</description>
-</item>
-<item>
-<title>How gaps in biology’s ‘infinite library’ inspired Frances Arnold’s winning work</title>
-<link>https://www.nature.com/articles/d41586-026-03883-6</link>
-<guid isPermaLink="false">d4bb20b9f8099f40cf2822979e20d8c3f412696a1df88ead26a8591e4f2e127a</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03883-6 An unconventional account of the Nobel-prizewinning chemist’s life and career shows how literary ideas have driven biological discovery.</description>
 </item>
 <item>
 <title>Early humans collected strange stones 500,000 years ago. Scientists may know why</title>
