@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2026 December 11 – Galaxies in the Furnace</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace</link>
+<guid isPermaLink="false">e3787d9835df589698123d85acca255910562652ef47856325373459a8f15dc1</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 11 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Galaxies in the […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=2000&amp;h=1320&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=2000&amp;h=1320&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>Twin Cyclones, Opposite Spin</title>
+<link>https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin</link>
+<guid isPermaLink="false">690ce209d6101ca9225a43d4f8f35f23301754f82c1a25264c550d7bd62d9603</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+<description>Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&amp;h=1600&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&amp;h=1600&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers</title>
+<link>https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers</link>
+<guid isPermaLink="false">6dad614cbd7844e7c2364f6e41c27acfd2a5926e168b577ee847040c3b873ef8</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Thu, 10 Dec 2026 22:55:00 +0000</pubDate>
+<description>After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And all of them saw their passion and […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=2048&amp;h=1152&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=2048&amp;h=1152&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>NASA’s Space Station Research Advances Future Moon, Mars Infrastructure</title>
 <link>https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure</link>
 <guid isPermaLink="false">2aa7ab82c91cdba3288e35e35e7eb9e12eaca1e67de8181f5d2ecdac1596cd0a</guid>
@@ -230,6 +263,15 @@
 <description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!</description>
 </item>
 <item>
+<title>AI researchers’ big fear: being responsible for a technology they do not control</title>
+<link>https://www.nature.com/articles/d41586-026-04063-2</link>
+<guid isPermaLink="false">95ea6f7c5e7b4204a486e353435b1ff112fec5e6cb272a4bbed281b0d2c14266</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04063-2 At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.</description>
+</item>
+<item>
 <title>Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers</title>
 <link>https://www.nature.com/articles/s41586-026-11471-x</link>
 <guid isPermaLink="false">db1cb3b6f9ccb453b9bdd065b04117b4c3c7cbf2495aca1769fc0670447689a8</guid>
@@ -237,6 +279,15 @@
 <category>science</category>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers</description>
+</item>
+<item>
+<title>Brains co-opted by cancer can unleash damage across the body</title>
+<link>https://www.nature.com/articles/d41586-026-04009-8</link>
+<guid isPermaLink="false">cc6da46700c0c8af76b66165d56b8e2bd94d4dad69e45cc9c26ef64307a35b2d</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04009-8 A single mutation sparks tumour–brain communication that helps cancer to grow.</description>
 </item>
 <item>
 <title>What the world’s fastest growing bacteria are teaching biologists about evolution</title>
@@ -286,39 +337,6 @@
 <description>NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Transportation Engineering Support (TENS) award […]</description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048" type="image/jpeg"/>
 <media:content url="https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048" medium="image"/>
-</item>
-<item>
-<title>NASA Upgrades Weather Models for Weeks, Months Ahead</title>
-<link>https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead</link>
-<guid isPermaLink="false">e27c4b2eaa88e216cd08b9c83331127b5d8cd9701b45868c2e169e170ee5fa30</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 20:41:16 +0000</pubDate>
-<description>NASA’s newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg?w=1920&amp;h=1080&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/esnt/Beyond%20the%20Weather%20Forecast_16x9%20(1).jpg?w=1920&amp;h=1080&amp;fit=clip" medium="image"/>
-</item>
-<item>
-<title>NASA Invites Media to Artemis III Short Stack Tanking Test</title>
-<link>https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test</link>
-<guid isPermaLink="false">88ecb859e6b01fd448c73a2bfdeaebc5333c4419997363b8fcf3dff2ce8c922d</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 19:47:42 +0000</pubDate>
-<description>Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April. The short stack consists of the core […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg?w=2048" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/shortstack.jpg?w=2048" medium="image"/>
-</item>
-<item>
-<title>NASA’s Chandra Confirms Record-Breaking Black Hole Pair</title>
-<link>https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair</link>
-<guid isPermaLink="false">83e56548e56db47df0e1d545ecbfaca3072c64396776c265563bfd92b661cbed</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 19:46:11 +0000</pubDate>
-<description>Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>One earthquake can trigger another thousands of miles away. Now we may know why</title>
@@ -1095,15 +1113,6 @@
 <description>Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-03618-7 One-quarter of a century’s worth of extinction-risk assessments reveal a growing threat to corals worldwide, redoubling the impetus to lower carbon dioxide levels.</description>
 </item>
 <item>
-<title>Author Correction: Estimation and mapping of the missing heritability of human phenotypes</title>
-<link>https://www.nature.com/articles/s41586-026-11508-1</link>
-<guid isPermaLink="false">0246e6c75f15db2186a9443114cbdc72283a8d7df4708e3583b8ba6ced394509</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11508-1 Author Correction: Estimation and mapping of the missing heritability of human phenotypes</description>
-</item>
-<item>
 <title>Ancient grain packed with iron reveals surprising gut health benefits</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261201200735.htm</link>
 <guid isPermaLink="false">34f3905ab8704c18d970e32df714b59c6dc1f63792f40e7afdb00ad2ec46269c</guid>
@@ -1174,15 +1183,6 @@
 <category>science</category>
 <pubDate>Mon, 07 Dec 2026 04:49:30 +0000</pubDate>
 <description>The weight-loss effects of ketogenic diets may depend on two overlooked factors: protein intake and genetics. Researchers discovered that an extremely low-protein keto diet triggered liver stress and inflammation in genetically susceptible mice, suppressing their appetite and causing weight loss. Surprisingly, a modest increase in protein content produced dramatically different results.</description>
-</item>
-<item>
-<title>Versatile antibody defangs two types of snake-venom toxins</title>
-<link>https://www.nature.com/articles/d41586-026-03901-7</link>
-<guid isPermaLink="false">b4b504b79f5a1ab30f27eba9567a8165d055ee3db761e0a02581b33ca06f9e1b</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03901-7 Immune molecule protects mice against lethal compounds made by some species of cobra and mamba.</description>
 </item>
 <item>
 <title>Tiny flaws in a strange metal unlock a century-old quantum mystery</title>

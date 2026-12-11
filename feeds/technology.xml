@@ -4,6 +4,967 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>After outcry, Chamberlain decides it doesn’t own your data</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property</link>
+<guid isPermaLink="false">15192b221ddbcae2e87ee2414670616d562603425e10d29ada55f717d2c10705</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 09:07:13 +0000</pubDate>
+<description>On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Microsoft confirms Windows Hello issues after December updates</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates</link>
+<guid isPermaLink="false">8312c799c9d3b160a8473a3f358c4a01e1dea03d5b2682a3e52cfab92da2d7b2</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 08:23:15 +0000</pubDate>
+<description>Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]</description>
+</item>
+<item>
+<title>GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls</title>
+<link>https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html</link>
+<guid isPermaLink="false">a7d28d7e83f4720f5a5ba74336528a43b48bd2da8fbaefd2c6844b3e627ce069</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 08:13:21 +0000</pubDate>
+<description>GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg" medium="image"/>
+</item>
+<item>
+<title>AI agent Instinct rolls out its own app ahead of WhatsApp removal</title>
+<link>https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal</link>
+<guid isPermaLink="false">f2fe3f5e68f9af74e8bc1826bb39edafb7fa72b210f47266429aa51ab31cf4c8</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 07:41:20 +0000</pubDate>
+<description>Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.</description>
+</item>
+<item>
+<title>Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates</title>
+<link>https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html</link>
+<guid isPermaLink="false">c01f44f4e6132d3d165016b6d06a6cf8d7eec24b0e1e274e3f30c68975c5564f</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 07:19:57 +0000</pubDate>
+<description>The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg" medium="image"/>
+</item>
+<item>
+<title>Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass</title>
+<link>https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html</link>
+<guid isPermaLink="false">92816ec7acd8d8489e004f0cfb25e98a22c1dca06f43a2fb4a7ef633f363e0ff</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 07:06:30 +0000</pubDate>
+<description>Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. "As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png" medium="image"/>
+</item>
+<item>
+<title>Hackers reportedly breach US Cyber Command, target Pentagon</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon</link>
+<guid isPermaLink="false">84185e131dadf7038131940ae110e1364680eb307e0d0d7721c1ea156323faf3</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 07:04:46 +0000</pubDate>
+<description>Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]</description>
+</item>
+<item>
+<title>Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud</title>
+<link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
+<guid isPermaLink="false">51e0cf36d7ce30fc0bfe053f69497e8490b43358a12bc2f529439967036047f5</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:35:13 +0000</pubDate>
+<description>Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg" medium="image"/>
+</item>
+<item>
+<title>Ex-special forces founders raise $24.5M to bring military tactics to disasters</title>
+<link>https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters</link>
+<guid isPermaLink="false">b50c5b5deb3932441aa527ff949b8f83ba3a94552e335ad1b1eba514c8d46d93</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:13:00 +0000</pubDate>
+<description>Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.</description>
+</item>
+<item>
+<title>Priceline Promo Codes &amp; Coupons: 10% Off December 2026</title>
+<link>https://www.wired.com/story/priceline-promo-code</link>
+<guid isPermaLink="false">4e295b336efabf5a916158d36afc65ef93a6ff51c62771593949690ccb994dfd</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.</description>
+<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
+</item>
+<item>
+<title>Hotels.com Coupon Codes: 50% Off for December 2026</title>
+<link>https://www.wired.com/story/hotels-com-coupon</link>
+<guid isPermaLink="false">c8ad1699dbc8e556c04ff18ab0d8911c6b9d299d77428d841361301980f813a0</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!</description>
+<enclosure url="https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg" medium="image"/>
+</item>
+<item>
+<title>Lego Promo Code | 20% Off December 2026</title>
+<link>https://www.wired.com/story/lego-promo-code</link>
+<guid isPermaLink="false">94a111a844abddf618ecfaeebfa7b1861613b377fca2e6fbf18c7f34cfbc0f01</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png" medium="image"/>
+</item>
+<item>
+<title>Hydrow Discount Code: Save Up to $150 | December 2026</title>
+<link>https://www.wired.com/story/hydrow-discount-code</link>
+<guid isPermaLink="false">aa8781b80cf0a0061fedde3d0ce5cce41fadd869c29407a0a15fed1899243554</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save on rowers and accessories with Hydrow coupons, including an exclusive discount of $50.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" medium="image"/>
+</item>
+<item>
+<title>HelloFresh Promo Codes: 55% Off for December 2026</title>
+<link>https://www.wired.com/story/hellofresh-coupon</link>
+<guid isPermaLink="false">dfdf087772309fe61c785564fbda66f6a24e85dca53c0c380a49a44322dfe395</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Get up to 55% off and free meal boxes using a HelloFresh coupon code in December 2026. Discover our best codes and discounts to let you save time and money.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
+</item>
+<item>
+<title>Birdfy Discount Codes: 15% Off Sitewide</title>
+<link>https://www.wired.com/story/birdfy-discount-code</link>
+<guid isPermaLink="false">c3eac6c82087ed015e7ea74b2954a2f0725bdcd7a7cf1108095a2a4771dbd690</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Use these verified Birdfy discount codes to score up to 40% off smart feeders, camera kits, and accessories.</description>
+<enclosure url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" medium="image"/>
+</item>
+<item>
+<title>AirDoctor Coupon Codes: 40% Off | December 2026</title>
+<link>https://www.wired.com/story/airdoctor-coupon-code</link>
+<guid isPermaLink="false">5693223cb76ce3bef834855aa2b9e1af7f566545772e130d39cecf317f7c2b35</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save up to $400 on top air purifiers and filters with verified AirDoctor promo codes and special offers for 2026.</description>
+<enclosure url="https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Acer Promo Codes: 40% Off</title>
+<link>https://www.wired.com/story/acer-promo-code</link>
+<guid isPermaLink="false">e3a996bcc36516d9208e1fb343b285c6910484f1e1985c761ba59add878bcc51</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>From 40% off accessory bundles to verified student and military discounts, here's how to save on Predator, Nitro, and Swift laptops and monitors at Acer.com.</description>
+<enclosure url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" medium="image"/>
+</item>
+<item>
+<title>Logitech Promo Codes and Deals: Up to $100 Off</title>
+<link>https://www.wired.com/story/logitech-promo-code</link>
+<guid isPermaLink="false">608eea89a0f498870defc56f1755f86b7b21de1bb4323ff6770b68b4afd4039d</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Score up to $100 off refurbished premium products, free shipping on orders of $29+, and more at Logitech.</description>
+<enclosure url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
+</item>
+<item>
+<title>PlayStation Discount Code: 15% Off | December 2026</title>
+<link>https://www.wired.com/story/playstation-discount-code</link>
+<guid isPermaLink="false">10705aa73c6b54d43f55417a1f08b38f4e7f2227cead952b8ed9459f75913e12</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Want to stretch your gaming budget? Learn how to unlock massive savings on PS5 games, DualSense controllers, and PlayStation Plus memberships using gift cards and exclusive promotional codes.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" medium="image"/>
+</item>
+<item>
+<title>L.L.Bean Promo Codes and Coupons: 75% Off</title>
+<link>https://www.wired.com/story/ll-bean-promo-code</link>
+<guid isPermaLink="false">a580750173b5f396181820fe463299c1c9b4b9339b6ce8c93f5894f919503dff</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Find the best L.L.Bean promo codes and coupons for 10% off your first order, major sale discounts, free shipping on $75+, and extra savings for select groups.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" medium="image"/>
+</item>
+<item>
+<title>Western Digital Promo Code: 15% Off</title>
+<link>https://www.wired.com/story/western-digital-promo-code</link>
+<guid isPermaLink="false">d9601177afc3d7bb77e7f027608e874beabc1a8d3869a725ef632e0c33df004a</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Get 15% off your first order at Western Digital when you register your email.</description>
+<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
+</item>
+<item>
+<title>Maytag Promo Codes: 15% Off Appliances</title>
+<link>https://www.wired.com/story/maytag-promo-code</link>
+<guid isPermaLink="false">9cf1ba88a24e79f899dca0cef8fca87d7cdafaadf4d8b0d1fd6486ad97f734a7</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Upgrade your home for less with these verified Maytag discount codes, military savings, and limited-time closeout offers on washers, dryers, and more.</description>
+<enclosure url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" medium="image"/>
+</item>
+<item>
+<title>Fanatics Promo Code: 10% Off</title>
+<link>https://www.wired.com/story/fanatics-promo-code</link>
+<guid isPermaLink="false">528a14aa65e7739e8d1339469e3a2a3d096c14af972bdd4e4f311990b5d64fe4</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Gear up for the season with verified Fanatics coupons, free shipping codes, and student or military discounts on jerseys, hats, and team gear.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png" medium="image"/>
+</item>
+<item>
+<title>Womanizer Coupons: Save 15% in December 2026</title>
+<link>https://www.wired.com/story/womanizer-coupon</link>
+<guid isPermaLink="false">7c53ed398b2aaa68ba93877f2d3f6267c390833dd7220b21e440098422100fc2</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save on the Womanizer Duo Premium and more with our latest Womanizer discount codes.</description>
+<enclosure url="https://media.wired.com/photos/67b63b917d355db73b38e0c0/master/pass/WIRED-Coupons-R2_1.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b917d355db73b38e0c0/master/pass/WIRED-Coupons-R2_1.png" medium="image"/>
+</item>
+<item>
+<title>ExpressVPN Coupons: 80% Off</title>
+<link>https://www.wired.com/story/expressvpn-coupons</link>
+<guid isPermaLink="false">cf9614bbd3c6cd0c9cd93f3954854f0cee34f3df9319e3f1ba7bff3670aa9a1d</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Learn how to get the best value from your ExpressVPN subscription plans, whether you need a flexible 1-month plan or want to lock in up to 61% savings on multi-year deals.</description>
+<enclosure url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" medium="image"/>
+</item>
+<item>
+<title>Ring Promo Code: 50% Off</title>
+<link>https://www.wired.com/story/ring-promo-code</link>
+<guid isPermaLink="false">3e50d4182d2705dd2f2a1db2d3ac0a05deade9a2c323902e5bc07ca1e424e97b</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Discover how to save on Ring cameras, doorbells, outdoor cameras, and more.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png" medium="image"/>
+</item>
+<item>
+<title>Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability</title>
+<link>https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</link>
+<guid isPermaLink="false">95ba4e296d00127534af754a6cac1d3d6c9207f521549f783d25fec21879ddc0</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 05:03:54 +0000</pubDate>
+<description>Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. "Successful exploitation requires an affected application to use ASP.NET Forms</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg" medium="image"/>
+</item>
+<item>
+<title>‘GTA VI’ Wins Game of the Year Because of Course It Does</title>
+<link>https://www.wired.com/story/gta-vi-nearly-sweeps-the-game-awards</link>
+<guid isPermaLink="false">7a4bdc4351b02b4f22f87645ddb64ef97f665bc0c0e168f02960947ec8e3fc53</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 04:42:52 +0000</pubDate>
+<description>The single biggest video game ever took home the industry's top prize. What a shock.</description>
+<enclosure url="https://media.wired.com/photos/6b1af86eff50343663da9a2c/master/pass/GTA-GOTY-Culture-Jason_and_Lucia_01.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1af86eff50343663da9a2c/master/pass/GTA-GOTY-Culture-Jason_and_Lucia_01.jpg" medium="image"/>
+</item>
+<item>
+<title>Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards</title>
+<link>https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards</link>
+<guid isPermaLink="false">2982ced6e358543a51b27b45ad3036fe30fc490c24ee0127094eb4c9a12a22bb</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 02:57:18 +0000</pubDate>
+<description>Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: "Free Palestine." After giving the audience nearly half a minute to clap and shout, he added a call to action: He asked […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_V1kBCc0VT6.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/chrome_V1kBCc0VT6.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Four-part docuseries ‘TIMBERLAKE’ premieres on Apple TV</title>
+<link>https://9to5mac.com/2026/12/10/four-part-docuseries-timberlake-premieres-on-apple-tv</link>
+<guid isPermaLink="false">4c0035f9cf21ba9650da118dcd9b53f89b5aa1c980ea813f5585071efc3252ca</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 02:00:31 +0000</pubDate>
+<description>Apple TV subscribers can now stream the first two episodes of “ TIMBERLAKE ,” a four-part documentary by Fisher Stevens ( Succession ) that explores Justin Timberlake’s rise to stardom and the challenges that came with it. Watch the trailer below. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/timberlake-key-art.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/timberlake-key-art.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Fallout season 3 streams in the summer</title>
+<link>https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video</link>
+<guid isPermaLink="false">d290bf403a690070e978d7ec053fa1d11af314d4a6b45897ce2fc0a30ac9bbb6</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 01:59:20 +0000</pubDate>
+<description>It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's less than a minute long, but the clip shows the main cast of characters all in very different […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/FalloutS2FLimage3_3000.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/FalloutS2FLimage3_3000.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The next BioShock is a new shooter called Memento Mori</title>
+<link>https://www.theverge.com/games/1054313/bioshock-memento-mori-remake</link>
+<guid isPermaLink="false">dd389cbd0a2fa1406bae5232e4a05dfdbb993d0f347ec040ff0d0af56ddd431e</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 01:29:29 +0000</pubDate>
+<description>BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento Mori doesn't have a release window, but the remake is set to launch in early 2028 on […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_58049.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_58049.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>HomeView 27.3 adds support for new languages and regional variants</title>
+<link>https://9to5mac.com/2026/12/10/homeview-27-3-adds-support-for-new-languages-and-regional-variants</link>
+<guid isPermaLink="false">ca454c6e07e27915526a8250600587808be4ff518ee850ff6e8575881ce74ac3</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 01:26:52 +0000</pubDate>
+<description>Though Apple didn’t highlight it in the release notes, today’s HomeView Software 27.3 update brings support for Brazilian Portuguese, Japanese, Korean, and more. Here are the details. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/Apple-HomeView-lineup-261013.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/Apple-HomeView-lineup-261013.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Nvidia’s stock gives back its Huang bump entirely</title>
+<link>https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely</link>
+<guid isPermaLink="false">5bdecc29ce311baaca82166754a30a09a18527583403480da36957f056a9ab4a</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 00:55:42 +0000</pubDate>
+<description>Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.</description>
+</item>
+<item>
+<title>The Game Awards 2026: All the biggest news and trailers</title>
+<link>https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements</link>
+<guid isPermaLink="false">3a1bb78adf825d5d76afc16a2ad91bd2f2910907fc4526ca708778690f7ed114</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 00:30:00 +0000</pubDate>
+<description>Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the opportunity onstage to say “Free Palestine” and call for a boycott of Xbox and Game Pass. […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/STKE009_Game_Awards_2025_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/STKE009_Game_Awards_2025_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle</title>
+<link>https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china</link>
+<guid isPermaLink="false">a45578a6a063cadfccc7ed9afa4d29f44ef1eb0c16ee9490f0f3ef7acc5dc3f8</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 00:00:13 +0000</pubDate>
+<description>Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.</description>
+<enclosure url="https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1afbc68bedcbea2e92c96b/master/pass/Model-Behavior-What-People-Get-Wrong-About-Jensen-Scandal-Business.jpg" medium="image"/>
+</item>
+<item>
+<title>You’ll soon be vibe coding too, whether you know it or not</title>
+<link>https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not</link>
+<guid isPermaLink="false">85e6363a8308070c6e75a30ec6f22db8d1dd00ae0954b75e8b97f16226e8bc89</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 23:59:31 +0000</pubDate>
+<description>While many vocal critics of vibe coding can’t seem to get past the uninformed “ew, AI slop!” criticism, it is increasingly clear that even they will benefit from it as the underlying process of AI-assisted development becomes further abstracted away. 9to5Mac is brought to you by Memoket : Memoket Gem is a 0.4 oz AI wearable that slots beside your Apple Watch. One press captures a conversation, and KITE memory connects it to what you said weeks ago. 20-hour battery. Available now on memoket.ai and Amazon. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-developer-11.webp?w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-developer-11.webp?w=1600" medium="image"/>
+</item>
+<item>
+<title>HomeView 27.3 adds fresh evidence of a major security feature</title>
+<link>https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature</link>
+<guid isPermaLink="false">bf4c796daa6d7abb01bda5837c3d40592e2756c6ae256f302036d3dad8634712</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 23:50:57 +0000</pubDate>
+<description>Prolific leaker pdfu notes that with HomeView Software 27.3, released earlier today, Apple has continued to lay the groundwork for the device to double as a HomeKit security camera. Here are the details. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee</title>
+<link>https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee</link>
+<guid isPermaLink="false">14e78f973fe1ea42c24a39cba61e0a37d6d17e8fb9c5859c3dbb3b71bf75dfd1</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 23:21:20 +0000</pubDate>
+<description>“There are days in this job where you get sick to your stomach,” said Republican Pat Fallon following the Nvidia CEO’s closed-door testimony.</description>
+<enclosure url="https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1ae8862755cc884c21bab4/master/pass/GettyImages-2307472245.jpg" medium="image"/>
+</item>
+<item>
+<title>Exposed ransomware server reveals 238 compromised FortiGate firewalls</title>
+<link>https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls</link>
+<guid isPermaLink="false">52b9d112bf64b3248136ed027eeb500be563cc5c82c80de0f1c0301e0bf78315</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 23:15:51 +0000</pubDate>
+<description>An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]</description>
+</item>
+<item>
+<title>It shouldn’t be this easy to launch an online smear campaign</title>
+<link>https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign</link>
+<guid isPermaLink="false">5b5227d7a2ca7fc5c67d9861ac775495cb3fa294d8e7f98db74fb7fa017c7663</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 23:08:36 +0000</pubDate>
+<description>The weird beef between Bitcoiners and Cloudflare on X has had some real-world consequences. It really should not be so easy to fabricate a panic like this.</description>
+</item>
+<item>
+<title>New Apple TV holiday video is packed with Easter eggs from 30 shows and movies</title>
+<link>https://9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies</link>
+<guid isPermaLink="false">6fcc322d8501faa0391eb6eadb090c32eb5397bf8c146de0349680d3505c1c02</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:58:55 +0000</pubDate>
+<description>Apple TV’s YouTube channel published a lovely holiday video today that takes viewers on a tour of a handcrafted miniature winter village filled with nods to some of its most popular series and films. Watch it below. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-miniature.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-miniature.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4</title>
+<link>https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4</link>
+<guid isPermaLink="false">f7810d8d678277cf9b47c32cd9ce3aec76abedc61eb2de47f90eb996b771bc4d</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:56:36 +0000</pubDate>
+<description>On February 4, our StrictlyVC event series returns with Astro Teller and Gideon Yu at the Googleplex.</description>
+</item>
+<item>
+<title>Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says</title>
+<link>https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says</link>
+<guid isPermaLink="false">9df15012398e77c86e7dfa74433659189787f2485126b0519893f5a1426df075</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:50:58 +0000</pubDate>
+<description>The company says it doesn't allow "general purpose AI assistants" like Instinct to use its platform.</description>
+<enclosure url="https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/meta-is-banning-a-muse-rival-from-whatsapp-in-the-us-and-most-other-countries-founder-says/l-intro-1796942938.jpg" medium="image"/>
+</item>
+<item>
+<title>New Palo Alto Networks PAN-OS flaw actively targeted in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks</link>
+<guid isPermaLink="false">0030c62a64b0019ab563c698ea032c02878ee5776b39c93ba1bc2ae2ea82241e</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:37:40 +0000</pubDate>
+<description>Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]</description>
+</item>
+<item>
+<title>NIH director says "Havana syndrome" research was manipulated, unethical</title>
+<link>https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical</link>
+<guid isPermaLink="false">44fdc95ad3fb58745c9eaefb9b0866d9a77b874a5b1e61870a7f15e5cd81cb76</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:31:22 +0000</pubDate>
+<description>Jay Bhattacharya says another investigation will be conducted outside NIH.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2018/03/GettyImages-855580870-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>YouTube rolls out new app icons on Android and iPhone, including classic favorites</title>
+<link>https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out</link>
+<guid isPermaLink="false">58455ca42fee9ff6a8b63bc9ab86127c1ada216ef44ae076d8b1bba90d1f7a0d</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:26:50 +0000</pubDate>
+<description>YouTube is now rolling out the ability to change your app icon on Android and iPhone, reviving some old favorites – but only if you pay up. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-premium-app-icon-1.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-premium-app-icon-1.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman</title>
+<link>https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman</link>
+<guid isPermaLink="false">a98c0b28ac6d580e3bb1c2b47ca81392dceb473ea0f3ba3fec014549e782f725</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:26:15 +0000</pubDate>
+<description>This was a preemptive round that came together in under a week, according to Runlayer. It's the startup's third round in a year, bringing its total funding to $132 million.</description>
+</item>
+<item>
+<title>Apple should bring the actual iPhone Duo experience to iPhone Mirroring</title>
+<link>https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring</link>
+<guid isPermaLink="false">afd579f4ac6514e41e00b03a5c3cc348215713afbec4cf7dea4060bd8285eb7d</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:20:48 +0000</pubDate>
+<description>As a frequent iPhone Mirroring user who’s not quite ready to stomach the hardware trade-offs of the iPhone Duo (nor its nearly $3,900 starting price tag in Brazil), I’d love for Apple to bring one particular aspect of the foldable iPhone experience to the Mac. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iphone-mirroring-macOS-27.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iphone-mirroring-macOS-27.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>The Odyssey 4K Blu-ray is supposed to look that way</title>
+<link>https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice</link>
+<guid isPermaLink="false">ef4518cc6582bef2691dffb5dc1a220abfc95bda2a853acab5a809ff087bdd5e</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 22:01:48 +0000</pubDate>
+<description>Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for being low in the mix, and I remember missing most of what Tom Hardy said behind Bane's mask in […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/odyssey_boat.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/odyssey_boat.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The HomeView&amp;#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude</title>
+<link>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</link>
+<guid isPermaLink="false">9d5126d864ba81b80001584eeaf7f9ead2e84220873bdf1302ca6f2d43edd7de</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:59:56 +0000</pubDate>
+<description>Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, "Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims</title>
+<link>https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims</link>
+<guid isPermaLink="false">eb7c98892312331e78368f7cc61d4fd844765319e7dfe0edfef690cf5cc2f716</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:58:08 +0000</pubDate>
+<description>The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.</description>
+</item>
+<item>
+<title>The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)</title>
+<link>https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026</link>
+<guid isPermaLink="false">0a8596349611c77903bb990b4bc407bf7350ec6968077f64e45e26c9b5bd9558</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:57:50 +0000</pubDate>
+<description>Editor’s note, December 10th: Both Sony and Amazon appear to have sold out of the PlayStation 5 Digital Edition, at least for the time being. Sony’s PlayStation 5 has been very difficult to find in stock this season. You can blame RAMageddon, which was a factor in the consoles’ March price increases, or the continued […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China</title>
+<link>https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china</link>
+<guid isPermaLink="false">129b71e98b9ead4400a0197404f2df2c91f71a36fdc3f5716a7e44fbaa970c12</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:52:47 +0000</pubDate>
+<description>The company plans to maintain ownership of its systems as well as more thoroughly tracking their whereabouts.</description>
+<enclosure url="https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/l-intro-1796939373.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/l-intro-1796939373.jpg" medium="image"/>
+</item>
+<item>
+<title>New TurnTag ICS malware changed settings in attacks on water utilities</title>
+<link>https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities</link>
+<guid isPermaLink="false">0eb9eb4e3d3417826913855fead798aa6118dfb52046e9f204766ffcbe85c6ca</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:38:10 +0000</pubDate>
+<description>A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]</description>
+</item>
+<item>
+<title>Bitrig gives you another reason to team up with a Mac mini</title>
+<link>https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini</link>
+<guid isPermaLink="false">58e24442d0bd992e906252d3236757ef7413ddf3d2ef02db9eb6908da0c65c69</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:37:35 +0000</pubDate>
+<description>Bitrig, the AI app development tool from co-creators of SwiftUI, is bringing Bitrig Remote to the Mac , giving the Mac mini more work to do. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bTA5dy56ybcJeQNWn9C9MBmZ4Q.jpg.avif?w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bTA5dy56ybcJeQNWn9C9MBmZ4Q.jpg.avif?w=1600" medium="image"/>
+</item>
+<item>
+<title>macOS 27.3 privacy indicators, iOS in an AI world, Apple developing new accessories</title>
+<link>https://9to5mac.com/2026/12/10/happy-hour-620</link>
+<guid isPermaLink="false">ba16aeb8348924ea9b9e386ec1e00dbfa3eabfa73769b5c00204477da931a813</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:33:20 +0000</pubDate>
+<description>Benjamin and Chance talk about the latest round of 27.3 betas, including the latest policy decisions for the app activity indicators on macOS, and how it is still an over-reach. Also, the HomeView might be getting a new Soundscapes app, Mark Gurman questions whether iOS is ready for the AI era, and Apple is reportedly developing a new fake leather material to replace TechWoven. And in Happy Hour Plus, Chance talks about his new car. Subscribe at 9to5mac.com/join , and save 20% on an annual Happy Hour Plus plan with code HOLIDAY at checkout through January 1. Sponsored by Quince : Give the gift of quality this holiday season. Visit quince.com/happyhour for free shipping on your order and 365-day returns. Sponsored by Glean : The enterprise AI platform bringing context to your business. Visit glean.com/happyhour to unlock an exclusive offer just for Happy Hour listeners. Sponsored by Proton VPN : Keep your online activity private and secure. Get 70% off a two-year plan at protonvpn.com/h</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling</title>
+<link>https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing</link>
+<guid isPermaLink="false">b9382a098cc3bf6a4ce4f2c8bd65db7b148d11674939101e4bfc472e184bd153</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:28:16 +0000</pubDate>
+<description>Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will "retain ownership" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. "Had […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>The Playdate crank is the absurd new way to scroll through your Bluesky and Mastodon feeds</title>
+<link>https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds</link>
+<guid isPermaLink="false">80a87351d2a41e66e69e0b38579bdd726e42203205edd40e056436bb337d2ef3</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:23:25 +0000</pubDate>
+<description>A developer created a social media app for the teeny console.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/l-intro-1796937505.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/l-intro-1796937505.jpg" medium="image"/>
+</item>
+<item>
+<title>Here is Jensen Huang’s plan to stop Nvidia chip diversion</title>
+<link>https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion</link>
+<guid isPermaLink="false">7918e14c7f3aec75773112bf5ffb87587444df5fe16ba1d7feaca2633adedeff</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:20:03 +0000</pubDate>
+<description>The embattled Nvidia CEO testified in Congress for the third time this month.</description>
+</item>
+<item>
+<title>Google engineer resigns over ‘reckless pace of AI development’</title>
+<link>https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development</link>
+<guid isPermaLink="false">46bdec8276a7df424f3dbf2e2efd8e255b4560f49306418c7d6aae4f5879f28f</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:14:59 +0000</pubDate>
+<description>After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."</description>
+</item>
+<item>
+<title>AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise</title>
+<link>https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise</link>
+<guid isPermaLink="false">b8fd38e6998f11792b6250770c0b3fe5fae173a97253ff4343f815e500e26403</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:09:57 +0000</pubDate>
+<description>Rogo, which offers AI-powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.</description>
+</item>
+<item>
+<title>FBI data breach exposed personal information of 100,000 people, lawmaker says</title>
+<link>https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says</link>
+<guid isPermaLink="false">64c54be7e4cbe39b5d718bb3768f00b2f445414946825318c2c7b8d03c1f1edd</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:09:39 +0000</pubDate>
+<description>Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.</description>
+</item>
+<item>
+<title>Critical Windows vulnerability is under mass exploitation by a hacker free-for-all</title>
+<link>https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries</link>
+<guid isPermaLink="false">2eff0a45181ecbdf3be4764c367f9c9a3b1e6cad2d3e45bfa06add5cd99dc3ca</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:02:53 +0000</pubDate>
+<description>Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg" medium="image"/>
+</item>
+<item>
+<title>Meta’s Muse is now the top free App Store app in all 27 EU countries</title>
+<link>https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries</link>
+<guid isPermaLink="false">48e69c12a6e1f38164d2265647b1445900ac61a49f2d67b29a10b5b7ebc4f8f5</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:01:41 +0000</pubDate>
+<description>Three days after its EU rollout , Meta’s Muse has climbed to the top of the App Store’s free iPhone apps chart in all 27 member states. Here are the details. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600" medium="image"/>
+</item>
+<item>
+<title>Apple Watch keeps getting smarter as Grok Bot arrives</title>
+<link>https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives</link>
+<guid isPermaLink="false">287a4e1bf1b076626c8f954ef8a3798e74d49bb62396e204312176ea6b800bd9</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:01:33 +0000</pubDate>
+<description>Apple Watch has picked up another AI app. Grok Bot is now available on Apple Watch ( currently on sale from $199), bringing voice calls with your bot to your wrist. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-apple-watch.webp?w=1600" medium="image"/>
+</item>
+<item>
+<title>Android's Quick Share can automatically back up photos to Windows PCs</title>
+<link>https://www.engadget.com/2342106/android-quick-share-auto-backup-photos-windows</link>
+<guid isPermaLink="false">d672c5c0a28fdf399eb8d44de93fad132f29ee35aefe8e1fb99112c10ae87e3c</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 21:00:00 +0000</pubDate>
+<description>Tired of cloud storage limits or hunting for a USB cable? Quick Share can automatically back up Android photos to your Windows PC, but what about Samsung?</description>
+<enclosure url="https://www.engadget.com/img/gallery/androids-quick-share-can-automatically-back-up-photos-to-windows-pcs/l-intro-1796899422.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/androids-quick-share-can-automatically-back-up-photos-to-windows-pcs/l-intro-1796899422.jpg" medium="image"/>
+</item>
+<item>
+<title>New ‘iPhone 20’ leak raises a very big question about Apple’s lineup</title>
+<link>https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup</link>
+<guid isPermaLink="false">023269c716d9c6a45ed3b93d9f654c75f09f0cf7f0c39cb3310f6cbe9e515c1a</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 20:49:22 +0000</pubDate>
+<description>Earlier today, a very surprising report claimed that Apple is developing four new ‘iPhone 20 Pro’ models for iPhone’s 20th anniversary next year. Here’s why that raises a big question about Apple’s broader lineup. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</title>
+<link>https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model</link>
+<guid isPermaLink="false">4466085ff41904d3693bcb6dbd5c35deecda50d8aa2f96f426f3eae2d3cf71fd</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 20:31:32 +0000</pubDate>
+<description>Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.</description>
+<enclosure url="https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg" medium="image"/>
+</item>
+<item>
+<title>Microsoft releases emergency patch for new IIS zero-day exploited in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks</link>
+<guid isPermaLink="false">5679975b5eecc5f5fd48f177622b1145d903968eb8c1d7e328605895db367269</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 20:18:19 +0000</pubDate>
+<description>Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]</description>
+</item>
+<item>
+<title>Apple's Managed Financing will let lenders restrict your phone if you miss payments</title>
+<link>https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments</link>
+<guid isPermaLink="false">36852517a0fb233bce803c1386fb64e47d14eeca4e01d6296a5955e717842d29</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 20:04:46 +0000</pubDate>
+<description>"Managed Financing" is only available from participating resellers in South Africa for now.</description>
+<enclosure url="https://www.engadget.com/img/gallery/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/l-intro-1796932893.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/l-intro-1796932893.jpg" medium="image"/>
+</item>
+<item>
+<title>The FCC has failed to whack DJI’s latest mole</title>
+<link>https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban</link>
+<guid isPermaLink="false">7d3e87263e4025f6988d74779b44c087f99ef7288fdeb235d06afdb223643f22</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 20:00:01 +0000</pubDate>
+<description>This summer, it seemed like Xtra - the company that barely disguises DJI cameras - was about to get smacked down by the US government. In July, it abruptly canceled all preorders for its modified DJI Pocket 4P after the FCC launched an investigation, partly based on our reporting that the Xtra doesn't just clone […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Is Nvidia Too Big to Fail?</title>
+<link>https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail</link>
+<guid isPermaLink="false">d2c69b31a03ac2e36ae63b6c02110e90447ccda296140095025a8ec5ba978743</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 19:58:19 +0000</pubDate>
+<description>This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC products.</description>
+<enclosure url="https://media.wired.com/photos/6b19f380219cec4e676ef772/master/pass/Uncanny-Valley-Jensen-Huang-Testifies-Business.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b19f380219cec4e676ef772/master/pass/Uncanny-Valley-Jensen-Huang-Testifies-Business.jpg" medium="image"/>
+</item>
+<item>
+<title>Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.</title>
+<link>https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says</link>
+<guid isPermaLink="false">a4ab80caa1af117ae492982bdb13514f3950de0625a4f9cbaf70c674a912eaa0</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 19:48:22 +0000</pubDate>
+<description>Panos Panay hints at smart glasses and various form factors.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Adobe announces integration with Meta's Muse AI agent</title>
+<link>https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent</link>
+<guid isPermaLink="false">497175d55a7d1dad7a218946d326266be98903fa309d37891c1bdd07fda868f7</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 19:45:22 +0000</pubDate>
+<description>It's the latest place you can integrate Photoshop and the like into your AI workflows.</description>
+<enclosure url="https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/l-intro-1796931867.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/adobe-announces-integration-with-metas-muse-ai-agent/l-intro-1796931867.jpg" medium="image"/>
+</item>
+<item>
+<title>ShinyHunters FBI breach exposed sensitive data of at least 100,000 people</title>
+<link>https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people</link>
+<guid isPermaLink="false">ead427d1e23398659bec31b59889fe1c792c3cb1d6a455c9a0b61c8aec18c167</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 19:39:59 +0000</pubDate>
+<description>The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]</description>
+</item>
+<item>
+<title>Allstate’s website is down again, while agents complain of continued outages</title>
+<link>https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages</link>
+<guid isPermaLink="false">145f77ad2ad0ad9771fdf0e0486cd28040e2be590cfe15ae3c53c99fcfbda7a1</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 19:18:10 +0000</pubDate>
+<description>Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.</description>
+</item>
+<item>
+<title>Unemployment websites in at least 17 states have been hit by major cyberattacks</title>
+<link>https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks</link>
+<guid isPermaLink="false">72290c6fd94f0c7492377c3faf758d9dabc18e99d58dc0f15dbf07721629278e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 19:11:08 +0000</pubDate>
+<description>Some of the states have taken the systems completely offline.</description>
+<enclosure url="https://www.engadget.com/img/gallery/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/l-intro-1796929801.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/l-intro-1796929801.jpg" medium="image"/>
+</item>
+<item>
+<title>Polymarket sues Utah, says gambling ban violates First Amendment speech rights</title>
+<link>https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights</link>
+<guid isPermaLink="false">a75e86f5118ab856f6a70c935a6b01ac9d71725f6f7965c95c75e6266bbefe98</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 19:06:48 +0000</pubDate>
+<description>Polymarket claims speech violation after being forced to halt trading in Utah.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/polymarket-ad-1152x648-1796928514.jpg" medium="image"/>
+</item>
+<item>
+<title>New Soundscapes app now available with HomeView 27.3</title>
+<link>https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3</link>
+<guid isPermaLink="false">04a480e3fac44bf1f85f3e5791e163d85f20e312f5a1be6b3444f6b972296e29</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 19:00:20 +0000</pubDate>
+<description>Today Apple released a new HomeView 27.3 software update, which adds support for third-party AI apps and also introduces a new Soundscapes app. Here’s what it does. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-app-icon-ios-27-3.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-app-icon-ios-27-3.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Gemini in Chrome can now automatically apply saved AI skills</title>
+<link>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills</link>
+<guid isPermaLink="false">e8b10d63d39d46ec2462281452480cc5997dc682bdff7943c200fae8a675dc8c</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:49:39 +0000</pubDate>
+<description>You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.</description>
+</item>
+<item>
+<title>HomeView adds ChatGPT, Claude, Gemini apps with new update</title>
+<link>https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update</link>
+<guid isPermaLink="false">efa426e6f6186b8a9ec83879c51f9686044649eade9496e70c2371bfc4e391fe</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:44:27 +0000</pubDate>
+<description>HomeView 27.3 released today as a new software update, and it introduces third-party AI chatbots to the HomeView including apps for ChatGPT, Claude, Gemini, and more. Here are the details. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</title>
+<link>https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</link>
+<guid isPermaLink="false">9c4e2559dc9615d91183f36e8f4e90a055aadbe68ba2f13a6104c1e5e5f53c32</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:44:25 +0000</pubDate>
+<description>A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. "An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg" medium="image"/>
+</item>
+<item>
+<title>Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser</title>
+<link>https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser</link>
+<guid isPermaLink="false">241186d9454508b37987d91ccd0541bafe71be31d366cc8469b7e3d3dc51c7e7</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:41:42 +0000</pubDate>
+<description>Egg: "Let’s go on a campaign. Siege a castle, squash a rebel lord!"</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/knight1-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/knight1-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Kodak is bringing back microfilm, pitching it as a defense against cyberattacks</title>
+<link>https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks</link>
+<guid isPermaLink="false">a1c124d6c1a71063fffdb0eefa35996a620ecdc0c7f3a92f21393fdeccd74595</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:40:18 +0000</pubDate>
+<description>Hackers can't use AI to access documents on film that's locked in a cold storage vault.</description>
+<enclosure url="https://www.engadget.com/img/gallery/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/l-intro-1796927527.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/l-intro-1796927527.jpg" medium="image"/>
+</item>
+<item>
+<title>Claude Duet drops waitlist, expands to more than 150 countries</title>
+<link>https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries</link>
+<guid isPermaLink="false">226c8b0da8f43f43056bed235ef85e5e1382b0e5f63d0003672a071fa62b37ee</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:39:59 +0000</pubDate>
+<description>Anthropic is expanding access to Claude Duet, its proactive AI agent for work, to more than 150 countries. The company says it is lifting the waitlist for Pro, Max, Ultra, and Team subscribers starting today. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/claude-duet.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans</title>
+<link>https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now</link>
+<guid isPermaLink="false">a7979871bf0b6eee55a7afe21e48e8e33f16bd549f6dcea89ebb4ceccd80fa30</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:38:50 +0000</pubDate>
+<description>The risks of secret, machine-only language are only getting stronger as AI models get smarter.</description>
+<enclosure url="https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg" medium="image"/>
+</item>
+<item>
+<title>YouTube made a dedicated hub for free audiobooks and book content</title>
+<link>https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content</link>
+<guid isPermaLink="false">16a710c01efaf709ace73e2ba4a3e571e95040dd3929c5e009cb7c589b9c71ee</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:28:52 +0000</pubDate>
+<description>The company is investing in the BookTube Community.</description>
+<enclosure url="https://www.engadget.com/img/gallery/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/l-intro-1796926842.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/l-intro-1796926842.jpg" medium="image"/>
+</item>
+<item>
+<title>Apple releases HomeView 27.3 update with these new features</title>
+<link>https://9to5mac.com/2026/12/10/apple-releases-homeview-27-3-software-update</link>
+<guid isPermaLink="false">dc3d53f4d278ab6b70edbb433e5bd97b80d04997e1c58757ec28ce5889655a8c</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:20:23 +0000</pubDate>
+<description>Apple today released HomeView Software 27.3. The update adds an all-new Soundscapes app, support for third-party AI apps, and more for Apple’s smart home display. There are also a ton of bug fixes for Siri included in the update. Here’s everything you need to know. 9to5Mac is sponsored by Sony : Score Sony’s INZONE H6 Headphones for nearly 20 % off. These offer 360 Spatial Sound support, a detachable boom microphone, and built-in volume and mute controls. Shop now! more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-11.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-11.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls</title>
+<link>https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html</link>
+<guid isPermaLink="false">7439ef6d511e00b43fa8f060faf2e6760e6bdde7cc8a0bb38c76883908363bea</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:18:28 +0000</pubDate>
+<description>Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg" medium="image"/>
+</item>
+<item>
+<title>ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories</title>
+<link>https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html</link>
+<guid isPermaLink="false">308be684dd6a1e69ba873895420bfcd720e4fbdcc207c84eb82c3f3d83e212d1</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 18:07:02 +0000</pubDate>
+<description>How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png" medium="image"/>
+</item>
+<item>
 <title>Apple ramps up iPhone Duo marketing as in-store stock arrives</title>
 <link>https://9to5mac.com/2026/12/10/apple-ramps-up-iphone-duo-marketing-as-in-store-stock-improves</link>
 <guid isPermaLink="false">7f6ff72da57a8622dc9041cc700dd009a18d3036cbf2e825a64360398fdaca79</guid>
@@ -13,28 +974,6 @@
 <description>Apple has published the iPhone Duo ad from the September event, touting the device as having the largest iPhone display ever. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-duo-landscape-edited.jpeg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>The Verge’s 2026 holiday gift guide for moms</title>
-<link>https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026</link>
-<guid isPermaLink="false">0b13fcdeacb74b876a02d3a91328b03a5b9ef74aecace726dfd6069d6fce83e5</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 18:00:00 +0000</pubDate>
-<description>Given everything moms do for us, it feels good to give back during the holidays. But where to start? How do you come up with a physical representation of how you feel about such a key and influential figure in your life? The possibilities seem as endless as they are daunting, but fear not, we've […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MOMS.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MOMS.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Microsoft’s 25th anniversary Xbox Series X is available by invite again</title>
-<link>https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability</link>
-<guid isPermaLink="false">a05b43330453c0aad0f84e887533d71526e773c406f9ab052822b2f9f4659271</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 17:55:08 +0000</pubDate>
-<description>Microsoft is celebrating 25 years of Xbox with translucent green gaming gear that harkens back to the original Xbox, but the most sought-after item is arguably the special edition Xbox Series X. Thankfully, you now have another chance to score one of these limited-edition consoles — only 25,000 were made — from Amazon and Best […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/XBOX-Series-X25-Limited-Edition_2-1bfdd2858ad74a2180ff-1900x1080-1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/XBOX-Series-X25-Limited-Edition_2-1bfdd2858ad74a2180ff-1900x1080-1.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>5 handy car gadgets that are just as useful in your home</title>
@@ -48,26 +987,15 @@
 <media:content url="https://www.engadget.com/img/gallery/5-handy-car-gadgets-that-are-just-as-useful-in-your-home/l-intro-1796912558.jpg" medium="image"/>
 </item>
 <item>
-<title>Cryptography for normies</title>
-<link>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</link>
-<guid isPermaLink="false">6b94948123ab2faaca1464badb7c4fd34e6460130bd3892d67316cd0dad8ed4c</guid>
-<source>The Verge</source>
+<title>Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws</title>
+<link>https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</link>
+<guid isPermaLink="false">7947fd21641ad5747e3d95dd9a5c05c557b3d118a04665c515c73928ef6efae6</guid>
+<source>The Hacker News</source>
 <category>technology</category>
-<pubDate>Thu, 10 Dec 2026 17:37:01 +0000</pubDate>
-<description>Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Sony’s XM4C headphones are cheaper now than they were on Black Friday</title>
-<link>https://www.theverge.com/gadgets/1053471/sony-wh-1000xm4c-noise-canceling-headphones-deal-sale</link>
-<guid isPermaLink="false">78d488d7377376eaa8e0212405e1bbb49352b0128101aa115df5ebb48769d08a</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 17:30:00 +0000</pubDate>
-<description>If you missed out on Sony’s excellent headphone deals during Black Friday, you’re in luck. The recently released WH-1000XM4C are now available at Amazon in all three colors for an all-time low of $168 ($130 off) for Prime members (at checkout), while Best Buy and Sony are selling them for $10 more. That’s $30 less […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268823_Sony_XM4C_JHiggins_0006.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268823_Sony_XM4C_JHiggins_0006.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+<pubDate>Thu, 10 Dec 2026 17:43:18 +0000</pubDate>
+<description>Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg" medium="image"/>
 </item>
 <item>
 <title>Threat hunting with Wazuh: Finding threats that evade detection</title>
@@ -121,17 +1049,6 @@
 <description>Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]</description>
 </item>
 <item>
-<title>FCC Chair Brendan Carr indicates more China tech bans are coming</title>
-<link>https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans</link>
-<guid isPermaLink="false">5132bb3fa0f65a308a1bb3ab8a1f81e203644d10d46152a68af9fca0e110848f</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 17:01:08 +0000</pubDate>
-<description>Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries "into next year and next year," as reported earlier by Reuters. During an American Enterprise Institute event on Wednesday, Carr said "I'm confident there will be more added to the Covered List" and […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2268143806.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2268143806.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Google updates its shopping protocol to let users buy directly from YouTube ads</title>
 <link>https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads</link>
 <guid isPermaLink="false">e434bafd44211ded2f11118f3cf410d6953227e67fb0fe5627e934dab7017cf0</guid>
@@ -161,17 +1078,6 @@
 <description>CarPlay in iOS 27.3 benefits from a big expansion of Siri’s capabilities for popular Apple apps, here’s what’s new. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2025/06/carplay-ios-26-liquid-glass.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2025/06/carplay-ios-26-liquid-glass.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time</title>
-<link>https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps</link>
-<guid isPermaLink="false">e07d90c23d4600db586059ec6a6aebd355096382d5dd5f2b3d6466077538ce2b</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 16:50:15 +0000</pubDate>
-<description>iPhones purchased through Apple's new "Managed Financing" program may flip to a Restricted Mode that disables apps if a customer misses a payment, according to a support document on its website. If Restricted Mode is on, you'll still have access to several critical apps, including Phone, Messages, Settings, Clock, Passwords, and Wallet, but other apps […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268735_iPhone_18_Pro_MAX_AKrales_0916.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268735_iPhone_18_Pro_MAX_AKrales_0916.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Adobe just gave Meta’s Muse a useful new set of skills</title>
@@ -255,7 +1161,7 @@
 <source>TechCrunch</source>
 <category>technology</category>
 <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
-<description>Meta video editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.</description>
+<description>Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.</description>
 </item>
 <item>
 <title>Muse now integrates with Adobe, HubSpot, and more business platforms</title>
@@ -265,28 +1171,6 @@
 <category>technology</category>
 <pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
 <description>Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.</description>
-</item>
-<item>
-<title>YouTube’s new hub is all about books</title>
-<link>https://www.theverge.com/streaming/1053585/youtube-books-section-launch</link>
-<guid isPermaLink="false">bc57b61b8089469c94c58a8d1971e509dde384221b0192f50013632f3e765a53</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 16:00:00 +0000</pubDate>
-<description>YouTube is rolling out a new space dedicated to book-related videos and audiobooks. The new youtube.com/books section organizes audiobooks into genres and makes it easier to find creator-hosted book clubs, read-alongs, reviews, recaps, and more. The new hub presents you with long-form videos about books, along with shorts filled with recommendations from creators. It also […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-at-9.02.47-AM.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-10-at-9.02.47-AM.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Logitech’s Pro X2 Superstrike is a great PC gaming gift that’s $50 off</title>
-<link>https://www.theverge.com/gadgets/1053642/logitech-superstrike-mouse-pebblebee-hoto-deal-sale</link>
-<guid isPermaLink="false">f2f4d141287a51c566fc2bad48e6407776a19c3ec23ac8a33256749c53367d63</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 15:58:54 +0000</pubDate>
-<description>The G Pro X2 Superstrike from Logitech is one of the coolest gaming mice around, though its understated design doesn’t really tease at what makes it special. Under its main mouse buttons are haptics actuators that mimic the feeling of clicking mechanical switches surprisingly well. That, paired with analog sensors, lowers click latency and allows […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/superstrike.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/superstrike.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>What actually happens when you mark an email as spam in Gmail?</title>
@@ -342,28 +1226,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-watch-sleep-tracking.webp?w=1600" medium="image"/>
 </item>
 <item>
-<title>The Verge’s 2026 holiday gift guide for travelers</title>
-<link>https://www.theverge.com/gadgets/1021917/best-gifts-for-travelers-2026</link>
-<guid isPermaLink="false">ad65e2ff09e2b1e2387f966dd357afa21fd159e1d70b77fd9afbeda985b0bb87</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
-<description>Everyone has that traveler in their life. That person who feels more at home on a 14-hour train ride than a quiet Sunday on the couch. They speak multiple languages, have a gut like a goat, and make friends wherever they go. Whether they're your kindred spirit or the person you live vicariously through, one […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_TRAVEL.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_TRAVEL.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Meet the man who designed Anthropic’s wild corporate structure</title>
-<link>https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei</link>
-<guid isPermaLink="false">32862f55b034ae5ab0ed6efe0ca1ead0d2dfa90d465a5ac7fd6080465a8caa35</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
-<description>Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog</title>
 <link>https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life</link>
 <guid isPermaLink="false">28401be77eab1a9ad3d27e717c7277a2c8b60f239d7a3ecda0df708ac5b12539</guid>
@@ -375,15 +1237,15 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/LB_-S1-Stage-Mate_00-1152x648.png" medium="image"/>
 </item>
 <item>
-<title>The Game Awards 2026: Live updates on winners and whether GTA 6 will nab GOTY</title>
+<title>The Game Awards 2026: Live updates as GTA 6 wins eight awards including GOTY</title>
 <link>https://www.engadget.com/2341735/the-game-awards-2026-live-blog</link>
 <guid isPermaLink="false">d386c0660416261b57f87495be6d8ff740f5d4a5e15129398d270c3def654d34</guid>
 <source>Engadget</source>
 <category>technology</category>
 <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
 <description>Will GTA 6 win everything? What is this mystery technology that Geoff Keighley has been teasing?</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-game-awards-2026-live/l-intro-1796867752.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-game-awards-2026-live/l-intro-1796867752.jpg" medium="image"/>
+<enclosure url="https://www.engadget.com/img/gallery/the-game-awards-2026-live/l-intro-1796964151.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-game-awards-2026-live/l-intro-1796964151.jpg" medium="image"/>
 </item>
 <item>
 <title>Nscale’s Anthropic data center on hold as Nvidia’s austerity bites</title>
@@ -392,7 +1254,7 @@
 <source>TechCrunch</source>
 <category>technology</category>
 <pubDate>Thu, 10 Dec 2026 14:58:02 +0000</pubDate>
-<description>Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.</description>
+<description>Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.</description>
 </item>
 <item>
 <title>iOS 27.3 adds two new features that should prove instant favorites</title>
@@ -448,7 +1310,7 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFml9jAowMO56nuqSTdxo67vLoHOAAYZmBVhRRe-6pFk0NCBxe3Sz-dyYvzGrcTAyaggINoGOvQi-LcyfYgVqm9_IDWrVghiQCB_-icN6Y51a2beYl4t-sjqdDvvf5X3-fNcXhDj6RnvINg9GB0UPfwwiKgAesJsU6M51sbWtT-k-HyEa0ypglSJogQmM/s1600/asp.net.png" medium="image"/>
 </item>
 <item>
-<title>Tesla Supercharging veterans raise $20M to power EVs, robotaxis and AI data centers</title>
+<title>Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers</title>
 <link>https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai</link>
 <guid isPermaLink="false">44cf5f20be1cbb73362679c413c89a17c88d78eeea0d823c40907c509858e611</guid>
 <source>TechCrunch</source>
@@ -510,33 +1372,6 @@
 <description>My favorite workout tracking app, SmartGym , has offered a Year in Review feature for a while. With today’s update, it introduces a new experience featuring 18 chapters covering everything from training habits and strength gains to personalized suggestions for 2027. Here are the details. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/smart-gym-recap.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/smart-gym-recap.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Government immigration systems around the world exposed millions of people’s passports and travel data</title>
-<link>https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data</link>
-<guid isPermaLink="false">4b37c2ae5de29efe3d5a9f43e79d7e0548105f132752d2ae67909457fb2742dc</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 13:00:08 +0000</pubDate>
-<description>A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.</description>
-</item>
-<item>
-<title>Palantir alums hit $1.35B valuation betting on what AI coding tools miss</title>
-<link>https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss</link>
-<guid isPermaLink="false">338c4c1d8c84edade84d2fc52197b6166a6e696d49e25d9cb01cf147dd771b2d</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-<description>Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.</description>
-</item>
-<item>
-<title>Uber launches EV charging features to get more drivers to go electric</title>
-<link>https://techcrunch.com/2026/12/10/uber-launches-ev-charging-feature-to-get-more-drivers-to-go-electric</link>
-<guid isPermaLink="false">8696ba1e0cdde87ff6d4867ecbe8a984c2acde10052d6ddcb41dae17dea23f2f</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 13:00:00 +0000</pubDate>
-<description>The Charge with Uber feature lets drivers find available chargers, compare prices, initiate charging sessions, and pay for them, all within the Uber Driver app.</description>
 </item>
 <item>
 <title>Amazon hints at a possible Alexa smartphone, after earlier rumors</title>
@@ -727,15 +1562,6 @@
 <media:content url="https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg" medium="image"/>
 </item>
 <item>
-<title>Critical NemesIIS Microsoft flaw now widely exploited in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks</link>
-<guid isPermaLink="false">3839f95bebc63cfcc745d8329ae299a55dd966aa11157ec936633f7c9e3779ec</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 07:35:31 +0000</pubDate>
-<description>Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]</description>
-</item>
-<item>
 <title>Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups</title>
 <link>https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html</link>
 <guid isPermaLink="false">162952dfcef95f7afa2a19df0584cea62573fe067cb48446b59f8cc5c8814750</guid>
@@ -802,17 +1628,6 @@
 <media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
 </item>
 <item>
-<title>Lovehoney Coupon Offers: 70% Off</title>
-<link>https://www.wired.com/story/lovehoney-discount-code</link>
-<guid isPermaLink="false">da3d3f461e1638886124d17f4c4d4b2d017c28b392f20333ddc22ba27637ac7c</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save on Lovehoney, including bestselling toys, lingerie, and popular gift sets for date nights, self-care, and couples’ play.</description>
-<enclosure url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png" medium="image"/>
-</item>
-<item>
 <title>Ruggable Discount Code: 30% Off Rugs | December 2026</title>
 <link>https://www.wired.com/story/ruggable-discount-code</link>
 <guid isPermaLink="false">2aa746230d3f2d02fe00520de84ba53a3ddb60b600ed87851b8a5dbd3866ac74</guid>
@@ -824,15 +1639,15 @@
 <media:content url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png" medium="image"/>
 </item>
 <item>
-<title>Chirp Discount Codes: 67% Off</title>
-<link>https://www.wired.com/story/chirp-discount-code</link>
-<guid isPermaLink="false">3c2bb71d2ab3693f11ca9de84c215cc3b9f1417d13fc3926c595a0fd424c7c5a</guid>
+<title>Lovehoney Coupon Offers: 70% Off</title>
+<link>https://www.wired.com/story/lovehoney-discount-code</link>
+<guid isPermaLink="false">da3d3f461e1638886124d17f4c4d4b2d017c28b392f20333ddc22ba27637ac7c</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Use these verified Chirp coupon codes and shopping tips to score up to 67% off wheels, up to 50% off refurbished products, and more.</description>
-<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
+<description>Save on Lovehoney, including bestselling toys, lingerie, and popular gift sets for date nights, self-care, and couples’ play.</description>
+<enclosure url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png" medium="image"/>
 </item>
 <item>
 <title>Barkbox Promo Codes and Discounts: Up to 50% Off</title>
@@ -844,17 +1659,6 @@
 <description>Save on Barkbox subscriptions, including monthly themed collections of plush toys, tough chews, and healthy snacks designed to keep your pup’s tail wagging.</description>
 <enclosure url="https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png" medium="image"/>
-</item>
-<item>
-<title>Breville Promo Code: $700 Off | December 2026</title>
-<link>https://www.wired.com/story/breville-promo-code</link>
-<guid isPermaLink="false">9509b06b328c839e8dbbc804dbde136db267e4919a9e04036b1adafbbcb28e31</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<description>Discover the top Breville coupons and discount codes for coffee machines, kitchen appliances, and fresh coffee beans, with deals up to $700 off.</description>
-<enclosure url="https://media.wired.com/photos/66ea0770a11625d8759598b4/master/pass/WIRED-Coupons-8.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea0770a11625d8759598b4/master/pass/WIRED-Coupons-8.jpg" medium="image"/>
 </item>
 <item>
 <title>Visible Promo Codes and Coupons for December 2026</title>
@@ -912,13 +1716,26 @@
 <media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
 </item>
 <item>
-<title>Nothing plans to be more than a challenger in AI wearables, says Carl Pei</title>
-<link>https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei</link>
-<guid isPermaLink="false">9e655c04bfdaf78b97c327835b5cacf07c26f9b055e84bd9b7b3ba30b842f38a</guid>
-<source>TechCrunch</source>
+<title>Breville Promo Code: $700 Off | December 2026</title>
+<link>https://www.wired.com/story/breville-promo-code</link>
+<guid isPermaLink="false">9509b06b328c839e8dbbc804dbde136db267e4919a9e04036b1adafbbcb28e31</guid>
+<source>Wired</source>
 <category>technology</category>
-<pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
-<description>Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.</description>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<description>Discover the top Breville coupons and discount codes for coffee machines, kitchen appliances, and fresh coffee beans, with deals up to $700 off.</description>
+<enclosure url="https://media.wired.com/photos/66ea0770a11625d8759598b4/master/pass/WIRED-Coupons-8.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea0770a11625d8759598b4/master/pass/WIRED-Coupons-8.jpg" medium="image"/>
+</item>
+<item>
+<title>Chirp Discount Codes: 67% Off</title>
+<link>https://www.wired.com/story/chirp-discount-code</link>
+<guid isPermaLink="false">3c2bb71d2ab3693f11ca9de84c215cc3b9f1417d13fc3926c595a0fd424c7c5a</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
+<description>Use these verified Chirp coupon codes and shopping tips to score up to 67% off wheels, up to 50% off refurbished products, and more.</description>
+<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
 </item>
 <item>
 <title>Here are five Messages features I’ve been loving lately on iPhone</title>
@@ -930,15 +1747,6 @@
 <description>Messages is one of the apps I use most on my iPhone, and it gets better at an impressive pace. Here’s a roundup of a few Messages features I’ve been loving lately, including filtering settings, Apple Intelligence, and more. 9to5Mac is sponsored by Sony : Score Sony’s INZONE H6 Headphones for nearly 20 % off. These offer 360 Spatial Sound support, a detachable boom microphone, and built-in volume and mute controls. Shop now! more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-photos-22.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-photos-22.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Nvidia just issued a slew of new warnings about problems with its business</title>
-<link>https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business</link>
-<guid isPermaLink="false">89f3a849866f862a13bb560f5d88ac695e55dee185298f8be2af7c29d4869457</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 00:38:14 +0000</pubDate>
-<description>Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.</description>
 </item>
 <item>
 <title>Apple Maps expands Look Around and Flyover to more locations worldwide</title>
@@ -985,15 +1793,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>HashiCorp confirms Terraform cloud breach, suspends services</title>
-<link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services</link>
-<guid isPermaLink="false">67cd38fafcd474881c7396311ec766d44a0b400419bfe18638407ff13f6b9c6d</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 23:05:10 +0000</pubDate>
-<description>IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]</description>
-</item>
-<item>
 <title>NASA's Mars Odyssey orbiter runs out of fuel after 25 years</title>
 <link>https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission</link>
 <guid isPermaLink="false">bb447e75f3efd6614871424bf60f09c51e5a2eedaee6a0ce021a3af2c1d3028b</guid>
@@ -1036,24 +1835,6 @@
 <description>Apple's lawyer argued streaming services like Spotify are "thriving" under its rules.</description>
 <enclosure url="https://www.engadget.com/img/gallery/apple-takes-its-2-billion-eu-fine-to-court/l-intro-1796855210.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/apple-takes-its-2-billion-eu-fine-to-court/l-intro-1796855210.jpg" medium="image"/>
-</item>
-<item>
-<title>Former product chief at X launches trust infrastructure startup called Foil</title>
-<link>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil</link>
-<guid isPermaLink="false">f48466bfe411d04bdbeb783bf806a599384004ce07a7fa26afe2573be6f489d8</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 22:26:39 +0000</pubDate>
-<description>A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.</description>
-</item>
-<item>
-<title>AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</title>
-<link>https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z</link>
-<guid isPermaLink="false">98e9787837f4dbf724b2c5cf5e1bcb0abc5c794fc5afd40954516b799b37556d</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 22:19:32 +0000</pubDate>
-<description>Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.</description>
 </item>
 <item>
 <title>Microsoft finally addresses years of complaints about Windows Search</title>
@@ -1122,24 +1903,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>Nvidia has reduced CEO Jensen Huang’s salary to $1</title>
-<link>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1</link>
-<guid isPermaLink="false">bb12f834999737dca6022ca0fe6ffa279eab8ca0d5274567f39313f570e4d345</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 21:48:56 +0000</pubDate>
-<description>In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.</description>
-</item>
-<item>
-<title>Oura faces U.S. patent setback in smart ring battle with Ultrahuman</title>
-<link>https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman</link>
-<guid isPermaLink="false">054a16514d1d330eaa22285fd7b3bb27ea623906a99cfa730195b0672cde7d7b</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 21:43:58 +0000</pubDate>
-<description>A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.</description>
-</item>
-<item>
 <title>Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar</title>
 <link>https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar</link>
 <guid isPermaLink="false">8199046b6f34279f9cf28e5684d60a0b0c466a029a4b1076149d8b9ea73f00df</guid>
@@ -1149,15 +1912,6 @@
 <description>Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/spaceballs6-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/spaceballs6-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>World Mechanics launches with $30 million to peer inside the AI that powers robots</title>
-<link>https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots</link>
-<guid isPermaLink="false">609f9e5f02005efe702f03f0e18abdb7df4d8dc4b82946dbddc41b353e941bd2</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 21:17:22 +0000</pubDate>
-<description>A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.</description>
 </item>
 <item>
 <title>Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</title>
@@ -1193,24 +1947,6 @@
 <media:content url="https://media.wired.com/photos/6b18168cfb467321a63eb98b/master/pass/120826-OpenAI%20Water%20Usage.jpg" medium="image"/>
 </item>
 <item>
-<title>Bare metal host Latitude.sh breach led to customer server hacks</title>
-<link>https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks</link>
-<guid isPermaLink="false">e573f4c3bc0d2a1f6213cd2f7545beffd76b631bfe4c0d0d8f8e3466306d3f8f</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 20:57:15 +0000</pubDate>
-<description>Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]</description>
-</item>
-<item>
-<title>Senator Hawley introduces a data center moratorium bill, the first from a Republican</title>
-<link>https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican</link>
-<guid isPermaLink="false">3feca6c9463e982886cea4da2a264c10be2528830284390f18769c0fb5b97c9b</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 20:53:13 +0000</pubDate>
-<description>Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.</description>
-</item>
-<item>
 <title>ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella</title>
 <link>https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella</link>
 <guid isPermaLink="false">a6484d8a1f4c9b7c65fd212584898a2de6462bef979b2a0595430cd2c5294881</guid>
@@ -1233,17 +1969,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Google-MIT-quantum-computer-1152x648.png" medium="image"/>
 </item>
 <item>
-<title>Polymarket is mounting a First Amendment defense against a ban in Utah</title>
-<link>https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah</link>
-<guid isPermaLink="false">fbfa40e7afef6af3ca1c6470cbd83a48f45cfb8f7c6e2bf6de92ad1a6e19c7ba</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 20:25:59 +0000</pubDate>
-<description>The prediction market platform argues it is actually a publisher.</description>
-<enclosure url="https://www.engadget.com/img/gallery/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/l-intro-1796847893.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/l-intro-1796847893.jpg" medium="image"/>
-</item>
-<item>
 <title>Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations</title>
 <link>https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms</link>
 <guid isPermaLink="false">366120a4aeb6feec27582f56e811c79677c42c1b97bc2554da8cf7d71c443e19</guid>
@@ -1253,15 +1978,6 @@
 <description>Court says 1988 video privacy law applies even when consumers don't buy a video.</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/paramount-water-tower-1152x648-1796846912.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/paramount-water-tower-1152x648-1796846912.jpg" medium="image"/>
-</item>
-<item>
-<title>You might be able to get an iPhone Duo for the holidays after all</title>
-<link>https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all</link>
-<guid isPermaLink="false">7b0c7e97a3b8a9f8ad12125a11b6ef9ed0fbd7e2e115844ce7c5cd200ecb4b4b</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 20:21:26 +0000</pubDate>
-<description>A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.</description>
 </item>
 <item>
 <title>Apple showcases French R&amp;D lab as Ternus meets astronaut who used iPhone aboard the ISS</title>
@@ -1275,35 +1991,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-grenoble.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>ClickFix attacks install OpenCode AI agent to steal victim’s data</title>
-<link>https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data</link>
-<guid isPermaLink="false">f012d9ff435b0dde9ad84cf4264435cd530fa19a7fca8aea223049e1f542a741</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 20:11:08 +0000</pubDate>
-<description>A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]</description>
-</item>
-<item>
-<title>AI’s Jevons paradox may be losing steam</title>
-<link>https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam</link>
-<guid isPermaLink="false">0de491219cfa48d446b876fa86fe81359819336a8a1f26087c09f4cc268d4345</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 20:04:30 +0000</pubDate>
-<description>New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.</description>
-</item>
-<item>
-<title>We finally have a trailer for Spaceballs 2 and it's got plenty of Rick Moranis</title>
-<link>https://www.engadget.com/2341365/we-finally-have-a-trailer-for-spaceballs-2-and-its-got-plenty-of-rick-moranis</link>
-<guid isPermaLink="false">db40824287ec4957817b6f9bba984efe6cd6bdc57de6de18d4e0ecaf26b70fe9</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 19:54:02 +0000</pubDate>
-<description>The film is inexplicably not titled The Search for More Money.</description>
-<enclosure url="https://www.engadget.com/img/gallery/we-finally-have-a-trailer-for-spaceballs-2-and-its-got-plenty-of-rick-moranis/l-intro-1796846008.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/we-finally-have-a-trailer-for-spaceballs-2-and-its-got-plenty-of-rick-moranis/l-intro-1796846008.jpg" medium="image"/>
-</item>
-<item>
 <title>The catastrophic New Glenn failure appears to have transformed Blue Origin</title>
 <link>https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin</link>
 <guid isPermaLink="false">932c8cc44eca7924cc9e38c6ae056d7a13a396d0c4091012c749e4326b35f5e0</guid>
@@ -1313,17 +2000,6 @@
 <description>Has the sleeping giant of the US space industry finally awoken?</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945-1152x648.jpeg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/0c66dd11-7311-4fe6-a5cb-e8162e45c945-1152x648.jpeg" medium="image"/>
-</item>
-<item>
-<title>The Guy Behind Siri Wants to Make Online Shopping Less Scammy</title>
-<link>https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe</link>
-<guid isPermaLink="false">06acd1353d83b3a406714d1b3e7c95a8a7f9426fc9c6f20e25f94fd242c23318</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 19:45:00 +0000</pubDate>
-<description>AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.</description>
-<enclosure url="https://media.wired.com/photos/6b1858f068fd8019a330952e/master/pass/AI-Lab-AI-Dream-of-Better-Internet-Business.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1858f068fd8019a330952e/master/pass/AI-Lab-AI-Dream-of-Better-Internet-Business.jpg" medium="image"/>
 </item>
 <item>
 <title>Apple cautions Apple Card users to take these four steps to protect account</title>
@@ -1381,17 +2057,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>Americans have majorly soured on AI this year, Pew poll finds</title>
-<link>https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds</link>
-<guid isPermaLink="false">725bc185a69b8e4de16d7016fc61ffd99681be6a4eb16b80dda4689d1e5d1ce4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 19:07:34 +0000</pubDate>
-<description>People are especially wary of its impact on the news and on human relationships.</description>
-<enclosure url="https://www.engadget.com/img/gallery/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/l-intro-1796843056.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/l-intro-1796843056.jpg" medium="image"/>
-</item>
-<item>
 <title>iOS 27’s Wallet app adds clever new feature I’ve needed many times before</title>
 <link>https://9to5mac.com/2026/12/09/ios-27s-wallet-app-adds-feature-that-will-make-you-want-to-use-apple-cash</link>
 <guid isPermaLink="false">897cdf37cbfd3d7a3b35ae18fb4179e0540e375370a69ec6c00e37f8af6b4d36</guid>
@@ -1401,17 +2066,6 @@
 <description>Apple Wallet is better than ever in iOS 27 thanks to a handful of new features , including a clever solution for splitting bills with friends and family that I’ve needed many times before. Here’s how it works. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-wallet-ios-27-app-icon-colors.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-wallet-ios-27-app-icon-colors.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Rivian owners can start using the Point to Point assisted driving system as soon as next week</title>
-<link>https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week</link>
-<guid isPermaLink="false">116f45c4700a664def8175316b9fdaee4332ce2f8e1ebad134b6ab2dbfc8bd19</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 18:25:58 +0000</pubDate>
-<description>The company also unveiled a robotaxi it's making for Uber.</description>
-<enclosure url="https://www.engadget.com/img/gallery/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/l-intro-1796840631.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/l-intro-1796840631.jpg" medium="image"/>
 </item>
 <item>
 <title>Kodak revives microfilm production as analog backup with 500-year shelf life</title>
@@ -1434,39 +2088,6 @@
 <description>Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg" medium="image"/>
-</item>
-<item>
-<title>Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban</title>
-<link>https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned</link>
-<guid isPermaLink="false">1bfa0c96023682e1547b6672ad73045deafe270ca0f433411804e849d5a8364d</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 17:25:52 +0000</pubDate>
-<description>The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.</description>
-<enclosure url="https://media.wired.com/photos/6b197c8b6ccd2e689075d489/master/pass/Business_Polymarket%20Says%20It&#x27;s%20Actually%20a%20Media%20Company%20So%20It%20Can&#x27;t%20Be%20Banned_v1.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b197c8b6ccd2e689075d489/master/pass/Business_Polymarket%20Says%20It&#x27;s%20Actually%20a%20Media%20Company%20So%20It%20Can&#x27;t%20Be%20Banned_v1.jpg" medium="image"/>
-</item>
-<item>
-<title>The new teaser for Apple's Neuromancer show is cyberpunk in all the right ways</title>
-<link>https://www.engadget.com/2341047/the-new-teaser-for-apples-neuromancer-show-is-cyberpunk-in-all-the-right-ways</link>
-<guid isPermaLink="false">823e11124a744644e1bf2fef3d73970b93ea077060ee87d4f2f42ea1e87e17b8</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 17:21:43 +0000</pubDate>
-<description>The original novel pretty much wrote the blueprint for this type of neo-noir.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-teaser-for-apples-neuromancer-show-is-cyberpunk-in-all-the-right-ways/l-intro-1796836844.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-teaser-for-apples-neuromancer-show-is-cyberpunk-in-all-the-right-ways/l-intro-1796836844.jpg" medium="image"/>
-</item>
-<item>
-<title>The Italian Space Agency will build a habitat for NASA's Moon Base</title>
-<link>https://www.engadget.com/2341033/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base</link>
-<guid isPermaLink="false">924aafc5c9d919c9378c73cffc78fcbf57c7c406dadf7a7fd76ba93f2235f799</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 17:16:11 +0000</pubDate>
-<description>Humans could be living on the moon for up to 30 days at a time by 2032.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base/l-intro-1796836519.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base/l-intro-1796836519.jpg" medium="image"/>
 </item>
 <item>
 <title>Apple releases beautiful new wallpaper for iPhone and Mac, download here</title>
@@ -1513,17 +2134,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-Apple-watch-AirPods-HomePod-mini-2.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>The first Sonic the Hedgehog 4 trailer is filled with time travel shenanigans</title>
-<link>https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans</link>
-<guid isPermaLink="false">a6d4a8f073a4f9a18a9c4d684bfc7c18012990307a883934bd2a00d21b256a4d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 16:25:58 +0000</pubDate>
-<description>Interestingly, there are barely any humans in the footage.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/l-intro-1796833359.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/l-intro-1796833359.jpg" medium="image"/>
-</item>
-<item>
 <title>Apple reveals this year’s most downloaded apps for iPhone and iPad</title>
 <link>https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad</link>
 <guid isPermaLink="false">d4488e2c7304ebcdc8737aea9e4885c4209750a00fe3685dc05cf19860adc966</guid>
@@ -1557,26 +2167,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/neuromancer-logo-trailer.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE</title>
-<link>https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce</link>
-<guid isPermaLink="false">78b86ccb54315936668249b3b5c83ff55df8c7c063dd1fb7a7813e5f73ef5d89</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 15:52:58 +0000</pubDate>
-<description>A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]</description>
-</item>
-<item>
-<title>Spotify lays off 400 workers as it reduces its headcount by 5 percent</title>
-<link>https://www.engadget.com/2340845/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent</link>
-<guid isPermaLink="false">bf3488dcbcad3385f97b2e249dd76911d416cbbdd9885bc244b826ca3674333b</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 15:43:38 +0000</pubDate>
-<description>The company said up to another 250 jobs are at risk.</description>
-<enclosure url="https://www.engadget.com/img/gallery/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent/l-intro-1796830850.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent/l-intro-1796830850.jpg" medium="image"/>
-</item>
-<item>
 <title>iOS 27.3 has three new changes just added this week</title>
 <link>https://9to5mac.com/2026/12/09/ios-27-3-has-three-new-changes-just-added-this-week</link>
 <guid isPermaLink="false">40c2f55e0bff3ed29bb6be031982fabe6de27128eb2b2cda73ed750b2719358b</guid>
@@ -1597,37 +2187,6 @@
 <description>The Mac picked up a lot more than new hardware in 2026. Here’s a look back at the new apps and significant updates that gave Mac users more ways to work, create, and play this year. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mac-apps-2026.webp?w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mac-apps-2026.webp?w=1600" medium="image"/>
-</item>
-<item>
-<title>Chiding EPA, scientists say it’s clear climate change impacts health</title>
-<link>https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health</link>
-<guid isPermaLink="false">a834442a12e2b384d66cb0d490db3008d563aea3389c62a8c901eba382110f61</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 15:13:00 +0000</pubDate>
-<description>Review calls emissions an “indisputable danger to human health.”</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726-1024x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2192313726-1024x648.jpg" medium="image"/>
-</item>
-<item>
-<title>What Social Engineering Attacks in 2026 Taught Us About Identity Security</title>
-<link>https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security</link>
-<guid isPermaLink="false">b03cedcbb71633449922706dc6b81024938fa19e85a752ef867c83ab158485da</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 15:01:11 +0000</pubDate>
-<description>Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]</description>
-</item>
-<item>
-<title>A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.</title>
-<link>https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial</link>
-<guid isPermaLink="false">0b5a452d2ef1c154a09aac15e33b07a18df361a11fafddc75068beef12b74bc4</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 14:58:49 +0000</pubDate>
-<description>Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308159837-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian</title>
@@ -1674,39 +2233,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/the-wanted-man-hugh-laurie.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>The UK Plans to Arm Police With £120 Million Worth of Weapons</title>
-<link>https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons</link>
-<guid isPermaLink="false">d9935f6c10aeaf896305dd3b1a0cfa3e367a215685473acd834d92e7d2586475</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 14:02:25 +0000</pubDate>
-<description>Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.</description>
-<enclosure url="https://media.wired.com/photos/6b17f65d3cef18d97c9142a8/master/pass/GettyImages-2278007324.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b17f65d3cef18d97c9142a8/master/pass/GettyImages-2278007324.jpg" medium="image"/>
-</item>
-<item>
-<title>Bee Eclipse review: A $100 AI note-taker with lots of room for improvement</title>
-<link>https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve</link>
-<guid isPermaLink="false">a9442704e2d79696101e91c4f29bcd762fd1db1130b99a686bcab5a668769b21</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
-<description>Setting aside privacy and social contract concerns, for the generated summaries and suggested actions to be useful, the transcriptions must first be good.</description>
-<enclosure url="https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/l-intro-1796823878.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/bee-eclipse-review-a-100-ai-note-taker-with-lots-of-room-for-improvement/l-intro-1796823878.jpg" medium="image"/>
-</item>
-<item>
-<title>Amazon Bee Eclipse Review: AI Notetaking Assistant</title>
-<link>https://www.wired.com/review/amazon-bee-eclipse</link>
-<guid isPermaLink="false">f9463622c60451d26f9589854434f8f72819c6a313bf75bd8b7b2d0e7636e52a</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
-<description>The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.</description>
-<enclosure url="https://media.wired.com/photos/6b18e21a06a00b2115a8d778/master/pass/Review--Amazon-Bee-Eclipse.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b18e21a06a00b2115a8d778/master/pass/Review--Amazon-Bee-Eclipse.jpg" medium="image"/>
-</item>
-<item>
 <title>You can run Grand Theft Auto V on an M5 MacBook Pro, but have to really want to</title>
 <link>https://9to5mac.com/2026/12/09/you-can-run-grand-theft-auto-v-on-an-m5-macbook-pro-but-have-to-really-want-to</link>
 <guid isPermaLink="false">f5bf2c4ca328939a77be43383e757407450bab92db419492c292eb1fe5026619</guid>
@@ -1727,17 +2253,6 @@
 <description>Apple was fined $2 billion back in 2024 for what the EU described as “abusive” App Store rules after Spotify filed an antitrust complaint. In its appeal against the award, Apple has today told the court that the ruling “stretched the law beyond breaking point.” The €1.84B ($2B) sum demanded by the EU was controversial because it took the actual calculated penalty of €40 million and then added a further €1.8 billion as a deterrent … more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-says-EU-stretched-antitrust-law-beyond-breaking-point-in-2B-Spotify-case.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-says-EU-stretched-antitrust-law-beyond-breaking-point-in-2B-Spotify-case.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded</title>
-<link>https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded</link>
-<guid isPermaLink="false">1dd6fe70473097874f73f4730e9639d30767047e78a858da7e5d33215a9f513f</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
-<description>Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.</description>
-<enclosure url="https://media.wired.com/photos/6b18b5d2e4cdec1f3aeb752f/master/pass/The%20Malware%20Iran%20Used%20to%20Hack%20US%20Water%20Utilities%20Was%20Disruptive,%20Simple,%20and%20Likely%20AI-Coded_v2.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b18b5d2e4cdec1f3aeb752f/master/pass/The%20Malware%20Iran%20Used%20to%20Hack%20US%20Water%20Utilities%20Was%20Disruptive,%20Simple,%20and%20Likely%20AI-Coded_v2.jpg" medium="image"/>
 </item>
 <item>
 <title>Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root</title>
@@ -1762,50 +2277,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-prices.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>The Best Motorola Phones, From Signature 27 to Razr (2026)</title>
-<link>https://www.wired.com/story/best-motorola-phones</link>
-<guid isPermaLink="false">bce338cfb37f087cefe5ff6076d5eb52bd62d16f36e898190c8962d6822b32c5</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 12:15:00 +0000</pubDate>
-<description>Motorola phones may seem old-school, but they come in fun colors and run the gamut from flagship specs and flip phones to budget bargains.</description>
-<enclosure url="https://media.wired.com/photos/6a65704ee4686706ae9bc6ec/master/pass/Motorola-Razr-2026-Family-SOURCE-Julian-Chokkattu.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6a65704ee4686706ae9bc6ec/master/pass/Motorola-Razr-2026-Family-SOURCE-Julian-Chokkattu.jpg" medium="image"/>
-</item>
-<item>
-<title>Vinyl in 2026: The state of an unlikely music-industry survivor</title>
-<link>https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor</link>
-<guid isPermaLink="false">ce26a11ac97e2106db3f43e144180456cd6e1ebed908a91fddbdfbd8d720e98a</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 12:00:04 +0000</pubDate>
-<description>And what do you need if you want to join in on the fun?</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_6145-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/IMG_6145-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter</title>
-<link>https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter</link>
-<guid isPermaLink="false">efd572719327bcfb88aa88f6c7015353e823227b2d279b5e3e30de2c0b18214e</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>Mohammad Muzahir, who leaked a crypto scam compound’s secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize—and he’s co-developing a video game about his experience.</description>
-<enclosure url="https://media.wired.com/photos/6b1895a65ec52daf18d57a30/master/pass/web_FF_Redbull__SMK7032%20copy.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1895a65ec52daf18d57a30/master/pass/web_FF_Redbull__SMK7032%20copy.jpg" medium="image"/>
-</item>
-<item>
-<title>New York Is Using AI to Clean Up ‘Policy Sludge’</title>
-<link>https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge</link>
-<guid isPermaLink="false">61c55d7bbd32720200ca0bd048cbd285cbaa55e7b799f106a3ddd98bf55ac817</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.</description>
-<enclosure url="https://media.wired.com/photos/6b182e704bf8d97f31430e27/master/pass/GettyImages-2203086214.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b182e704bf8d97f31430e27/master/pass/GettyImages-2203086214.jpg" medium="image"/>
-</item>
-<item>
 <title>Turn NASA’s stunning Roman images into your own Vision Pro Environments</title>
 <link>https://9to5mac.com/2026/12/09/nasa-roman-vision-pro-environments-visionos-27</link>
 <guid isPermaLink="false">968429dbffa0427c9043ca8f6555e37d3dcd7f1981874ae5ae0725c5ff942db8</guid>
@@ -1815,37 +2286,6 @@
 <description>Earlier this week, we shared NASA’s beautiful new Roman telescope images as wallpapers for iPhone, iPad, and Mac . Apple Vision Pro owners have another great use for them: creating your own Environments in visionOS 27. I’ve been trying this with the new images, and it works incredibly well. Here’s how to bring a little more of the universe into your Vision Pro. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/NASA-Roman-Vision-Pro-personal-Environment-Carina.png?w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/NASA-Roman-Vision-Pro-personal-Environment-Carina.png?w=1600" medium="image"/>
-</item>
-<item>
-<title>Microsoft resolves SQL Server issues caused by Windows updates</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates</link>
-<guid isPermaLink="false">8f29a31c73e5d63398af3b8ecc30326525854defc6e5074ea083dd9ff252a40d</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 11:56:28 +0000</pubDate>
-<description>Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]</description>
-</item>
-<item>
-<title>I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup</title>
-<link>https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends</link>
-<guid isPermaLink="false">3c0e006d16dafe82991c267f50133e106e8dddb489cdd4935c3941265c25f2ca</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 11:45:00 +0000</pubDate>
-<description>The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?</description>
-<enclosure url="https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b18a18baecda41e31b1995a/master/pass/Ex-Bot-AI-Culture.jpg" medium="image"/>
-</item>
-<item>
-<title>AirPods Pro 3 Are Still at Their Black Friday Price</title>
-<link>https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026</link>
-<guid isPermaLink="false">fc15e831bedd01b0ceed06392e2b1692ec14d62676f1e5326bd109da640b4a03</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 11:45:00 +0000</pubDate>
-<description>Cyber Monday is over, but these top-tier earbuds have quietly remained at $150, their lowest price ever.</description>
-<enclosure url="https://media.wired.com/photos/6b18a4814b932b9ffef44955/master/pass/12-Days-of-Deals--AirPods-Pro-3.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b18a4814b932b9ffef44955/master/pass/12-Days-of-Deals--AirPods-Pro-3.jpg" medium="image"/>
 </item>
 <item>
 <title>The Top 5 Predictions for AI Penetration Testing in 2027</title>
@@ -1879,28 +2319,6 @@
 <description>Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. "The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png" medium="image"/>
-</item>
-<item>
-<title>Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of</title>
-<link>https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot</link>
-<guid isPermaLink="false">fb70454a157e787a0d2fb05078b90389e41c1ffd79c9e77968910339cbbb415a</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
-<description>Maybe it’s an antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future.</description>
-<enclosure url="https://media.wired.com/photos/6b18561906a00b2115a8d46a/master/pass/WIRED_final_header%20(1).jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b18561906a00b2115a8d46a/master/pass/WIRED_final_header%20(1).jpg" medium="image"/>
-</item>
-<item>
-<title>Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value</title>
-<link>https://www.wired.com/review/lectric-xpedition2</link>
-<guid isPermaLink="false">0d4bd68857affd050121ddc1666efef52776bc73969bbe7628b942c2c93b19d5</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 10:34:00 +0000</pubDate>
-<description>Sure, there are many better options, but not for $1,400.</description>
-<enclosure url="https://media.wired.com/photos/6b18e1522124ff6bb9f4e3a8/master/pass/Review--Lectric-Xpedition-2.0.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b18e1522124ff6bb9f4e3a8/master/pass/Review--Lectric-Xpedition-2.0.jpg" medium="image"/>
 </item>
 <item>
 <title>IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers</title>
@@ -1945,127 +2363,6 @@
 <description>Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg" medium="image"/>
-</item>
-<item>
-<title>Rover Promo Codes and Referral Deals for December 2026</title>
-<link>https://www.wired.com/story/rover-promo-code</link>
-<guid isPermaLink="false">6fe16afa97879ad12ac1fcfbaeb35b06c70a2fed08d5e3c96cc11bb037efb4ed</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Score your Rover promo code for December 2026.</description>
-<enclosure url="https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png" medium="image"/>
-</item>
-<item>
-<title>Walmart Promo Codes: 20% Off for December 2026</title>
-<link>https://www.wired.com/story/top-walmart-promo-codes</link>
-<guid isPermaLink="false">8877d1d22e66923e9a743f2acfcad037e8660850f972881de723256107daf77c</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.</description>
-<enclosure url="https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg" medium="image"/>
-</item>
-<item>
-<title>Udemy Coupon Codes: 20% Off December 2026</title>
-<link>https://www.wired.com/story/udemy-promo-code</link>
-<guid isPermaLink="false">bdf16745c1dc381e10dcaac97140ef7acd4454b353e4aef36658bb375c37260f</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.</description>
-<enclosure url="https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png" medium="image"/>
-</item>
-<item>
-<title>Instacart Promo Code: $15 Off | December 2026</title>
-<link>https://www.wired.com/story/instacart-promo/code</link>
-<guid isPermaLink="false">bfb4a56914eab186d807b48b4055e006475ac7a924ac7d411b91473969b5797f</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Find the best Instacart promo code for massive savings in December 2026.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png" medium="image"/>
-</item>
-<item>
-<title>Expedia Coupons: 50% Off</title>
-<link>https://www.wired.com/story/expedia-coupon</link>
-<guid isPermaLink="false">05eec51210a6e120d1a88dc197213715e91bbe20738fc82f355c5e304ba9c74f</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Book your next getaway with Expedia and get up to 75% off your stay, with or without a promo code.</description>
-<enclosure url="https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
-</item>
-<item>
-<title>Best Buy Discount Codes: 60% Off</title>
-<link>https://www.wired.com/story/best-buy-discount-code</link>
-<guid isPermaLink="false">7eb17bb83e8c7c6ad205db59abf5096e4ea9696da30c70cf1a7bf350dc2358b9</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.</description>
-<enclosure url="https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png" medium="image"/>
-</item>
-<item>
-<title>Whoop Promo Codes: 20% Off This December 2026</title>
-<link>https://www.wired.com/story/whoop-promo-code</link>
-<guid isPermaLink="false">7c04637af369d539c1abe707bdc74904b614218285b3ed90dd35c575f2c93897</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.</description>
-<enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
-</item>
-<item>
-<title>eBay Coupons: 20% Off in December 2026</title>
-<link>https://www.wired.com/story/ebay-coupon-code</link>
-<guid isPermaLink="false">c6105ba8f6b8195afed164bff94ab8a590c290c90e6d6ba934659bbc868037a0</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.</description>
-<enclosure url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
-</item>
-<item>
-<title>HP Coupon Codes and Deals December 2026</title>
-<link>https://www.wired.com/story/hp-coupon-code</link>
-<guid isPermaLink="false">ab048b1690ffbd1040e79d315bc85b27ae0a3171cd4d90b899e1507dff4da139</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png" medium="image"/>
-</item>
-<item>
-<title>Casetify Promo Codes | 15% Off December 2026</title>
-<link>https://www.wired.com/story/casetify-promo-code</link>
-<guid isPermaLink="false">88c569670f688a0ac1e756ad5a41ceae0b54d9915345df14b3fb048b2778be0b</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Keep your phone protected and your wallet happy with these proven strategies to secure a Casetify promo code, student discount, and sitewide deals.</description>
-<enclosure url="https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png" medium="image"/>
-</item>
-<item>
-<title>Braun Promo Codes: 15% Off December 2026</title>
-<link>https://www.wired.com/story/braun-promo-code</link>
-<guid isPermaLink="false">69c5ba9e71f978511e9b16193ccd528e3ba3b973d07ee9f6c37b2dea98c89222</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<description>Unlock exclusive savings on Braun IPL, shavers, and grooming products. Find verified Braun promo codes and expert tips to maximize your discounts.</description>
-<enclosure url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" medium="image"/>
 </item>
 <item>
 <title>Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography</title>
@@ -2132,28 +2429,6 @@
 <description>Apple researchers have developed a new family of AI video generation models called FastFrames, designed to allow real-time interaction with AI-generated video. Here are the details. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fastframes-mac.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fastframes-mac.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Man lands in ICU after eating bear meat salad riddled with sinister worms</title>
-<link>https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms</link>
-<guid isPermaLink="false">d77adfa2b81e654295701687bc6b301663e079e4b5c2eb2277594bc9ff51235b</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 23:27:28 +0000</pubDate>
-<description>In a bear vs. human vs. worms matchup, the worms have a sinister edge.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>Outlook classic users will dodge a 2027 forced migration bullet</title>
-<link>https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration</link>
-<guid isPermaLink="false">b6f2ee7458d9471ecabe48f3b2e35fdb249615f8c59e2d25b15a282de26f0bfa</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 23:09:00 +0000</pubDate>
-<description>Microsoft hands migration control to IT administrators.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png" medium="image"/>
 </item>
 <item>
 <title>OpenAI rolls out Dotmail email addresses for ChatGPT Dots, here’s how to set it up</title>
@@ -2662,171 +2937,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>iOS 27.3 has four exciting new features for iPhone Duo</title>
-<link>https://9to5mac.com/2026/12/07/ios-27-3-has-four-exciting-new-features-for-iphone-duo</link>
-<guid isPermaLink="false">4292f700befc2417aa754329bdd87364d5405347904900c0162e36be6101f094</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 22:36:36 +0000</pubDate>
-<description>iOS 27.3 is full of new features for iPhone users, such as the redesigned Health app, new Siri AI and Apple Intelligence features, and a revamped StandBy experience. For iPhone Duo users specifically, the update adds even more. Here’s everything iOS 27.3 adds for the iPhone Duo. 9to5Mac is supported by Sony : The Sony WH-1000XM6 feature ANC, adaptive transparency, a foldable design and up to 30 hours of battery life. Shop now and save over $100 . more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-05.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-05.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>The New York Times is buying Letterboxd for $330 million</title>
-<link>https://9to5mac.com/2026/12/07/the-new-york-times-is-buying-letterboxd-for-330-million</link>
-<guid isPermaLink="false">7d801c6f5d84d536482d669dab806371334ad10acb2a062329e888987c623bfd</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 22:32:16 +0000</pubDate>
-<description>The New York Times confirmed today that it has reached an agreement to acquire the popular film discovery and social networking platform Letterboxd. Here are the details. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/letterboxd-logo-v-neg-rgb-1000px.png?w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/letterboxd-logo-v-neg-rgb-1000px.png?w=1600" medium="image"/>
-</item>
-<item>
-<title>New Hampshire reviews Apple Watch AI features over recording consent concerns</title>
-<link>https://9to5mac.com/2026/12/07/new-hampshire-reviews-apple-watch-ai-features-over-recording-consent-concerns</link>
-<guid isPermaLink="false">423c0f56d8e221fd1ed2727fc9859faffe82fc6f61725c1844f912d467fc7d0c</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 22:01:50 +0000</pubDate>
-<description>404 Media reports that the New Hampshire Department of Justice is reviewing the Apple Watch’s new always-listening AI features and has contacted Apple about their potential implications under state law. Here are the details. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-live-rewind-demo.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/09/apple-watch-live-rewind-demo.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>CarPlay’s growing AI app lineup now includes Muse</title>
-<link>https://9to5mac.com/2026/12/07/carplays-growing-ai-app-lineup-now-includes-muse</link>
-<guid isPermaLink="false">a51e2b588307b4a5bf29ed5cb3bb4df65c6971e1a49498e51c2df29c3bad0055</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 21:25:31 +0000</pubDate>
-<description>In addition to launching in the EU today, Meta’s Muse AI assistant now works with Apple CarPlay. This brings another option for voice conversations to your car’s built-in display. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/muse-carplay.webp?w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/muse-carplay.webp?w=1600" medium="image"/>
-</item>
-<item>
-<title>Raycast can now automate tasks across websites and your Mac</title>
-<link>https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac</link>
-<guid isPermaLink="false">5f9465d1bbb66b66f1c44ed6cbc0bf2a53bd6205b0f73342ada7c129424e0188</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 21:01:37 +0000</pubDate>
-<description>In a recent update, Raycast’s browser extension got the ability to take control of browser tabs and carry out multi-step workflows on the user’s behalf. Here are the details. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-browser.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-browser.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Apple reportedly looking into touchscreen MacBook Pro eye discomfort complaints</title>
-<link>https://9to5mac.com/2026/12/07/apple-reportedly-looking-into-touchscreen-macbook-pro-eye-discomfort-complaints</link>
-<guid isPermaLink="false">73bbc62b2f95f4d977a2f38dbdb1859f903361e80616c7a32693f39380db7ca4</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 20:20:47 +0000</pubDate>
-<description>Apple is reportedly reaching out to owners of the new MacBook Pro with PROLED XDR Display following complaints of eye strain and other symptoms experienced while using the device. Here are the details. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-hero-angle-2.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-hero-angle-2.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>MagSafe Monday: ESR teams up with Craig &amp; Karl on artist-designed MagSafe cases and wallets</title>
-<link>https://9to5mac.com/2026/12/07/magsafe-monday-esr-teams-up-with-craig-karl-on-artist-designed-magsafe-cases-and-wallets</link>
-<guid isPermaLink="false">08ba773a178848c5b72c70635b648031cc1d31409e8638994e71c96eaf8941c6</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 19:57:00 +0000</pubDate>
-<description>Most MagSafe gear is designed to somewhat disappear in clear or black color options that blend in with the iPhone. ESR’s new Pocket Full of Joy collection takes the complete opposite approach. It’s a collaboration with the artist duo Craig &amp; Karl that puts their playful artwork on a MagSafe case and three magnetic wallets. Craig &amp; Karl work out of New York and London, and their work has been shown at places such as the Museum of the Moving Image in New York and the Musée de la Publicité in Paris. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/ESR-Pocket-2.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/ESR-Pocket-2.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>iOS 27.3 adds brand new app icon in RC for unreleased Apple app</title>
-<link>https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app</link>
-<guid isPermaLink="false">c798a4272fae3f8fad8749f07376a2335315743d71b6366a38ec623c5d8d0e62</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 19:38:49 +0000</pubDate>
-<description>iOS 27.3’s RC (release candidate) debuted today , and Andreas Storm discovered it includes a hidden new app icon for an unreleased ‘Soundscapes’ app. Here’s what we know so far. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-app-icon-ios-27-3.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-app-icon-ios-27-3.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>iOS 27.3 to add ChatGPT, Claude, more to Apple HomeView per leak</title>
-<link>https://9to5mac.com/2026/12/07/ios-27-3-to-add-chatgpt-claude-more-to-apple-homeview-per-leak</link>
-<guid isPermaLink="false">f0af4f8e5c402099c5a5dee99a40ac2ff05f4ebe0eb99e646a2d57a20c352933</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 18:53:19 +0000</pubDate>
-<description>The iOS 27.3 RC is here , and leaker pdfu discovered that it enables support for third-party AI chatbots like ChatGPT and Claude on Apple’s HomeView—when paired with HomeView 27.3 software. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall-mounted-model.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/homeview-wall-mounted-model.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out</title>
-<link>https://9to5mac.com/2026/12/07/fourth-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out</link>
-<guid isPermaLink="false">0abb91779e9416b49bd2dcba2cfbae7a2b6259c91815f46d11a4664f4dd4dcb4</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 18:31:45 +0000</pubDate>
-<description>In addition to the first Release Candidate for macOS 27.3 , Apple is rolling out the fourth developer and public RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4. Here are the details. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2025/06/macOS-26-Tahoe-purple.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2025/06/macOS-26-Tahoe-purple.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Apple releases macOS 27.3 RC, here’s what’s coming</title>
-<link>https://9to5mac.com/2026/12/07/apple-releases-macos-27-3-rc-heres-whats-coming</link>
-<guid isPermaLink="false">135a7d8bca7ef9da446ac2378c83b3935912e7adf067ef267f18b25e532634ca</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 18:24:45 +0000</pubDate>
-<description>After three betas , Apple is now rolling out the first release candidate for macOS 27.3. Here’s what to expect. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macOS-27.3-rc.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macOS-27.3-rc.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Apple releases iPadOS 27.3 RC, plus watchOS 27.3 and more</title>
-<link>https://9to5mac.com/2026/12/07/apple-releases-ipados-27-3-rc-plus-watchos-27-3-and-more</link>
-<guid isPermaLink="false">c0846fa7f370e90286cb6e69d3eb03032bdc6f63ac49557d2bd98655036a13d5</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 18:20:27 +0000</pubDate>
-<description>Apple is rolling out the RC (release candidate) builds of iPadOS 27.3, watchOS 27.3, and more 27.3 software updates. Here’s what to expect. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iPadOS-27.3-rc.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iPadOS-27.3-rc.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Apple releases iOS 27.3 RC for iPhone</title>
-<link>https://9to5mac.com/2026/12/07/apple-releases-ios-27-3-rc-for-iphone</link>
-<guid isPermaLink="false">748dc0b1e16d0ac61aa75cb20fba98a97516765b47d7b0107b91d7f791fa259e</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 18:20:05 +0000</pubDate>
-<description>Apple has released the first iOS 27.3 release candidate for iPhone. The update brings a redesigned Health app, expanded Siri AI capabilities, new features for iPhone Duo, and more. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-rc.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-rc.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Apple TV has ‘Best Drama’ Golden Globe nominee, two in ‘Best Comedy’</title>
-<link>https://9to5mac.com/2026/12/07/apple-tv-has-best-drama-golden-globe-nominee-two-in-best-comedy</link>
-<guid isPermaLink="false">de81f5c513d0de49ac302c61a91849209980fd4b272c3a24f9b16c54bd320365</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 18:19:21 +0000</pubDate>
-<description>The 84th Annual Golden Globe Awards announced nominees today, and Apple TV scored 16 nominations total —including three series competing for the top awards of Best Drama and Best Musical or Comedy. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-tv-sunset-mountains.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/05/apple-tv-sunset-mountains.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Apple Watch keeps getting smarter with six popular app launches</title>
-<link>https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches</link>
-<guid isPermaLink="false">5ef5ae61d51d6633f078c0756aed2b359bf3fa4911e1dba9395064e5cde7f9a2</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 17:50:30 +0000</pubDate>
-<description>Since summer, Apple Watch ( currently on sale from $199) has picked up new ways to talk to AI assistants, capture meeting notes, and keep up with connections. These six app launches show how Apple Watch keeps getting smarter. Which are you using already? more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/Granola-Apple-Watch.webp?w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/Granola-Apple-Watch.webp?w=1600" medium="image"/>
-</item>
-<item>
 <title>AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
 <link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
 <guid isPermaLink="false">c70e756845d948e9cdbc32106a7b38e2f34615654df41b85fe9073daabb2788f</guid>
@@ -2836,17 +2946,6 @@
 <description>An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last." According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png" medium="image"/>
-</item>
-<item>
-<title>Google Photos Recap 2026 rolling out on Android &amp; iOS</title>
-<link>https://9to5google.com/2026/12/07/google-photos-recap-2026</link>
-<guid isPermaLink="false">12e0086516450063e9459b1710665af7cc92fafda8cc7fbb8e0de511d4e1a95c</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 16:42:30 +0000</pubDate>
-<description>The 2026 Google Photos Recap marks the app’s third annual edition and is beginning to roll out today. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Google-Photos-Recap-2026-cover.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Google-Photos-Recap-2026-cover.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
 <title>⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</title>
@@ -2968,104 +3067,5 @@
 <description>Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png" medium="image"/>
-</item>
-<item>
-<title>Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html</link>
-<guid isPermaLink="false">c73bbbf48813a4cb195ca59699370d93ece7dc53659f3af6284ac8084da35f15</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Sat, 05 Dec 2026 11:04:59 +0000</pubDate>
-<description>The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg" medium="image"/>
-</item>
-<item>
-<title>Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</title>
-<link>https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html</link>
-<guid isPermaLink="false">7f0a00258ceb5ee517446c0df4372453d321ba73092c38f8d0fc932babfb6a57</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Sat, 05 Dec 2026 05:55:22 +0000</pubDate>
-<description>A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png" medium="image"/>
-</item>
-<item>
-<title>CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation</title>
-<link>https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html</link>
-<guid isPermaLink="false">161b9f91c0fec8d8ee8529e68d9a285ec6888ed2811f72cffcf2ee981c3821fd</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Sat, 05 Dec 2026 05:51:09 +0000</pubDate>
-<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png" medium="image"/>
-</item>
-<item>
-<title>Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</title>
-<link>https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html</link>
-<guid isPermaLink="false">aed08a179ce440aa9683a516983a2f48e505716bede0ff91fb799b1fe284ea61</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 16:16:11 +0000</pubDate>
-<description>Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png" medium="image"/>
-</item>
-<item>
-<title>GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</title>
-<link>https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html</link>
-<guid isPermaLink="false">b28747164e9327a58aaa6e8da94e3d161e31468b6f32ce3983b380aa66f3b0c4</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 12:02:04 +0000</pubDate>
-<description>A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png" medium="image"/>
-</item>
-<item>
-<title>Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</title>
-<link>https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html</link>
-<guid isPermaLink="false">5b341a7601546984b0bfb528771f591638cc435dd334d30c649427ff477a8cc9</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 11:36:14 +0000</pubDate>
-<description>Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg" medium="image"/>
-</item>
-<item>
-<title>ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway</title>
-<link>https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html</link>
-<guid isPermaLink="false">6dcd4befc65ad7fc3c854e3cc617ae1fdbf2d52c721ae7d165c5c2de1f51704c</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 11:01:47 +0000</pubDate>
-<description>On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg" medium="image"/>
-</item>
-<item>
-<title>New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</title>
-<link>https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html</link>
-<guid isPermaLink="false">1d81972618967979a5ac2338f3acd771f76c61387f325987e374e88d28053dc4</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 07:26:58 +0000</pubDate>
-<description>An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png" medium="image"/>
-</item>
-<item>
-<title>U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs</title>
-<link>https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html</link>
-<guid isPermaLink="false">793940aac370e01bc7e6aa55904d72a974ac078699284875ee6b300cb3b6e8e4</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Fri, 04 Dec 2026 07:08:57 +0000</pubDate>
-<description>The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png" medium="image"/>
 </item>
 </channel></rss>
