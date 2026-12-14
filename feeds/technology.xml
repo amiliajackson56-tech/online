@@ -4,6 +4,169 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</title>
+<link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
+<guid isPermaLink="false">891a414a100159e549045f1787f6175dbef91261724568708b7b6a3cf57e9cb4</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 10:03:00 +0000</pubDate>
+<description>Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. "In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg" medium="image"/>
+</item>
+<item>
+<title>Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against</title>
+<link>https://www.wired.com/story/axon-taser-drone-face-recognition-investigation</link>
+<guid isPermaLink="false">71c10ff206ef807e4f43c7ab1a5ec068444e7d6f897de03e8cac3b3e0c13d552</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+<description>Axon has tested adding face recognition to body cameras, license plate readers to Amazon Ring doorbells, and Taser-equipped drones to its fleet, a WIRED investigation found.</description>
+<enclosure url="https://media.wired.com/photos/6b1c6f0e053783f18a68be8c/master/pass/Security_Scoop-Police-TechGiantAxonIsTestingSurveillance.gif" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c6f0e053783f18a68be8c/master/pass/Security_Scoop-Police-TechGiantAxonIsTestingSurveillance.gif" medium="image"/>
+</item>
+<item>
+<title>India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027</title>
+<link>https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html</link>
+<guid isPermaLink="false">7adcdbc751aa44943b14e9926dac38f7f54db1290163a3fb2d1645318de19e7d</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 09:28:23 +0000</pubDate>
+<description>The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. "Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg" medium="image"/>
+</item>
+<item>
+<title>Microsoft releases emergency fix for Windows Bluetooth issues</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues</link>
+<guid isPermaLink="false">bbb5f9d765aee0325026069458ba7003c68d139d44eafbd38b371cd435d48e35</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 08:44:29 +0000</pubDate>
+<description>Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]</description>
+</item>
+<item>
+<title>Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex</title>
+<link>https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html</link>
+<guid isPermaLink="false">7bb9572f2d6a1cc7a8368cae972d5c80fc37cbf94ffc596247b94f37ff041ab6</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 07:57:25 +0000</pubDate>
+<description>Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg" medium="image"/>
+</item>
+<item>
+<title>Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches</title>
+<link>https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html</link>
+<guid isPermaLink="false">61c2d53483995818eb8f66d8bd9710825cc3ef5fc3f6bda58cf7467b9b83e9f9</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 07:48:35 +0000</pubDate>
+<description>Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. "Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg" medium="image"/>
+</item>
+<item>
+<title>How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone</title>
+<link>https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone</link>
+<guid isPermaLink="false">2d60965df42c780d152ecd68cdd6f4da4647688c5810183daef0797568a8494e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 01:30:00 +0000</pubDate>
+<description>A hidden tool can help you locate spots your network doesn't reach.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/l-intro-1796419626.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/l-intro-1796419626.jpg" medium="image"/>
+</item>
+<item>
+<title>What personal computers looked like in the '80s vs. today</title>
+<link>https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today</link>
+<guid isPermaLink="false">5cff7f3831911aa03d26bc34b71864c9891f1177feb4547f51f4cd2b8bb6486e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 01:00:00 +0000</pubDate>
+<description>PC pricing, power and aesthetics have changed drastically since the 1980s.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-personal-computers-looked-like-in-the-80s-vs-today/l-intro-1796406510.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-personal-computers-looked-like-in-the-80s-vs-today/l-intro-1796406510.jpg" medium="image"/>
+</item>
+<item>
+<title>One leftover folder could be hogging gigabytes after a Windows 11 update</title>
+<link>https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update</link>
+<guid isPermaLink="false">22596b131265fb9243547bb6b8cc8a1a52d2e8dd2be00aeda07f93bf2a364ceb</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 00:45:00 +0000</pubDate>
+<description>Windows.old is likely the culprit.</description>
+<enclosure url="https://www.engadget.com/img/gallery/one-leftover-folder-could-be-hogging-gigabytes-after-a-windows-11-update/l-intro-1796741098.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/one-leftover-folder-could-be-hogging-gigabytes-after-a-windows-11-update/l-intro-1796741098.jpg" medium="image"/>
+</item>
+<item>
+<title>The clever way you can turn any smartphone into a pocket-sized thermal camera</title>
+<link>https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera</link>
+<guid isPermaLink="false">dd21f0cb04790b4d915d3ce29e11cb15677deb42d98d1299ba8f30701dd2e79a</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 00:30:00 +0000</pubDate>
+<description>Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-clever-way-you-can-turn-any-smartphone-into-a-pocket-sized-thermal-camera/l-intro-1796746270.jpg" medium="image"/>
+</item>
+<item>
+<title>Never do these 10 things while on public Wi-Fi</title>
+<link>https://www.engadget.com/2337722/never-do-these-things-on-public-wifi</link>
+<guid isPermaLink="false">b1191de5560030bd7b9084ef41b669cdf20ff7a14b4c903e0b102d07b08c6ffc</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 00:15:00 +0000</pubDate>
+<description>Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety.</description>
+<enclosure url="https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/never-do-these-10-things-while-on-public-wi-fi/l-intro-1796410373.jpg" medium="image"/>
+</item>
+<item>
+<title>What happens when you plug too many things into your USB ports</title>
+<link>https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things</link>
+<guid isPermaLink="false">64481ce3fb8056327e30498d8a3cfef832a9022b22bed230a0316c8f48ac6cf3</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<description>You'll want to use powered USB hubs if you have a lot of devices to connect.</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-happens-when-you-plug-too-many-things-into-your-usb-ports/l-intro-1796742235.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-happens-when-you-plug-too-many-things-into-your-usb-ports/l-intro-1796742235.jpg" medium="image"/>
+</item>
+<item>
+<title>Why you need to stop blindly scanning public QR codes (and what to check first)</title>
+<link>https://www.engadget.com/2339150/stop-blindly-scanning-qr-codes</link>
+<guid isPermaLink="false">172fb8f0254c35e281a4b4ac84b74324384661f8a6349641390b93e2b851d993</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 23:45:00 +0000</pubDate>
+<description>Tempted to scan a mystery QR code you spot in the wild? Maybe don't.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-you-need-to-stop-blindly-scanning-public-qr-codes-and-what-to-check-first/l-intro-1796722871.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-you-need-to-stop-blindly-scanning-public-qr-codes-and-what-to-check-first/l-intro-1796722871.jpg" medium="image"/>
+</item>
+<item>
+<title>5 downsides of switching from Google to Microsoft</title>
+<link>https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft</link>
+<guid isPermaLink="false">88b3129b8f8b95b5ef1eec4a18c14891cf4b8f1f582c484cbc65716b651271ad</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 23:30:00 +0000</pubDate>
+<description>Moving from Google's platform to Microsoft's isn't as simple as you'd hope. Here are some common hang-ups to consider.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-downsides-of-switching-from-google-to-microsoft/l-intro-1796739774.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-downsides-of-switching-from-google-to-microsoft/l-intro-1796739774.jpg" medium="image"/>
+</item>
+<item>
+<title>The useful food apps you probably never knew were available on Apple CarPlay</title>
+<link>https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay</link>
+<guid isPermaLink="false">480561bcf01eb7acb50262141ee410f3417b275eedb606e0f422beb47266e37e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 13 Dec 2026 23:00:00 +0000</pubDate>
+<description>If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-useful-food-apps-you-probably-never-knew-were-available-on-apple-carplay/l-intro-1796657964.jpg" medium="image"/>
+</item>
+<item>
 <title>What to consider when using a portable projector in your home theater</title>
 <link>https://www.engadget.com/2338827/portable-projector-home-theater-considerations</link>
 <guid isPermaLink="false">bbb81b80e806c5dfa0c4f43f1531c184570cd481d07edeacd0695e680ca338e4</guid>
@@ -154,17 +317,6 @@
 <media:content url="https://www.engadget.com/img/gallery/whats-the-difference-between-malware-spyware-and-ransomware/l-intro-1796716810.jpg" medium="image"/>
 </item>
 <item>
-<title>What is Jellyfin used for?</title>
-<link>https://www.engadget.com/2338960/what-jellyfin-used-for</link>
-<guid isPermaLink="false">71a471d77cebffed0b02b299627c7e0f25c611ad6d8ede8a45ce69a6af888129</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 19:45:00 +0000</pubDate>
-<description>Home media servers are all the rage now, aided by easy-to-use solutions like Plex and Emby. But there's a third option to consider: Jellyfin.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-is-jellyfin-used-for/l-intro-1796709456.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-is-jellyfin-used-for/l-intro-1796709456.jpg" medium="image"/>
-</item>
-<item>
 <title>Justice made more music for GTA VI than the rest of their albums combined</title>
 <link>https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview</link>
 <guid isPermaLink="false">f39ba0158385aaf494c59da56ef5468384a5af2963c1d86536d6b3901464e3a7</guid>
@@ -185,39 +337,6 @@
 <description>Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.</description>
 </item>
 <item>
-<title>4 Android Auto settings that could be affecting your experience</title>
-<link>https://www.engadget.com/2338815/android-auto-settings-affecting-experience</link>
-<guid isPermaLink="false">9403b2dc8e30a7a2ed2805d04e9c4a15b3dac69705b4d39308d3c7c98d553fd8</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 19:30:00 +0000</pubDate>
-<description>Android Auto makes interacting with your phone on the go way easier, but a couple of settings tweaks here and there can make it even smoother.</description>
-<enclosure url="https://www.engadget.com/img/gallery/4-android-auto-settings-that-could-be-affecting-your-experience/l-intro-1796405795.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/4-android-auto-settings-that-could-be-affecting-your-experience/l-intro-1796405795.jpg" medium="image"/>
-</item>
-<item>
-<title>What to do when your Nintendo Switch won't charge</title>
-<link>https://www.engadget.com/2338814/nintendo-switch-wont-charge-fix</link>
-<guid isPermaLink="false">b4dc0ad69249f43601ea44b059589667ce140556e8154a03e51aba222fb99fef</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 19:15:00 +0000</pubDate>
-<description>You can charge a Nintendo Switch by putting it on the dock or plugging in a cable but if neither works, here are some things to try before calling for help.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-to-do-when-your-nintendo-switch-wont-charge/l-intro-1796399526.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-to-do-when-your-nintendo-switch-wont-charge/l-intro-1796399526.jpg" medium="image"/>
-</item>
-<item>
-<title>How to easily factory reset your MacBook Pro</title>
-<link>https://www.engadget.com/2338813/how-to-factory-reset-macbook-pro</link>
-<guid isPermaLink="false">dd69a94359989975804f544dd33b29f978c7e14aaf4b705d8784af792dfd878d</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
-<description>Even Apple's flagship laptops can malfunction and a factory reset if the nuclear option when nothing else has worked. Thankfully, triggering one is easy.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/l-intro-1796422265.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-easily-factory-reset-your-macbook-pro/l-intro-1796422265.jpg" medium="image"/>
-</item>
-<item>
 <title>The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’</title>
 <link>https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg</link>
 <guid isPermaLink="false">ed97e6f82002982930fe0ef0aeab2a6228b205c29a4e56ea04b6dcb3d27873d0</guid>
@@ -225,61 +344,6 @@
 <category>technology</category>
 <pubDate>Sun, 13 Dec 2026 18:46:34 +0000</pubDate>
 <description>A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.</description>
-</item>
-<item>
-<title>Why your GPU is making noise (and when you need to worry)</title>
-<link>https://www.engadget.com/2338945/gpu-making-noise-when-you-should-worry-why-it-happens</link>
-<guid isPermaLink="false">bbf416b58c8510c10d3aa1519fd94b63cb4b34135d646839d27fec9c4fd81604</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 18:45:00 +0000</pubDate>
-<description>GPUs will make noise when in use, but not all of these noises are desirable. Knowing why these noises occur can help you decide when it's a problem.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-your-gpu-is-making-noise-and-when-you-need-to-worry/l-intro-1796701332.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-your-gpu-is-making-noise-and-when-you-need-to-worry/l-intro-1796701332.jpg" medium="image"/>
-</item>
-<item>
-<title>The reasons why you shouldn't use driver update software on your PC</title>
-<link>https://www.engadget.com/2338867/reasons-why-shouldnt-use-pc-driver-update-software</link>
-<guid isPermaLink="false">b58679e69390253398103e74a1982681945ff424e19eed816bfeca9351cebe31</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 18:30:00 +0000</pubDate>
-<description>With many drivers to maintain, using third-party software can be tempting, but that convenience may come with more headaches than they're worth.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-reasons-why-you-shouldnt-use-driver-update-software-on-your-pc/l-intro-1796687878.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-reasons-why-you-shouldnt-use-driver-update-software-on-your-pc/l-intro-1796687878.jpg" medium="image"/>
-</item>
-<item>
-<title>Some older Android phones just lost Android Auto privileges</title>
-<link>https://www.engadget.com/2338817/android-auto-privileges-lost-older-phones</link>
-<guid isPermaLink="false">9abf2ae9712557f74a9fc299e6b39b187eb54e0bca8f3f1d787631bee8df4702</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 18:15:00 +0000</pubDate>
-<description>You'll need Android 11 or higher to use Android Auto.</description>
-<enclosure url="https://www.engadget.com/img/gallery/some-older-android-phones-just-lost-android-auto-privileges/l-intro-1796596977.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/some-older-android-phones-just-lost-android-auto-privileges/l-intro-1796596977.jpg" medium="image"/>
-</item>
-<item>
-<title>How to enable Secure Boot in Windows 11</title>
-<link>https://www.engadget.com/2338812/how-to-enable-secure-boot-in-windows-11</link>
-<guid isPermaLink="false">83384a882d90693f9393fff9540d5a0a8efc438ddb9e109c831a18c726031ab8</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
-<description>A step-by-step guide to enabling Secure Boot.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-enable-secure-boot-in-windows-11/l-intro-1796417773.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-enable-secure-boot-in-windows-11/l-intro-1796417773.jpg" medium="image"/>
-</item>
-<item>
-<title>What the little 'N' icon means on your Android device</title>
-<link>https://www.engadget.com/2338810/android-device-n-icon-meaning-explained</link>
-<guid isPermaLink="false">390f72ed2bab3292290efded96173343ec31a7499f4c59c830fdbc6be4daceaa</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 13 Dec 2026 17:45:00 +0000</pubDate>
-<description>If an N icon keeps showing up at the top of your Android phone, here's what it means, what it does for you and whether it's safe to switch it off.</description>
-<enclosure url="https://www.engadget.com/img/gallery/what-the-little-n-icon-means-on-your-android-device/l-intro-1796395204.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/what-the-little-n-icon-means-on-your-android-device/l-intro-1796395204.jpg" medium="image"/>
 </item>
 <item>
 <title>TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off</title>
@@ -866,6 +930,17 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg" medium="image"/>
 </item>
 <item>
+<title>Uber Eats Promo Codes: $15 Off│December 2026</title>
+<link>https://www.wired.com/story/uber-eats-promo-code</link>
+<guid isPermaLink="false">f65f9233d10e1fad00d76a4566e7369162f7e26180a6b4c5756941dc343fbc5a</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+<description>Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.</description>
+<enclosure url="https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg" medium="image"/>
+</item>
+<item>
 <title>Sportsman's Warehouse Promo Code: Save in December 2026</title>
 <link>https://www.wired.com/story/sportsmans-warehouse-promo-code</link>
 <guid isPermaLink="false">e34c8f135263da23450bceac2825f59fce6ecf72e2d70a4221c3103bfdf00dd5</guid>
@@ -921,28 +996,6 @@
 <media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
 </item>
 <item>
-<title>Uber Eats Promo Codes: $15 Off│December 2026</title>
-<link>https://www.wired.com/story/uber-eats-promo-code</link>
-<guid isPermaLink="false">f65f9233d10e1fad00d76a4566e7369162f7e26180a6b4c5756941dc343fbc5a</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-<description>Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.</description>
-<enclosure url="https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg" medium="image"/>
-</item>
-<item>
-<title>We-Vibe Discount Codes and Deals: Up to 60% Off</title>
-<link>https://www.wired.com/story/we-vibe-discount-code</link>
-<guid isPermaLink="false">3dab361944e156446c0fd87e93e24854299b25f053992eecd4bb6cd671a46251</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.</description>
-<enclosure url="https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png" medium="image"/>
-</item>
-<item>
 <title>Anker Solix Discount Code: 5% Off</title>
 <link>https://www.wired.com/story/anker-solix-discount-code</link>
 <guid isPermaLink="false">d318c418a7f941c49d9f4f88d5cd0e3d809ad14b7eac0d1888dbf59293f0c866</guid>
@@ -963,6 +1016,17 @@
 <description>Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.</description>
 <enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
+</item>
+<item>
+<title>We-Vibe Discount Codes and Deals: Up to 60% Off</title>
+<link>https://www.wired.com/story/we-vibe-discount-code</link>
+<guid isPermaLink="false">3dab361944e156446c0fd87e93e24854299b25f053992eecd4bb6cd671a46251</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 12 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.</description>
+<enclosure url="https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png" medium="image"/>
 </item>
 <item>
 <title>Castlery Promo Codes: $600 Off for December 2026</title>
@@ -1771,15 +1835,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png" medium="image"/>
 </item>
 <item>
-<title>Hackers reportedly breach US Cyber Command, target Pentagon</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon</link>
-<guid isPermaLink="false">84185e131dadf7038131940ae110e1364680eb307e0d0d7721c1ea156323faf3</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 07:04:46 +0000</pubDate>
-<description>Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]</description>
-</item>
-<item>
 <title>Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud</title>
 <link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
 <guid isPermaLink="false">51e0cf36d7ce30fc0bfe053f69497e8490b43358a12bc2f529439967036047f5</guid>
@@ -1789,28 +1844,6 @@
 <description>Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg" medium="image"/>
-</item>
-<item>
-<title>HelloFresh Promo Codes: 55% Off for December 2026</title>
-<link>https://www.wired.com/story/hellofresh-coupon</link>
-<guid isPermaLink="false">dfdf087772309fe61c785564fbda66f6a24e85dca53c0c380a49a44322dfe395</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-<description>Get up to 55% off and free meal boxes using a HelloFresh coupon code in December 2026. Discover our best codes and discounts to let you save time and money.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
-</item>
-<item>
-<title>AirDoctor Coupon Codes: 40% Off | December 2026</title>
-<link>https://www.wired.com/story/airdoctor-coupon-code</link>
-<guid isPermaLink="false">5693223cb76ce3bef834855aa2b9e1af7f566545772e130d39cecf317f7c2b35</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save up to $400 on top air purifiers and filters with verified AirDoctor promo codes and special offers for 2026.</description>
-<enclosure url="https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
 </item>
 <item>
 <title>Priceline Promo Codes &amp; Coupons: 10% Off December 2026</title>
@@ -1844,6 +1877,28 @@
 <description>Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.</description>
 <enclosure url="https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png" medium="image"/>
+</item>
+<item>
+<title>HelloFresh Promo Codes: 55% Off for December 2026</title>
+<link>https://www.wired.com/story/hellofresh-coupon</link>
+<guid isPermaLink="false">dfdf087772309fe61c785564fbda66f6a24e85dca53c0c380a49a44322dfe395</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Get up to 55% off and free meal boxes using a HelloFresh coupon code in December 2026. Discover our best codes and discounts to let you save time and money.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
+</item>
+<item>
+<title>AirDoctor Coupon Codes: 40% Off | December 2026</title>
+<link>https://www.wired.com/story/airdoctor-coupon-code</link>
+<guid isPermaLink="false">5693223cb76ce3bef834855aa2b9e1af7f566545772e130d39cecf317f7c2b35</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save up to $400 on top air purifiers and filters with verified AirDoctor promo codes and special offers for 2026.</description>
+<enclosure url="https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
 </item>
 <item>
 <title>Hydrow Discount Code: Save Up to $150 | December 2026</title>
@@ -1923,6 +1978,17 @@
 <media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
 </item>
 <item>
+<title>Acer Promo Codes: 40% Off</title>
+<link>https://www.wired.com/story/acer-promo-code</link>
+<guid isPermaLink="false">e3a996bcc36516d9208e1fb343b285c6910484f1e1985c761ba59add878bcc51</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<description>From 40% off accessory bundles to verified student and military discounts, here's how to save on Predator, Nitro, and Swift laptops and monitors at Acer.com.</description>
+<enclosure url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" medium="image"/>
+</item>
+<item>
 <title>Logitech Promo Codes and Deals: Up to $100 Off</title>
 <link>https://www.wired.com/story/logitech-promo-code</link>
 <guid isPermaLink="false">608eea89a0f498870defc56f1755f86b7b21de1bb4323ff6770b68b4afd4039d</guid>
@@ -1934,17 +2000,6 @@
 <media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
 </item>
 <item>
-<title>PlayStation Discount Code: 15% Off | December 2026</title>
-<link>https://www.wired.com/story/playstation-discount-code</link>
-<guid isPermaLink="false">10705aa73c6b54d43f55417a1f08b38f4e7f2227cead952b8ed9459f75913e12</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-<description>Want to stretch your gaming budget? Learn how to unlock massive savings on PS5 games, DualSense controllers, and PlayStation Plus memberships using gift cards and exclusive promotional codes.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" medium="image"/>
-</item>
-<item>
 <title>Womanizer Coupons: Save 15% in December 2026</title>
 <link>https://www.wired.com/story/womanizer-coupon</link>
 <guid isPermaLink="false">7c53ed398b2aaa68ba93877f2d3f6267c390833dd7220b21e440098422100fc2</guid>
@@ -1954,17 +2009,6 @@
 <description>Save on the Womanizer Duo Premium and more with our latest Womanizer discount codes.</description>
 <enclosure url="https://media.wired.com/photos/67b63b917d355db73b38e0c0/master/pass/WIRED-Coupons-R2_1.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b917d355db73b38e0c0/master/pass/WIRED-Coupons-R2_1.png" medium="image"/>
-</item>
-<item>
-<title>Acer Promo Codes: 40% Off</title>
-<link>https://www.wired.com/story/acer-promo-code</link>
-<guid isPermaLink="false">e3a996bcc36516d9208e1fb343b285c6910484f1e1985c761ba59add878bcc51</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
-<description>From 40% off accessory bundles to verified student and military discounts, here's how to save on Predator, Nitro, and Swift laptops and monitors at Acer.com.</description>
-<enclosure url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png" medium="image"/>
 </item>
 <item>
 <title>Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability</title>
@@ -3021,49 +3065,5 @@
 <description>HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, "we have not identified evidence that</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg" medium="image"/>
-</item>
-<item>
-<title>WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved</title>
-<link>https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html</link>
-<guid isPermaLink="false">63908ac8f9c0d2af497ee301a56a856c7531295bb408d03e92b62529242c8f2e</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 07:44:42 +0000</pubDate>
-<description>Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert "warns you when a message from someone you don't know might be a scam," WhatsApp said in a blog post. "Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png" medium="image"/>
-</item>
-<item>
-<title>CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts</title>
-<link>https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html</link>
-<guid isPermaLink="false">cfb9986f3870a09678b7ff64c92bc3d153cc9e040c2d3bf3556d98783d05928b</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 08 Dec 2026 06:10:57 +0000</pubDate>
-<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. "Microsoft Exchange Server</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg" medium="image"/>
-</item>
-<item>
-<title>AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets</title>
-<link>https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html</link>
-<guid isPermaLink="false">c70e756845d948e9cdbc32106a7b38e2f34615654df41b85fe9073daabb2788f</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 17:50:04 +0000</pubDate>
-<description>An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last." According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png" medium="image"/>
-</item>
-<item>
-<title>⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More</title>
-<link>https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html</link>
-<guid isPermaLink="false">940dbabdc7e32f79e8401170efca59cea046ce4cdd0775f71968642e36f0294b</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 07 Dec 2026 16:12:42 +0000</pubDate>
-<description>How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg" medium="image"/>
 </item>
 </channel></rss>
