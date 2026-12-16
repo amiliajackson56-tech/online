@@ -4,6 +4,50 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!</title>
+<link>https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel</link>
+<guid isPermaLink="false">916774892c8cf169de693c0ced5a503ce5ecb6c56c796035eedece4205f68020</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 21:08:26 +0000</pubDate>
+<description>Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&amp;h=1246&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&amp;h=1246&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>EIC: BioSCape – Tracking Biodiversity Using NASA Satellites</title>
+<link>https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites</link>
+<guid isPermaLink="false">67592bb0a2647cb34dc15b5b7db7959a1a0eef5ae6008dcc35d93c5f6b647eb6</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 18:53:01 +0000</pubDate>
+<description>Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&amp;h=150&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&amp;h=150&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>OSIRIS-APEX Sees Earth from a Distance</title>
+<link>https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance</link>
+<guid isPermaLink="false">dff91f72ffcd7c4810fbbd51d6200b9bb58cd7c3bdd399361fde7bd358893495</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 16:45:01 +0000</pubDate>
+<description>NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048" medium="image"/>
+</item>
+<item>
+<title>Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt</title>
+<link>https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt</link>
+<guid isPermaLink="false">618aa215d5b135cb48e9b4186545b754f38770a6d9ba87d1dfcdb69d0eba812f</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 16:00:54 +0000</pubDate>
+<description>Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&amp;h=1944&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=2048&amp;h=1944&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>Contractor to Civil Servant: NASA Welcomes Micah Jones</title>
 <link>https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones</link>
 <guid isPermaLink="false">5f0fcfbbc6fa768a6fe53b4334da763863ff6150b60b08d5f158d6f701703afd</guid>
@@ -167,6 +211,15 @@
 <description>NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.</description>
 </item>
 <item>
+<title>Light from a lonely planet hints at a trio of exomoons</title>
+<link>https://www.nature.com/articles/d41586-026-04075-y</link>
+<guid isPermaLink="false">85a2726c5806b4aa4eb5e1a7326998dee4d9babbf50fe3f290d960614b1456fb</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04075-y Young, star-forming regions might be a good place to detect elusive extrasolar satellites.</description>
+</item>
+<item>
 <title>Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl&lt;sub&gt;3&lt;/sub&gt;</title>
 <link>https://www.nature.com/articles/s41586-026-11526-z</link>
 <guid isPermaLink="false">075886c33eca101bb77f516bef270a0a3c1e8f4d05565792aa90495ecfcf39a1</guid>
@@ -174,6 +227,105 @@
 <category>science</category>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11526-z Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl 3</description>
+</item>
+<item>
+<title>Europe embarks on human spaceflight programme in ‘historic’ move</title>
+<link>https://www.nature.com/articles/d41586-026-04137-1</link>
+<guid isPermaLink="false">d4f7b352b6260b1dc57b44f371ac1e378adda9c371fdd2324dc9e32d4e300436</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners.</description>
+</item>
+<item>
+<title>Tyres on the road going round and round darken distant ice and snow</title>
+<link>https://www.nature.com/articles/d41586-026-04076-x</link>
+<guid isPermaLink="false">df61803e1081038ed8d08c14020f5f8bbeecedd19f8e07c4c4ae00ea77d41f4b</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-x Particles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.</description>
+</item>
+<item>
+<title>How 3D printing could reduce humanity’s ‘material footprint’</title>
+<link>https://www.nature.com/articles/d41586-026-03981-5</link>
+<guid isPermaLink="false">8a5293f997b291c6fb96e85477ddcb50739cb153352e9f71e24bff173bbc6c74</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03981-5 Rapid growth in 3D-printed metal objects could make a dent in the massive quantities of waste metal that are produced worldwide.</description>
+</item>
+<item>
+<title>Why we need a science of selection</title>
+<link>https://www.nature.com/articles/d41586-026-04043-6</link>
+<guid isPermaLink="false">c2f1db567c77de5d5f6f64e124e2ebc82c6659069ebe5f7bd504c0426a6b3fd3</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6 In a world in which almost anything seems possible, people need to learn how to make the most effective choices.</description>
+</item>
+<item>
+<title>Superconductivity around 0 °C observed in ultra-high-pressure experiments</title>
+<link>https://www.nature.com/articles/d41586-026-03861-y</link>
+<guid isPermaLink="false">9bdd52fba5cf263fa5a87b75c0099edd6185d91ea5e79b17347dc70d625517c3</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03861-y Three papers independently report a record high temperature for superconductivity in hydrogen-rich compounds under high-pressure conditions.</description>
+</item>
+<item>
+<title>The &lt;i&gt;Nature Podcast &lt;/i&gt;festive spectacular 2026</title>
+<link>https://www.nature.com/articles/d41586-026-04138-0</link>
+<guid isPermaLink="false">7dfeebcebcd231df15a9a04d948ed00ea205f2da39837fc68dc05d6b90032d26</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04138-0 Our annual feast of games, songs and hearing about the people who helped shape science this year.</description>
+</item>
+<item>
+<title>Superconductors achieve temperature milestone after decades</title>
+<link>https://www.nature.com/articles/d41586-026-04102-y</link>
+<guid isPermaLink="false">d9bd45687e332f3b86849d52695feae568b7ab0e121ca9818f9c902d6f2445d9</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04102-y Three groups report a material that carries resistance-free electrical currents around water’s freezing point — but only under extreme pressures.</description>
+</item>
+<item>
+<title>Electron ‘ripples’ used to image altermagnetism</title>
+<link>https://www.nature.com/articles/d41586-026-03687-8</link>
+<guid isPermaLink="false">6a5e2f5cf594fb195fe8db731f941e6bbffe021f317f3a86a1da3b3f5b1a03d7</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03687-8 The magnetic structure of altermagnets, the unusual qualities of which make them attractive for controlling electrons, have been imaged with atomic-scale resolution.</description>
+</item>
+<item>
+<title>Old blood stem cells act young again after a course of a natural peptide</title>
+<link>https://www.nature.com/articles/d41586-026-04074-z</link>
+<guid isPermaLink="false">a7975f693473c9c38406dd33e2683a0931ba71b4d06726a1bfb14e6d45b91655</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04074-z A molecule made by pain-sensing nerves restores youthful function in aged blood stem cells.</description>
+</item>
+<item>
+<title>Evolution of ‘moulting’ invertebrates illuminated by priapulid worm genomes</title>
+<link>https://www.nature.com/articles/d41586-026-03701-z</link>
+<guid isPermaLink="false">6199af0a572db7f3e29c86f18a61d903e05d04c416a50865d892774c534db527</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03701-z The bodies of priapulid worms have changed little from those of their 540-million-year-old fossilized relatives. Genomic analysis of two living priapulids shows that they evolved slower than did other ecdysozoans, such as arthropods and nematodes, and highlights an ancient genome-duplication event, which might be associated with the evolution of an anatomical feature.</description>
+</item>
+<item>
+<title>‘Alien’s-eye view’ of Earth could be used to find other habitable planets</title>
+<link>https://www.nature.com/articles/d41586-026-03857-8</link>
+<guid isPermaLink="false">6d8370f8bb22d7fac42a740e11263638c889da088969124e0073af45c6740d20</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03857-8 Space-based telescope observations of Earth have identified the telltale glint of its ocean. Applying this discovery to distant planets could find those capable of supporting life.</description>
 </item>
 <item>
 <title>The UN loses a science-focused leader at a time of peril</title>
@@ -203,6 +355,24 @@
 <description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04032-9 Technology has made rapid electrification possible, but political and industrial choices being made now will determine the pace, cost and benefits of the transition.</description>
 </item>
 <item>
+<title>Why science needs a new deal with technology companies</title>
+<link>https://www.nature.com/articles/d41586-026-04047-2</link>
+<guid isPermaLink="false">a028668c6a7111d17091cf06f48ab28524913871d0440d1f1fe2b379d8be22be</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04047-2 As research partnerships between academia and social media platforms expand to include AI firms, scientists urgently need clear ground rules to protect scientific independence.</description>
+</item>
+<item>
+<title>An atlas of connections in the mouse brain at a single-neuron resolution</title>
+<link>https://www.nature.com/articles/d41586-026-03690-z</link>
+<guid isPermaLink="false">ea21608250e5a50f185365940ebce0ca4e55e5bdd35472151a825fa0e76d4929</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.</description>
+</item>
+<item>
 <title>The UN is in turmoil — here’s how that could harm science</title>
 <link>https://www.nature.com/articles/d41586-026-04035-6</link>
 <guid isPermaLink="false">1be2b621b46087d615cf7ee28e650692911399523b91b6284ba6e87efcf2d220</guid>
@@ -210,6 +380,15 @@
 <category>science</category>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04035-6 As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration.</description>
+</item>
+<item>
+<title>A mysterious mutational signature in humans arises from resolving DNA damage</title>
+<link>https://www.nature.com/articles/d41586-026-03936-w</link>
+<guid isPermaLink="false">228ef04728bdf744e0d346f1f8bf03066053113c4600a7d58310c830c4334ab5</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03936-w A mathematical model of mutation formation has been developed and its predictions tested using genomic data. It shows that one of the most common mutational signatures in human cells, SBS5, results from collateral mutagenesis — mutations forming near a site of DNA damage — triggered by multiple sources of DNA damage.</description>
 </item>
 <item>
 <title>The moon’s errant thief</title>
@@ -221,6 +400,321 @@
 <description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04052-5 A rare gift.</description>
 </item>
 <item>
+<title>Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field</title>
+<link>https://www.nature.com/articles/d41586-026-04104-w</link>
+<guid isPermaLink="false">cb2ea788efcf6aa6f0b259976da8fec1879fa3884db28d97a392db77d2e5a8c7</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04104-w The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria.</description>
+</item>
+<item>
+<title>Gene therapy improves signs of a severe genetic form of autism in animal models</title>
+<link>https://www.nature.com/articles/d41586-026-03955-7</link>
+<guid isPermaLink="false">6b3321e925cfc36ebf1ac052c5388222918b63d049f3f70ebb846da59ad5b9dc</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03955-7 Individuals with loss of the SHANK3 gene have severe autism with intellectual disability, and no effective treatment is available. In mice and marmosets with SHANK3 mutations, a single dose of gene therapy improved brain function and behaviour, supporting clinical development.</description>
+</item>
+<item>
+<title>Heat and carbon stored in the ocean could take a shortcut towards the surface</title>
+<link>https://www.nature.com/articles/d41586-026-03856-9</link>
+<guid isPermaLink="false">007e5128042ece3782dbe76f5039b8e95526a2c7b98e621f4a371e2992abc904</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03856-9 The deep ocean is a sink for heat and carbon generated by human activity. But this water might be returning to the surface faster than previously thought.</description>
+</item>
+<item>
+<title>3D printing goes metal: the advance that could show up in your next smartphone or watch</title>
+<link>https://www.nature.com/articles/d41586-026-04111-x</link>
+<guid isPermaLink="false">eb8036729d7d8eda235e866d5a45dcb5f8e0cefd6cef2ef47b22967c3bd6f2ca</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04111-x Research shows how it is now possible to manipulate the shape, size and atomic structure of metal objects at the microscopic level.</description>
+</item>
+<item>
+<title>Mechanism of WAPL-driven cohesin release and regulation by cellular ligands</title>
+<link>https://www.nature.com/articles/s41586-026-11416-4</link>
+<guid isPermaLink="false">a01c78ecc820b2c75cb0439042c626f0b2e7c4031fc3872762e572f52de3c09e</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11416-4 The WAPL-induced release from DNA of the chromosome-organizing complex, cohesin, is antagonized by highly conserved chromosomal factors, providing a mechanism for the control of chromosome folding in different chromosomal processes.</description>
+</item>
+<item>
+<title>A paired superficial adenohypophysis is ancestral for jawed vertebrates</title>
+<link>https://www.nature.com/articles/s41586-026-11390-x</link>
+<guid isPermaLink="false">c195fdc40359df7eef95e3dd97d3703aae37eeba93bcfb2047245b38ba20ea40</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11390-x Paired, externally positioned glands represent the ancestral condition in jawed vertebrates and evolved independently into fused internal structures several times, challenging conventional views of pituitary evolution.</description>
+</item>
+<item>
+<title>Spectral observations of Earth as a habitable exoplanet analogue</title>
+<link>https://www.nature.com/articles/s41586-026-11395-6</link>
+<guid isPermaLink="false">0b9f0bf0fcf9a07dbf96db5b81824ffc4c1f19166155db16c8c194cfea496b77</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11395-6 Earth observations by NASA’s APEX spacecraft establish an analogue for interpreting disk-integrated spectra of exoplanets, with ocean glint serving as a detectable indicator of surface liquids and thus a potentially habitable planet.</description>
+</item>
+<item>
+<title>Ecological determinants of disease and immunity in myelodysplastic syndromes</title>
+<link>https://www.nature.com/articles/s41586-026-11430-6</link>
+<guid isPermaLink="false">3ba5d00f4a720a0d3813eb990973e5b8e1887c49d317d19cee3de22e4f91cead</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11430-6 Newly developed computational methods enable high-resolution spatial and single-cell molecular analyses of the bone marrow microenvironment and adaptive immune landscape in human myelodysplastic syndromes.</description>
+</item>
+<item>
+<title>Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H</title>
+<link>https://www.nature.com/articles/s41586-026-11367-w</link>
+<guid isPermaLink="false">a9f12d69eff9aa4b80b0c05984cadc1e40891d06040409f4326ba7bcf297a145</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11367-w An in situ fabrication and transfer process based on focused-ion-beam techniques is used to synthesize lanthanum–scandium hydrides at pressures of 240–260 GPa, and their near-room-temperature superconductivity is observed.</description>
+</item>
+<item>
+<title>A shortcut in Atlantic overturning</title>
+<link>https://www.nature.com/articles/s41586-026-11426-2</link>
+<guid isPermaLink="false">1bfab716d06aa9c88998ed37830c74deef0f399eaa21870d10f16838009d01c5</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11426-2 Long-term tracer observations from the Brazil Basin Tracer Release Experiment show deep Antarctic waters rising more than 2,000 m through a mid-Atlantic fracture zone, revealing a shortcut in the Atlantic overturning circulation.</description>
+</item>
+<item>
+<title>Computational design of a zero-radius proximity labelling enzyme</title>
+<link>https://www.nature.com/articles/s41586-026-11398-3</link>
+<guid isPermaLink="false">3f8fd40128270954aefa406e98c5f7e630a313119a844dba7db78600065057a3</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11398-3 FlexID, a computationally engineered promiscuous ligase, enables zero-radius proximity labelling of endogenous proteins in living cells with diverse probes, providing high-resolution interactome and organelle proteome mapping, target identification and interaction screening.</description>
+</item>
+<item>
+<title>The neuronal circuit architecture of mouse brains</title>
+<link>https://www.nature.com/articles/s41586-026-11381-y</link>
+<guid isPermaLink="false">634c17ff62d76dfdf0291a0a9d94c6b26a5ebefbfcdd5f934a3b5279cb5d3a0d</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11381-y The Brain Initiative Cell Census Network maps the entire mouse brain, including projection mapping, reconstructions of single axons and dendrites, and distributions of somata, all with cell type specificity.</description>
+</item>
+<item>
+<title>Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H</title>
+<link>https://www.nature.com/articles/s41586-026-11438-y</link>
+<guid isPermaLink="false">49e95ec7221b9e726a26e5604db2fd7e36b58e2b47cf606b4b40728005528fbf</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11438-y Hexagonal LaSc2H24 exhibits superconductivity above 270 K at pressures of 195–268 GPa, with reproducible measurements demonstrating record-high critical temperatures in a hydrogen-rich compound.</description>
+</item>
+<item>
+<title>Conformational ensemble prediction for multidomain proteins and complexes</title>
+<link>https://www.nature.com/articles/s41586-026-11440-4</link>
+<guid isPermaLink="false">0c775601b9dc68cb7597876094a32fc6642a6528b750dbdfa0650d704037ac6f</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11440-4 IDPFold2 accurately predicts conformational ensembles for folded domains, intrinsically disordered regions and multidomain proteins.</description>
+</item>
+<item>
+<title>Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity</title>
+<link>https://www.nature.com/articles/s41586-026-11405-7</link>
+<guid isPermaLink="false">048fd451890b43adbec4782378a2fb9dce2e61002fa1e5d5b20245d723436e3f</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11405-7 Antibody binding modes and higher-order organization of autoantibody–antigen complexes govern innate immune activation.</description>
+</item>
+<item>
+<title>Architecture and assembly mechanisms of PSI–PSII megacomplexes</title>
+<link>https://www.nature.com/articles/s41586-026-11424-4</link>
+<guid isPermaLink="false">0b8500b6fcb7464a351a2097fc5cbd7c23ffd2406e8bba307d9227aa6a4b3d57</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11424-4 Cryogenic-electron microscopic structures of PSI–PSII megacomplexes from evolutionarily different photosynthetic organisms are resolved to show their diverse supramolecular organizations, helping to advance our understanding of photosynthetic acclimation to different light environments.</description>
+</item>
+<item>
+<title>&lt;i&gt;O&lt;/i&gt;-Acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition</title>
+<link>https://www.nature.com/articles/s41586-026-11443-1</link>
+<guid isPermaLink="false">2e56faf7ea207bfe2dab78df8f8a47aed07213b6b89eefdff845efd8b14a4fe2</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11443-1 The by-product of sirtuin-mediated deacetylation 2/3′-O-acetyl-ADP-ribose is identified as a direct signalling metabolite that modulates fatty acid β-oxidation.</description>
+</item>
+<item>
+<title>Reversible lignin stabilization during aqueous alkaline pulping</title>
+<link>https://www.nature.com/articles/s41586-026-11372-z</link>
+<guid isPermaLink="false">81cc9dd63190fb1663261a7b059bb09869279ba3127b23761b6fb67769efc221</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11372-z Boric-acid-mediated lignin stabilization during biomass processing enables the production of valuable chemicals and high-performance adhesives from lignin extracted under industrially relevant pulping conditions.</description>
+</item>
+<item>
+<title>Nearly pristine gas in a galaxy one billion years after the Big Bang</title>
+<link>https://www.nature.com/articles/s41586-026-11349-y</link>
+<guid isPermaLink="false">e46c4e9076c538e7438c9668f6b75603c0f1d3f6801eb3ff409ff3e46a52c05a</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11349-y Observations from the new GHOST instrument indicate the discovery of a galaxy containing the most chemically pristine gas ever found, suggesting a top-heavy initial mass function compared with that observed in the present day.</description>
+</item>
+<item>
+<title>Genome-wide association study of child health and development in Japan</title>
+<link>https://www.nature.com/articles/s41586-026-11450-2</link>
+<guid isPermaLink="false">e8d2ed27039f17532247f7f6fd982dc5f0aa63c026721ff4bd0acd9386176884</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11450-2 A nationwide prospective birth cohort of more than 80,000 children is used to conduct a large-scale population-based genetic study of 1,255 traits using biannual questionnaire surveys and biological and physical measurements collected from both parents and their children.</description>
+</item>
+<item>
+<title>Spatial single-cell transcriptome–translatome co-profiling in the ageing brain</title>
+<link>https://www.nature.com/articles/s41586-026-11434-2</link>
+<guid isPermaLink="false">b535bd5b7c7287ffdda014f5299e2980835ff44dc6d7df36a93be3994b9ae8fd</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11434-2 A spatial multi-omic approach, qRIBOmap—enabling detection of translating mRNAs and direct quantification of translation efficiency in situ—identifies widespread transcription–translation shifts during ageing.</description>
+</item>
+<item>
+<title>Evidence for quadruple spin-texture locking in a 2D &lt;i&gt;d&lt;/i&gt;-wave altermagnet</title>
+<link>https://www.nature.com/articles/s41586-026-11382-x</link>
+<guid isPermaLink="false">ba55f37d6d8a492279f4048949c339f06866345bee96ec485a6324168e1d067c</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11382-x Spin-resolved microscopy demonstrates four interconnected forms of spin-texture locking in the d-wave altermagnet RbV2Se2O, showing new interactions between magnetic order and electronic structure.</description>
+</item>
+<item>
+<title>A selective antimycobacterial agent targeting a unique site on the ribosome</title>
+<link>https://www.nature.com/articles/s41586-026-11422-6</link>
+<guid isPermaLink="false">ee79a200181e73ebba774708100ce143db494e6544ad7df7a989229552ed5dc4</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11422-6 Saskemycin is a mycobacteria-selective natural antibiotic that targets a previously unexploited ribosomal site, disrupts translation, exploits the absence of specific ribosomal RNA methyltransferases, and provides an adaptable scaffold for antibiotic development.</description>
+</item>
+<item>
+<title>TDP-43 toxic gain of function links ALS, FTD and Alzheimer’s disease via mis-splicing</title>
+<link>https://www.nature.com/articles/s41586-026-11394-7</link>
+<guid isPermaLink="false">460fe2a878fb0a4e8502b1458fcbe6de63076e152006ec387acf4d7f1da8b176</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11394-7 TDP-43 pathology promotes widespread splicing defects in AD through cytoplasmic sequestration of splicing regulators, driving APP isoform dysregulation and linking Alzheimer’s disease, amyotrophic lateral sclerosis and frontotemporal dementia with TDP-43 proteinopathy through a shared pathogenic mechanism.</description>
+</item>
+<item>
+<title>Cohesion establishment by CTCF and MCM3</title>
+<link>https://www.nature.com/articles/s41586-026-11418-2</link>
+<guid isPermaLink="false">d59b8af50c269520d3e67f39d5539cc21c0fabd442489e346fcf5bfd3e416700</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11418-2 CTCF and MCM3 promote sister chromatid cohesion by binding cohesin and preventing WAPL-mediated release through a shared YxF motif, thereby enabling sister chromatid alignment and replication stress responses, with implications for high-fidelity DNA repair.</description>
+</item>
+<item>
+<title>Projected AMOC weakening linked to numerical rather than physical mixing</title>
+<link>https://www.nature.com/articles/s41586-026-11446-y</link>
+<guid isPermaLink="false">178b654fc3fc30e3a1d9b3a46448c383d5202e9575008a9b4f38abf887319d24</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11446-y Simulations show that most of the projected weakening of the Atlantic Meridional Overturning Circulation is associated with numerical mixing rather than physical mixing, suggesting that numerical mixing is a critical source of uncertainty.</description>
+</item>
+<item>
+<title>From neuron morphology and projection maps to whole-brain circuit neuroscience</title>
+<link>https://www.nature.com/articles/s41586-026-11366-x</link>
+<guid isPermaLink="false">3efcdab7c931cbfc576237eb073b7470e9c2f934d8733d69ee61a4215dad305e</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11366-x Integration of large-scale connectivity, transcriptomic and single-neuron reconstruction datasets have revealed cellular foundations of mouse brain circuitry and refined maps of circuit organization, and establish a framework for future whole-brain mapping.</description>
+</item>
+<item>
+<title>Priapulids polarize the recurring genomic evolution of Ecdysozoa</title>
+<link>https://www.nature.com/articles/s41586-026-11425-3</link>
+<guid isPermaLink="false">5dbd88b07d78683fb794a8fa6d05e1abae3cfd2f822f2f70c0bef25039ec3920</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11425-3 Chromosome-scale genomes for two priapulids are reported and it is shown that they did not experience the accelerated genomic evolution prevalent in other ecdysozoans, suggesting this process occurred repeatedly across many branches rather than once.</description>
+</item>
+<item>
+<title>TREX1 mislocalization enables PROTAC therapy for a genetic disease</title>
+<link>https://www.nature.com/articles/s41586-026-11373-y</link>
+<guid isPermaLink="false">307cf2b564128496e9e5e427f16b4e2c2c0d0172ea171f040615adb2a562134c</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11373-y A single proteolysis-targeting chimera eliminates all common TREX1 variants causing retinal vasculopathy with cerebral leukoencephalopathy while sparing membrane-anchored wild-type TREX1.</description>
+</item>
+<item>
+<title>Site-specific micro- and mesostructure control in metal 3D printing</title>
+<link>https://www.nature.com/articles/s41586-026-11378-7</link>
+<guid isPermaLink="false">3114ffb1970f684ef49600afc89878b9c2ce62f6f179dff65f6b6ed3ef1e22e5</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11378-7 This Perspective summarizes recent advances in site-specific micro- and mesostructure control of metals produced by 3D printing and considers how to define the ideal architectures to access new and interesting combinations of properties.</description>
+</item>
+<item>
+<title>CAR-DC1s drive polyclonal neoantigen-specific immunity</title>
+<link>https://www.nature.com/articles/s41586-026-11413-7</link>
+<guid isPermaLink="false">19d04bbb1b30779528f244cb5a05f9f477233c9880c3acbcb3138af8cf990ac5</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11413-7 Nanobody-based chimeric antigen receptors overcome DC1-specific expression constraints, enabling tumour-triggered Toll-like receptor signalling that enhances cross-presentation, induces durable tumour rejection, and expands stem-like, polyclonal neoantigen-specific T cell immunity and memory.</description>
+</item>
+<item>
+<title>Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors</title>
+<link>https://www.nature.com/articles/s41586-026-11314-9</link>
+<guid isPermaLink="false">b86d991ab6e993dd7c087ffcf1e1c65e8a8de714d28500ab3e9c31536aceee06</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11314-9 A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.</description>
+</item>
+<item>
+<title>FOS binding sites shape evolution of human activity-dependent gene programs</title>
+<link>https://www.nature.com/articles/s41586-026-11432-4</link>
+<guid isPermaLink="false">5388c94abb18643f8155448d7b6bd2cdf0bd5baaab0b7de4154dcbc22b696529</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11432-4 Species differences in activity-dependent gene expression are frequently driven by human-specific variants in FOS binding sites, leading to changes in neuronal firing and potentially contributing to distinctive human brain development and plasticity.</description>
+</item>
+<item>
+<title>Neglected carbon leakage across global metal recycling supply chains</title>
+<link>https://www.nature.com/articles/s41586-026-11371-0</link>
+<guid isPermaLink="false">413e64796555996b8f383e1f021ae44b070f47467f5d6bc223f066d99f176f8a</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11371-0 Coordinated stakeholder-specific interventions are needed to reduce recycling-related carbon leakage across metals.</description>
+</item>
+<item>
+<title>Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H</title>
+<link>https://www.nature.com/articles/s41586-026-11437-z</link>
+<guid isPermaLink="false">ef92b9590a04d0fe6e644bef6a167c552c84558db369ff07491162aa9a19be37</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11437-z The La–Sc–H system exhibits near-room-temperature superconductivity, with an onset temperature above 270 K and zero resistance near 236 K at pressures of 187–276 GPa.</description>
+</item>
+<item>
 <title>NASA Sets Coverage for Crew-13 Dragon Space Station Relocation</title>
 <link>https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation</link>
 <guid isPermaLink="false">8eab68caa2e1ab4e536ad9526b274b9bf545e06b36482dc3baedff4b8b8e0ee9</guid>
@@ -230,39 +724,6 @@
 <description>Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]</description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280" type="image/jpeg"/>
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280" medium="image"/>
-</item>
-<item>
-<title>Great Egret at NASA Kennedy</title>
-<link>https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy</link>
-<guid isPermaLink="false">2694d995d2029d6bcdea013ac702405013ce8eb488847109d22624c5e5892386</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Tue, 15 Dec 2026 16:32:13 +0000</pubDate>
-<description>A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048" medium="image"/>
-</item>
-<item>
-<title>Multimedia: NASA Finds New Structures at Solar System’s Edge</title>
-<link>https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge</link>
-<guid isPermaLink="false">37dfd733649cedd59c4166210988a72e903cea5ebd786c845735cabb5b792863</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Tue, 15 Dec 2026 14:49:30 +0000</pubDate>
-<description>During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos. The data unveiled structures like […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&amp;h=150&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&amp;h=150&amp;fit=clip" medium="image"/>
-</item>
-<item>
-<title>Hubble Reveals the Darker Side of Star Formation</title>
-<link>https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation</link>
-<guid isPermaLink="false">fd3d5c42f1c3d3eae7162911e28accfecf027c27c64d0709972cda40780a4d3b</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Tue, 15 Dec 2026 13:25:33 +0000</pubDate>
-<description>This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>AI could help prevent rheumatoid arthritis before the pain begins</title>
@@ -335,17 +796,6 @@
 <category>science</category>
 <pubDate>Tue, 15 Dec 2026 10:38:55 +0000</pubDate>
 <description>A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.</description>
-</item>
-<item>
-<title>APOD: 2026 December 15 – Filaments on the Rotating Sun</title>
-<link>https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun</link>
-<guid isPermaLink="false">19870b5b99e5f9b2e18a21659841b929d9f4520835aa89f677e818cf894ca469</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Tue, 15 Dec 2026 05:05:00 +0000</pubDate>
-<description>APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Filaments on the […]</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>One of the biggest assumptions about dark matter may be wrong</title>
@@ -436,6 +886,15 @@
 <category>science</category>
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 15 December 2026; doi:10.1038/s41586-026-11525-0 Retraction Note: In vivo base editing of Chd3 rescues behavioural abnormalities in mice</description>
+</item>
+<item>
+<title>Daily Briefing: Deep-sea snails decorate themselves to their own tastes</title>
+<link>https://www.nature.com/articles/d41586-026-04131-7</link>
+<guid isPermaLink="false">b5e253832b0ae0475d5fdccd323b07e10b02118b034b5b897df3c3675fb9ed91</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-04131-7 Snail species are choosy with their shell adornments. Plus, the ‘alien genius’ of OpenAI’s latest maths claims and two new species of velociraptor.</description>
 </item>
 <item>
 <title>Author Correction: Structures of Ostα/β reveal a unique fold and bile acid transport mechanism</title>
@@ -654,42 +1113,6 @@
 <description>Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.</description>
 </item>
 <item>
-<title>Daily briefing: What we learnt at the biggest AI conference in the world</title>
-<link>https://www.nature.com/articles/d41586-026-04108-6</link>
-<guid isPermaLink="false">122628f6de0677745309097503ea44c499b9df243ca18d577297aaebaa29a726</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04108-6 Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS, the biggest conference in probably the most influential field of science right now — artificial intelligence.</description>
-</item>
-<item>
-<title>‘Unplug’ — the best way to resist the rise of the artificial state</title>
-<link>https://www.nature.com/articles/d41586-026-04038-3</link>
-<guid isPermaLink="false">80da46f5cff2d9906b161bfc804056598b09e8960afc14e10fe17b7bc856667c</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04038-3 An impassioned, provocative and wide-ranging account asks how increasingly smart machines are threatening democracy.</description>
-</item>
-<item>
-<title>Measles must be eradicated globally — country-wide eliminations are too fragile</title>
-<link>https://www.nature.com/articles/d41586-026-04033-8</link>
-<guid isPermaLink="false">d6f12ddf43ca4223af99313b4bd851dbe254168dad3a81caf99bb33921ca77fd</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04033-8 Loss of the measles-free status for the United States must be a turning point for global conversations that aim higher.</description>
-</item>
-<item>
-<title>Beyond Marie Skłodowska-Curie: women in science need more than one role model</title>
-<link>https://www.nature.com/articles/d41586-026-03458-5</link>
-<guid isPermaLink="false">952cf2634b4820b49542695a78435039b29ad93a44206914bb1a65ad3ac8f2a8</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03458-5 The Nobel prize-winning chemist’s achievements are amazing. But why is she the only female scientist that many people can name?</description>
-</item>
-<item>
 <title>Popular weight-loss drugs may have a hidden health risk that users don’t even notice</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261213004700.htm</link>
 <guid isPermaLink="false">fdf338c701e8d2ebc21be1b97fde66fedf2d2bf623ed41f39ea34285d83646cc</guid>
@@ -852,15 +1275,6 @@
 <description>A promising experimental compound helped rebuild and strengthen aging bones in elderly mice while simultaneously slowing bone loss and reversing some signs of cellular aging. The discovery could lead to a new generation of osteoporosis treatments that restore the body's natural ability to build bone.</description>
 </item>
 <item>
-<title>US lawmakers block controversial White House science overhaul</title>
-<link>https://www.nature.com/articles/d41586-026-04068-x</link>
-<guid isPermaLink="false">fa14a4136f75d33f73f406a45464fd9142a0dc3b7e76bdd08be6b65a02591028</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.</description>
-</item>
-<item>
 <title>Cannabis may be ruining your sleep without you even realizing it</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261209235648.htm</link>
 <guid isPermaLink="false">10ad59d9239c61625ba39e8db4401c885cf1f327913b9ec87a330c587afee397</guid>
@@ -897,87 +1311,6 @@
 <description>BepiColombo has made history after an eight-year journey, successfully deploying two independent spacecraft into orbit around Mercury. The groundbreaking mission will investigate the planet in unprecedented detail, potentially unlocking secrets about its mysterious magnetic field, hidden water ice, and the origins of rocky planets like Earth.</description>
 </item>
 <item>
-<title>Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide</title>
-<link>https://www.nature.com/articles/s41586-026-11528-x</link>
-<guid isPermaLink="false">e8a8d5b8b3a74d495518eb3c1241ee5913ccdab9c55aa7115f3b7bcddd047ffa</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/s41586-026-11528-x Author Correction: Ultrahigh-mobility semiconducting epitaxial graphene on silicon carbide</description>
-</item>
-<item>
-<title>How humpback whales beat the heat in tropical waters</title>
-<link>https://www.nature.com/articles/d41586-026-03995-z</link>
-<guid isPermaLink="false">4e9b2bfa1b7a0b56a42320f5d5212cdd12242ac50e842f7d869b9fa065c58c10</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03995-z Large flippers and tails help the blubber-laden animals to keep their cool.</description>
-</item>
-<item>
-<title>Briefing Chat: Live from the world’s biggest AI conference</title>
-<link>https://www.nature.com/articles/d41586-026-04071-2</link>
-<guid isPermaLink="false">51a7cb481c2778c7f1228ccebba6a6a752c09e53d509418f5408b43cc77c7053</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.</description>
-</item>
-<item>
-<title>Surge in delayed grant renewals at NIH linked to political screening</title>
-<link>https://www.nature.com/articles/d41586-026-04062-3</link>
-<guid isPermaLink="false">755fd1d9b9f6c293d74a343867a25c3af348613af7d4df981418f99f4cdc4998</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04062-3 Analysis shows that renewals for grants containing terms that are politically ‘disfavoured’ were twice as likely to be delayed as others.</description>
-</item>
-<item>
-<title>Daily briefing: How immortal jellyfish wind back the clock</title>
-<link>https://www.nature.com/articles/d41586-026-04081-0</link>
-<guid isPermaLink="false">edc380e08a4b91113968290f697fcaa449320a57d44fa3e7858348d4132bec74</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04081-0 Molecular changes that keep immortal jellyfish young could rejuvenate the cells of other animals. Plus, how tumour mutations can lead to cardiovascular symptoms and early evidence of elephant butchery.</description>
-</item>
-<item>
-<title>Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes</title>
-<link>https://www.nature.com/articles/d41586-026-03914-2</link>
-<guid isPermaLink="false">855dc2151d390a2514ef77dc657e74a1cae36d907921acc802ea23cad8dd20dc</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03914-2 Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer.</description>
-</item>
-<item>
-<title>The last famous astronaut</title>
-<link>https://www.nature.com/articles/d41586-026-03530-0</link>
-<guid isPermaLink="false">715eebc3694ffa40faf38e7d6735e9e47c56ef61f5f5fc5b4a9c534ef1ac05ca</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03530-0 Reality check.</description>
-</item>
-<item>
-<title>‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming</title>
-<link>https://www.nature.com/articles/d41586-026-04061-4</link>
-<guid isPermaLink="false">acd50842c94c2674cdcd05e2fc13a91195e8a288c31528df16a65d847b196a7c</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04061-4 Anthropic’s chief scientist Jared Kaplan talks about the company’s focus on biomedical research — and how the firm never planned to ‘solve’ mathematics.</description>
-</item>
-<item>
-<title>Tracking microplastics in wild ecosystems</title>
-<link>https://www.nature.com/articles/d41586-026-03691-y</link>
-<guid isPermaLink="false">91efae1924abe229ad482c4c587ee41f17eb6617b7aca067256817ce534def54</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-03691-y Understanding how microplastics accumulate in wildlife is crucial for evaluating how such contaminants affect ecosystems and global environmental processes.</description>
-</item>
-<item>
 <title>Modern cars emit less pollution, but their exhaust holds a toxic surprise</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261209235651.htm</link>
 <guid isPermaLink="false">deb2db0c6c74a348644f7de766903fd3f18ea3f7addbd7c22c925a0f3670bf17</guid>
@@ -994,338 +1327,5 @@
 <category>science</category>
 <pubDate>Thu, 10 Dec 2026 12:01:33 +0000</pubDate>
 <description>NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial life.</description>
-</item>
-<item>
-<title>The maggot makes the Malbec</title>
-<link>https://www.nature.com/articles/d41586-026-03991-3</link>
-<guid isPermaLink="false">af7d6ffc2de756335c15e4061d9f0308b87efac59d08114074d27472fcb4bdd3</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03991-3 Fruit-fly larvae can help to introduce yeasts to wine grapes, experiments in vineyards show.</description>
-</item>
-<item>
-<title>Daily briefing: A map of the Milky Way’s ‘superbubbles’</title>
-<link>https://www.nature.com/articles/d41586-026-04067-y</link>
-<guid isPermaLink="false">e8cdc7410f2a818375f023ddd4cc5b51f3a3cc72ed95eb69b9360414cf7503d8</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04067-y A new chart helps to explain why gas and dust in our Galaxy fragment into complex filaments. Plus, an enzyme that could explain a lopsided biological legacy and the most common critters found around the house.</description>
-</item>
-<item>
-<title>How to spot a sham scientific society — and protect your reputation</title>
-<link>https://www.nature.com/articles/d41586-026-03758-w</link>
-<guid isPermaLink="false">d660bf450e10221d156ce0fdd7a72446705962db3f72b75cc8a9d8f32e603d75</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03758-w As artificial-intelligence tools make it easy to create fraudulent academies overnight, research-integrity sleuths and university officials share how scientists can avoid being misled.</description>
-</item>
-<item>
-<title>I work with an astronaut on Earth-bound research — perhaps you could, too</title>
-<link>https://www.nature.com/articles/d41586-026-04034-7</link>
-<guid isPermaLink="false">482e678853ea6f178d2da57dfe72ce3774e4081d6754d7a4db4d8e3a38e0b24c</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04034-7 Interdisciplinary collaborations enrich projects in unforeseen ways: scientists, governments and funders must nurture them.</description>
-</item>
-<item>
-<title>This ‘immortal’ jellyfish can escape death — now biologists know how</title>
-<link>https://www.nature.com/articles/d41586-026-04041-8</link>
-<guid isPermaLink="false">895cd5644a28fd83af1f374a059d5e0efc1588cd9f0fdc123613c0e2b4c83020</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04041-8 A tiny jellyfish that can return to a youthful state might offer clues about how to reverse ageing.</description>
-</item>
-<item>
-<title>What’s a Nobel prize really worth?</title>
-<link>https://www.nature.com/articles/d41586-026-03850-1</link>
-<guid isPermaLink="false">11e66de4d8092f55bd237798173d8338b38353a620532421364a4f49862c09b4</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03850-1 Inflation, taxation and adjustments by the Nobel Foundation mean that science’s most famous prize is not always as valuable as it seems.</description>
-</item>
-<item>
-<title>Know your Santa Claws from your ski jumps? Take &lt;i&gt;Nature&lt;/i&gt;’s festive science quiz</title>
-<link>https://www.nature.com/articles/d41586-026-03855-w</link>
-<guid isPermaLink="false">cd894b4f31746b0a6d482bd2cf18639a2dc6f47bb4a880e59b2948a9a816eda6</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-03855-w Test your knowledge of astronomical disguises, champion robots, knitting conundrums and more!</description>
-</item>
-<item>
-<title>AI researchers’ big fear: being responsible for a technology they do not control</title>
-<link>https://www.nature.com/articles/d41586-026-04063-2</link>
-<guid isPermaLink="false">95ea6f7c5e7b4204a486e353435b1ff112fec5e6cb272a4bbed281b0d2c14266</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04063-2 At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.</description>
-</item>
-<item>
-<title>Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers</title>
-<link>https://www.nature.com/articles/s41586-026-11471-x</link>
-<guid isPermaLink="false">db1cb3b6f9ccb453b9bdd065b04117b4c3c7cbf2495aca1769fc0670447689a8</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11471-x Author Correction: Discovery of WRN inhibitor HRO761 with synthetic lethality in MSI cancers</description>
-</item>
-<item>
-<title>Brains co-opted by cancer can unleash damage across the body</title>
-<link>https://www.nature.com/articles/d41586-026-04009-8</link>
-<guid isPermaLink="false">cc6da46700c0c8af76b66165d56b8e2bd94d4dad69e45cc9c26ef64307a35b2d</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04009-8 A single mutation sparks tumour–brain communication that helps cancer to grow.</description>
-</item>
-<item>
-<title>What the world’s fastest growing bacteria are teaching biologists about evolution</title>
-<link>https://www.nature.com/articles/d41586-026-04030-x</link>
-<guid isPermaLink="false">61c90570e32dbde7e98e11c1100ee9eb8838b70425a9b67e979686648ecd1364</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04030-x Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication.</description>
-</item>
-<item>
-<title>New AlphaFold model maps hidden chemical signals in cells</title>
-<link>https://www.nature.com/articles/d41586-026-04042-7</link>
-<guid isPermaLink="false">b0896cc80c50def787cf361f5e3bd1f66faf27f30660b0ad920d75d4de0de1c4</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04042-7 The tool predicts the activity of ‘kinase’ enzymes and could be a component of a future virtual cell.</description>
-</item>
-<item>
-<title>Author Correction: Food systems transformation would reshape global agriculture</title>
-<link>https://www.nature.com/articles/s41586-026-11529-w</link>
-<guid isPermaLink="false">a00a7a492907df8cb81a69c0f22918ade17dce2194aeafbc5d2cf90f2c23f46c</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 10 December 2026; doi:10.1038/s41586-026-11529-w Author Correction: Food systems transformation would reshape global agriculture</description>
-</item>
-<item>
-<title>Cut marks and a smashed skull reveal evidence of ancient elephant butchery</title>
-<link>https://www.nature.com/articles/d41586-026-04029-4</link>
-<guid isPermaLink="false">72f2f08db4b374c5c84d4b193f2f7fbca4baf581e093a5cf422eb7dc7a4cf3af</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04029-4 Discovery of 2.6-million-year-old elephant remains provides new insights into the behaviour of our early relatives — plus, mapping the Milky Way’s massive ‘superbubbles’.</description>
-</item>
-<item>
-<title>Breakthrough ‘metalens’ tech could transform medicine — and your phone</title>
-<link>https://www.nature.com/articles/d41586-026-03962-8</link>
-<guid isPermaLink="false">c84e03dc5bb33cfcab2fb970c6f337fabf42fc74f52b75fc0a7511df005b3fab</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03962-8 Ultra-thin lenses made of metamaterials promise smaller, sharper optics for uses from robot vision to medical imaging.</description>
-</item>
-<item>
-<title>China is the global leader in clinical trials — and it’s changing what drugs get made</title>
-<link>https://www.nature.com/articles/d41586-026-03918-y</link>
-<guid isPermaLink="false">7b38a8c53b4b5d827ebad1a975d31bcc338af563d9121e47acf03dde7e7e480c</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03918-y Although most new medicines developed last year came from North America, China is catching up.</description>
-</item>
-<item>
-<title>Humanoid robots have achieved a surgical first — what comes next?</title>
-<link>https://www.nature.com/articles/d41586-026-03786-6</link>
-<guid isPermaLink="false">c39277db1e1dd5e46717a3e82133f6b9ae8ac18dc2332772edcec8bb16b2f363</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03786-6 With the technology for remote-controlled surgery developing quickly, Lucas Liang considers its future uses.</description>
-</item>
-<item>
-<title>Ancient DNA traces the origins of European dog breeds</title>
-<link>https://www.nature.com/articles/d41586-026-03619-6</link>
-<guid isPermaLink="false">a3a6591ef72bcff38753d0a862af09767d3189a77a0d2f40fb05873ff7d6ab7a</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03619-6 An ancient-DNA study of dog remains in Europe from the past 4,000 years begins to identify the dog populations that were genetic precursors of modern breeds.</description>
-</item>
-<item>
-<title>These are the top wild creatures living in people’s homes</title>
-<link>https://www.nature.com/articles/d41586-026-03996-y</link>
-<guid isPermaLink="false">e4ebaec8155d1721f4e09759be627d9525efba5ee92c2ce50682d3dd66b071af</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03996-y Volunteer scientists in Canada and the United States recorded thousands of species, including insects, arachnids and even an alligator.</description>
-</item>
-<item>
-<title>‘There’s a lot of fear’: inside the AI shake-up of computer-science education</title>
-<link>https://www.nature.com/articles/d41586-026-03956-6</link>
-<guid isPermaLink="false">7be779001435b971437d806a031a4ddc9e2c3bf263944b7609be684c200ba484</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03956-6 Educators are testing ways to upskill students as new technology rattles the job market.</description>
-</item>
-<item>
-<title>Daily briefing: How much water does AI really consume?</title>
-<link>https://www.nature.com/articles/d41586-026-04049-0</link>
-<guid isPermaLink="false">8c8b0e0beb80459eccafa4e302423fe13375add2af4e8aeeb5fdf75e88c160b4</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04049-0 Measuring the technology’s water footprint is no mean feat. Plus, a rescued report card reveals climate chaos in the Arctic and the researcher who solved a naked-mole-rat mystery.</description>
-</item>
-<item>
-<title>Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer</title>
-<link>https://www.nature.com/articles/s41586-026-11492-6</link>
-<guid isPermaLink="false">597879c14ad7a9fa1f5e74e80869025b675a4de7d544280ff0d50a928a0f8e12</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11492-6 Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer</description>
-</item>
-<item>
-<title>Global warming will weaken ocean currents — could this make Europe colder?</title>
-<link>https://www.nature.com/articles/d41586-026-03617-8</link>
-<guid isPermaLink="false">96160a108043e658397999bfb0229f446e562e6a5b28a3b1fadc0e0498030d99</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03617-8 An ocean circulation system that causes much of Europe to have mild winters is weakening, but its cooling effect will probably be outweighed by global warming.</description>
-</item>
-<item>
-<title>Peak crisis for Cuban science as power cuts bite</title>
-<link>https://www.nature.com/articles/d41586-026-03457-6</link>
-<guid isPermaLink="false">8c93a1171247be74f423feb6f342a74a975d8744b4d60d6cd43e52ac8ddfb8df</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03457-6 US-imposed sanctions against the island nation are having a major impact on its science sector.</description>
-</item>
-<item>
-<title>Sperm ‘scissors’ help explain why mitochondria don’t have dad’s DNA</title>
-<link>https://www.nature.com/articles/d41586-026-04004-z</link>
-<guid isPermaLink="false">d9ef043849f8f10645d7ba086af5a9bcd1cd28b59173b39ff4fd18e5a8e8adbc</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04004-z A new-found enzyme slices open the mitochondrial genome in fruit-fly sperm, paving the way for dominance of maternal DNA.</description>
-</item>
-<item>
-<title>Breakthrough in self-assembly process could usher in next-generation displays</title>
-<link>https://www.nature.com/articles/d41586-026-03688-7</link>
-<guid isPermaLink="false">3f35ab7f1380d37abec840723ca63240d30ed1adc6dd97d1c41e2eeb074a4cdc</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03688-7 The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.</description>
-</item>
-<item>
-<title>The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them</title>
-<link>https://www.nature.com/articles/d41586-026-03997-x</link>
-<guid isPermaLink="false">32cba4a9fc04f6a44914f47bd39de51246b9441f63162f6228916e1ea9037cfa</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03997-x Massive cavities play a part in shaping our Galaxy and dictating where stars form.</description>
-</item>
-<item>
-<title>Quantum-photonic circuits made at chip size by combining materials</title>
-<link>https://www.nature.com/articles/d41586-026-03933-z</link>
-<guid isPermaLink="false">97208bbb47fa5da9bc7b22e0b8f69f34b4330782314aea12fa7af22b5aa685bc</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03933-z Combining semiconductor materials with silicon nitride enables bright sources of quantum light, efficient wavelength conversion and nearly lossless photodetection. Together, these building blocks could provide a route towards compact quantum-photonic technologies using a common manufacturing platform.</description>
-</item>
-<item>
-<title>The Patch Man</title>
-<link>https://www.nature.com/articles/d41586-026-03528-8</link>
-<guid isPermaLink="false">36db4d21eb24b4b6e3e598a7b7cd655c35992ae2ab1bbcf37353eb7be22a5a19</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03528-8 No escape?</description>
-</item>
-<item>
-<title>Elephant carcass sheds light on early human tool-making and diet</title>
-<link>https://www.nature.com/articles/d41586-026-03698-5</link>
-<guid isPermaLink="false">0b29b9bd26f9a9c353d0853999ebfdfee615afd199b1ca393727e06e3801426c</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03698-5 A 2.6-million-year-old elephant carcass associated with stone tools shows how early hominins exploited large animals in landscapes they shared with carnivores and other competitors. The discovery provides a rare snapshot of the tool use, meat consumption and foraging activities of early humans.</description>
-</item>
-<item>
-<title>Why some scientists leave the lab for finance</title>
-<link>https://www.nature.com/articles/d41586-026-03460-x</link>
-<guid isPermaLink="false">07949b434990c19bfd188fd272e741edfbea5d874315a04f3d92b0ae4a865877</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-03460-x Three people who made the move explain the benefits of a career change and how their scientific training carried over.</description>
-</item>
-<item>
-<title>AI’s water use is colossal — scientists are now revealing just how big</title>
-<link>https://www.nature.com/articles/d41586-026-04017-8</link>
-<guid isPermaLink="false">b9db0d53d7ddcc58c19a703c603e1d564c6ca27d17300c3c47e00b8d45b3bbce</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/d41586-026-04017-8 Data centres already devour vast quantities of water and consumption is only going to increase.</description>
-</item>
-<item>
-<title>Superbubble breakout shapes the Milky Way and the Radcliffe Wave</title>
-<link>https://www.nature.com/articles/s41586-026-11364-z</link>
-<guid isPermaLink="false">ea29764ca3047eb8bb049806ca5bfc53511f45df6193714bb8714577cd17c4af</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11364-z A three-dimensional dust map shows that stellar feedback has fragmented the Milky Way into superbubbles, explaining local gas structures, including the Radcliffe Wave.</description>
-</item>
-<item>
-<title>Lineages leading to European dog breeds diverged by the high Middle Ages</title>
-<link>https://www.nature.com/articles/s41586-026-11383-w</link>
-<guid isPermaLink="false">e08443640155102905b0a4742e9741a3c57f2133ec617b293308e8dc5eef2a95</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11383-w A palaeogenomic analysis of 51 ancient dog genomes uncovers the genetic history leading to modern dog breeds in Europe, and reveals that some were already well established hundreds of years before the breeds were officially recognized.</description>
-</item>
-<item>
-<title>Paralogue screens reveal RNF19A–RNF19B as redundant suppressors of tumour immunity</title>
-<link>https://www.nature.com/articles/s41586-026-11404-8</link>
-<guid isPermaLink="false">f2458743f30d8d3cb383b96d837460fa0f2acf2dbf8d46b4eda908d6682060bc</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11404-8 Multiplexed CRISPR screens of paralogue gene pairs identify the E3 ubiquitin ligases RNF19A and RNF19B as functionally redundant tumour suppressors of antitumour immunity.</description>
-</item>
-<item>
-<title>Young donor extracellular vesicles enhance mRNA vaccination in aged mice</title>
-<link>https://www.nature.com/articles/s41586-026-11131-0</link>
-<guid isPermaLink="false">e3b7f4bf93cfffe98bbb96faafa0a8d1e50e7cbe97903ae631c75a7d167dc3c4</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11131-0 Extracellular vesicles from activated macrophages of young donors enhance mRNA vaccine responses in aged mice by transiently improving dendritic cell function.</description>
-</item>
-<item>
-<title>Age-dependent cGAS–STING activation impairs microglial amyloid clearance</title>
-<link>https://www.nature.com/articles/s41586-026-11362-1</link>
-<guid isPermaLink="false">1ee2cb779f8d5ae933ddd4a14e9894e87f3aefaeeacfb7c641b2dadb4707d4bb</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 09 December 2026; doi:10.1038/s41586-026-11362-1 A cGAS–STING–MEF2C regulatory axis links ageing-associated innate immune signalling to impaired clearance of microglial amyloid-β, and targeting cGAS–STING restores protective microglial function in models of Alzheimer’s disease.</description>
 </item>
 </channel></rss>
