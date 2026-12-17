@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim</title>
+<link>https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim</link>
+<guid isPermaLink="false">22294b2a57899b7391fb0aa2d74d126b241fe006fe089f1110f83b1b559cdac2</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Wed, 16 Dec 2026 23:03:19 +0000</pubDate>
+<description>Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!</title>
 <link>https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel</link>
 <guid isPermaLink="false">916774892c8cf169de693c0ced5a503ce5ecb6c56c796035eedece4205f68020</guid>
@@ -713,17 +724,6 @@
 <category>science</category>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11437-z The La–Sc–H system exhibits near-room-temperature superconductivity, with an onset temperature above 270 K and zero resistance near 236 K at pressures of 187–276 GPa.</description>
-</item>
-<item>
-<title>NASA Sets Coverage for Crew-13 Dragon Space Station Relocation</title>
-<link>https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation</link>
-<guid isPermaLink="false">8eab68caa2e1ab4e536ad9526b274b9bf545e06b36482dc3baedff4b8b8e0ee9</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Tue, 15 Dec 2026 18:21:41 +0000</pubDate>
-<description>Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280" medium="image"/>
 </item>
 <item>
 <title>AI could help prevent rheumatoid arthritis before the pain begins</title>
