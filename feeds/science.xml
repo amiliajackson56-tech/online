@@ -4,6 +4,46 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2026 December 17 – Geminids Between Winter Walnut Trees</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees</link>
+<guid isPermaLink="false">69c0e74063944e65ecfc3be834736b0ea0e028eb3cb6e19141f3b650de425961</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Thu, 17 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>Terra’s Parting Shot</title>
+<link>https://science.nasa.gov/earth/earth-observatory/terras-parting-shot</link>
+<guid isPermaLink="false">603bb7fd374f95514f0a4ccd4590fa1002db31752b930b125031fde3f645185e</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+<description>The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg" medium="image"/>
+</item>
+<item>
+<title>Peptide cuts weight and appetite — without side effects of GLP-1 drugs</title>
+<link>https://www.nature.com/articles/d41586-026-04072-1</link>
+<guid isPermaLink="false">5dbfafa63562455736597c5b9c2d96108db37da7d35ddba0142db25ceb911721</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04072-1 Obese mice that were given a natural molecule reduced their food intake and lost body fat but did not exhibit behaviours thought to indicate nausea.</description>
+</item>
+<item>
+<title>Gene-editing animal study retracted following death of child</title>
+<link>https://www.nature.com/articles/d41586-026-04134-4</link>
+<guid isPermaLink="false">16c9b4489d1e7bb72f7ddedeb145c84265ebfb172d11e6ade3adc56bbf7bf010</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04134-4 Authors of animal study failed to mention that they gave the therapy to a girl in China who died.</description>
+</item>
+<item>
 <title>Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim</title>
 <link>https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim</link>
 <guid isPermaLink="false">22294b2a57899b7391fb0aa2d74d126b241fe006fe089f1110f83b1b559cdac2</guid>
@@ -164,17 +204,6 @@
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&amp;h=2048&amp;fit=clip" medium="image"/>
 </item>
 <item>
-<title>Aqua Satellite Eyes Punjab Fires</title>
-<link>https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires</link>
-<guid isPermaLink="false">6d2f2473836ab242952f45cde5e28ecc416b33ed8d013ef47ee3be0946b6eb59</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 05:01:00 +0000</pubDate>
-<description>The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&amp;h=1600&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiapunjab_amo_20261108.jpg?w=2048&amp;h=1600&amp;fit=clip" medium="image"/>
-</item>
-<item>
 <title>Fish, chicken, or beef? One is linked to a 17% lower risk of depression</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261215010427.htm</link>
 <guid isPermaLink="false">1ee85655a971a706d5f72cbea9ce8f3ff3f82bb9eda5ca363ba95a502f78b48c</guid>
@@ -200,17 +229,6 @@
 <category>science</category>
 <pubDate>Wed, 16 Dec 2026 01:53:22 +0000</pubDate>
 <description>Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips.</description>
-</item>
-<item>
-<title>Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors</title>
-<link>https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors</link>
-<guid isPermaLink="false">0f2f42e9fbc3c8aa1676cabbc8108f74199785d00f47e5b8f436f27ff1db434f</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 00:30:35 +0000</pubDate>
-<description>Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg?w=1536" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg?w=1536" medium="image"/>
 </item>
 <item>
 <title>NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough</title>
@@ -1093,24 +1111,6 @@
 <category>science</category>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-03984-2 Marvels of microscopy, daring space missions, unusually athletic robots and more.</description>
-</item>
-<item>
-<title>‘Alien genius’: OpenAI’s latest maths claims stun researchers</title>
-<link>https://www.nature.com/articles/d41586-026-04079-8</link>
-<guid isPermaLink="false">dcbb154d4b5c15b86ca24aae07f65502bc3ce96a2253ffa3a7dd61a363945a1a</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04079-8 The firm's latest papers claim to solve famous problems in number theory using connections to computer science.</description>
-</item>
-<item>
-<title>Eat, shoot or leave: how should we handle invasive species?</title>
-<link>https://www.nature.com/articles/d41586-026-04037-4</link>
-<guid isPermaLink="false">1f44c51ee061865a4fb85af35f8328911be0ec6cc2f3b1311a7743a714e5a132</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04037-4 Academics and activists have long debated whether and how to prevent non-native plants and animals from destroying habitats. A new book shows that there are still no clear answers.</description>
 </item>
 <item>
 <title>Popular weight-loss drugs may have a hidden health risk that users don’t even notice</title>

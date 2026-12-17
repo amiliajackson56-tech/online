@@ -4,6 +4,147 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17</title>
+<link>https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html</link>
+<guid isPermaLink="false">13ec58c57b993e675803ea8ea337b86e0127347b7b35e799ea236a3f429357f6</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 08:47:35 +0000</pubDate>
+<description>The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. "These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions," the</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg" medium="image"/>
+</item>
+<item>
+<title>Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html</link>
+<guid isPermaLink="false">ed76fc4433e88c586523090bb2e606a76421c6bd79cd44e50eaeff9fd6c22091</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 08:36:28 +0000</pubDate>
+<description>Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has "identified exploitation activity affecting a limited number of ESG appliances." The flaw, tracked</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg" medium="image"/>
+</item>
+<item>
+<title>Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing</title>
+<link>https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html</link>
+<guid isPermaLink="false">a6e45c30f29014203a9ae9c6e8238c07d4a5ba7d8738e5812aa6aeee7079ef44</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 08:30:11 +0000</pubDate>
+<description>Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg" medium="image"/>
+</item>
+<item>
+<title>Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools</title>
+<link>https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html</link>
+<guid isPermaLink="false">02cc7869213cb1c6ac2ed249792e3274003b2fd3e0a92163a395f4b0f29d181c</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 08:01:26 +0000</pubDate>
+<description>Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. "The incident that</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg" medium="image"/>
+</item>
+<item>
+<title>Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</title>
+<link>https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</link>
+<guid isPermaLink="false">708f0d816b50c7409ac7476f65ed96ead31eeb3f0f971e0ef5ed2d8d2e044cd5</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 07:14:15 +0000</pubDate>
+<description>Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg" medium="image"/>
+</item>
+<item>
+<title>Home Depot Promo Codes: 30% Off in December 2026</title>
+<link>https://www.wired.com/story/home-depot-promo-code</link>
+<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
+</item>
+<item>
+<title>Pura Promo Codes: $20 Off December 2026</title>
+<link>https://www.wired.com/story/pura-promo-code</link>
+<guid isPermaLink="false">be0c7f2a81f7ca3f008cc1a665242335ccce13207f77b924ac150a5986ab715d</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<description>Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe &amp; save offers.</description>
+<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
+</item>
+<item>
+<title>Dermstore Coupons: 25% Off for December 2026</title>
+<link>https://www.wired.com/story/dermstore-promo-code</link>
+<guid isPermaLink="false">1fa051a407f7bf9df380f381fa44a0f7f8876179c26a1ca0cc88cef477fa5a06</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<description>Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.</description>
+<enclosure url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b919468ebbf8f0cbc7b/master/pass/WIRED-Coupons-R2_6.png" medium="image"/>
+</item>
+<item>
+<title>ABT Promo Codes &amp; Discounts for December 2026</title>
+<link>https://www.wired.com/story/abt-promo-code</link>
+<guid isPermaLink="false">006b3ce7251d02a6263e4277ef6f0b3046ac7f0aa999fd07d788ac24dcce688c</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<description>Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.</description>
+<enclosure url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" medium="image"/>
+</item>
+<item>
+<title>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
+<guid isPermaLink="false">3f6148b68b3bf0a628ff4051710ef89f2f7196b458085a40a1516d01e57d420f</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 05:16:22 +0000</pubDate>
+<description>A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg" medium="image"/>
+</item>
+<item>
+<title>How Higgsfield built a fast-growing business around AI video</title>
+<link>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video</link>
+<guid isPermaLink="false">c98840d649ee9edee1a327c9adbdc4ea18d0e0801b4caa1d4e0c502111abb495</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 04:53:24 +0000</pubDate>
+<description>Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.</description>
+</item>
+<item>
+<title>US Senate approves ban on cars made by Chinese automakers</title>
+<link>https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers</link>
+<guid isPermaLink="false">dd134258a9e9f140a6b6dd4cc3d2c348ed9f78542e2d2093dc95ccd61df4723d</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 03:41:54 +0000</pubDate>
+<description>The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.</description>
+<enclosure url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg" medium="image"/>
+</item>
+<item>
+<title>Gemini agent is widely rolling out in 4 countries for free</title>
+<link>https://9to5google.com/2026/12/16/gemini-agent-rollout</link>
+<guid isPermaLink="false">7d51d4e4671739918ef16eeb22c9f060c0f539b26e1b4cf9035630c1bc768b0f</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 17 Dec 2026 03:34:28 +0000</pubDate>
+<description>Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
 <title>The Justice Department was targeted in an AI-powered cyberattack</title>
 <link>https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack</link>
 <guid isPermaLink="false">62873862dff143502773c9f50931acea0c4b682faa484921709b70ee742348ff</guid>
@@ -95,7 +236,7 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/camera-app-icon-fi-highres.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>Fintech VC Ribbit Capital eyes $1.5B across three new funds</title>
+<title>Fintech VC Ribbit Capital eyes $1.5B across 3 new funds</title>
 <link>https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds</link>
 <guid isPermaLink="false">ff16246ed131edb94a30d8484945ac5c183835020075d3b271c961bdfaf49481</guid>
 <source>TechCrunch</source>
@@ -775,15 +916,6 @@
 <description>The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.</description>
 </item>
 <item>
-<title>Meta adds teen safety features, including 15-minute break reminders, after $18B settlement</title>
-<link>https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement</link>
-<guid isPermaLink="false">37bc355ac7ada19ac508f8e7fc781760d1029deeb5c31371eb6b2079a78ea69e</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 15:34:04 +0000</pubDate>
-<description>Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.</description>
-</item>
-<item>
 <title>CISA warns of critical VMware vCenter Server flaw exploited in attacks</title>
 <link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks</link>
 <guid isPermaLink="false">3940484c32f59d8c4d3ae9c059047c670f01715739594f6da2328f3c2d543784</guid>
@@ -1199,17 +1331,6 @@
 <media:content url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" medium="image"/>
 </item>
 <item>
-<title>Ulta Promo Codes: Up to 20% Off in December 2026</title>
-<link>https://www.wired.com/story/ulta-coupon</link>
-<guid isPermaLink="false">3499b2393ffc6e8e65cd2e4147262fc16aea01fccc2c84cb66f0c59c3e282ead</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
-</item>
-<item>
 <title>HBO Max Promo Code: 50% Off | December 2026</title>
 <link>https://www.wired.com/story/max-promo-code</link>
 <guid isPermaLink="false">75822efb8b9e2f54a0a93b237bc4e0448876e74960837921ab3a30a2b6639f36</guid>
@@ -1219,39 +1340,6 @@
 <description>Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.</description>
 <enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
-</item>
-<item>
-<title>Total Wireless Promo Codes &amp; Deals: 50% Off Select Plans</title>
-<link>https://www.wired.com/story/total-wireless-promo-code</link>
-<guid isPermaLink="false">b6650a5bc0b1fd7bbfb22c69c30bf17d51a804af993e9ff4fe65df76943a69c3</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.</description>
-<enclosure url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
-</item>
-<item>
-<title>Home Depot Promo Codes: 30% Off in December 2026</title>
-<link>https://www.wired.com/story/home-depot-promo-code</link>
-<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
-</item>
-<item>
-<title>Therabody Promo Codes: 15% Off December 2026</title>
-<link>https://www.wired.com/story/therabody-promo-code</link>
-<guid isPermaLink="false">c8135deb00271f4a90d857f880b819017fa41294172792e9781c51df82ccde15</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.</description>
-<enclosure url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" medium="image"/>
 </item>
 <item>
 <title>Mountain Hardwear Coupon Code 15% Off December 2026</title>
@@ -1265,6 +1353,17 @@
 <media:content url="https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg" medium="image"/>
 </item>
 <item>
+<title>Nike Promo Codes and Discounts: 30% for December 2026</title>
+<link>https://www.wired.com/story/nike-promo-code</link>
+<guid isPermaLink="false">697187ea47083ab3a1d97ee7ca42e3abd74f23844bd61633d96e65adda781f59</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>Check out our deals for Nike this December 2026, including 15% off select purchases.</description>
+<enclosure url="https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg" medium="image"/>
+</item>
+<item>
 <title>Motorola Coupon Code for December 2026</title>
 <link>https://www.wired.com/story/motorola-coupon-code</link>
 <guid isPermaLink="false">dd07c1bd9a0e565ce30201750989ee34557b6917ef8432c53900c0833d630279</guid>
@@ -1276,15 +1375,37 @@
 <media:content url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" medium="image"/>
 </item>
 <item>
-<title>LG Promo Code: 20% Off for December 2026</title>
-<link>https://www.wired.com/story/lg-promo-code</link>
-<guid isPermaLink="false">c979b8c67b1b0e03b4d9de2f273d51087a61a12ebcae1dcff25c47b48def773e</guid>
+<title>Total Wireless Promo Codes &amp; Deals: 50% Off Select Plans</title>
+<link>https://www.wired.com/story/total-wireless-promo-code</link>
+<guid isPermaLink="false">b6650a5bc0b1fd7bbfb22c69c30bf17d51a804af993e9ff4fe65df76943a69c3</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.</description>
-<enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
+<description>Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.</description>
+<enclosure url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
+</item>
+<item>
+<title>Ulta Promo Codes: Up to 20% Off in December 2026</title>
+<link>https://www.wired.com/story/ulta-coupon</link>
+<guid isPermaLink="false">3499b2393ffc6e8e65cd2e4147262fc16aea01fccc2c84cb66f0c59c3e282ead</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png" medium="image"/>
+</item>
+<item>
+<title>Therabody Promo Codes: 15% Off December 2026</title>
+<link>https://www.wired.com/story/therabody-promo-code</link>
+<guid isPermaLink="false">c8135deb00271f4a90d857f880b819017fa41294172792e9781c51df82ccde15</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
+<description>Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.</description>
+<enclosure url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" medium="image"/>
 </item>
 <item>
 <title>Dell Coupon Codes: 20% Off for December 2026</title>
@@ -1298,15 +1419,15 @@
 <media:content url="https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg" medium="image"/>
 </item>
 <item>
-<title>Nike Promo Codes and Discounts: 30% for December 2026</title>
-<link>https://www.wired.com/story/nike-promo-code</link>
-<guid isPermaLink="false">697187ea47083ab3a1d97ee7ca42e3abd74f23844bd61633d96e65adda781f59</guid>
+<title>LG Promo Code: 20% Off for December 2026</title>
+<link>https://www.wired.com/story/lg-promo-code</link>
+<guid isPermaLink="false">c979b8c67b1b0e03b4d9de2f273d51087a61a12ebcae1dcff25c47b48def773e</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Check out our deals for Nike this December 2026, including 15% off select purchases.</description>
-<enclosure url="https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg" medium="image"/>
+<description>Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.</description>
+<enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
 </item>
 <item>
 <title>Alo Discount Code: 20% Off December 2026</title>
@@ -1450,17 +1571,6 @@
 <description>The $800 test raises concerns about scary false positives and dangerous false negatives.</description>
 <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" type="image/jpeg"/>
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg" medium="image"/>
-</item>
-<item>
-<title>Why your TV's motion smoothing is causing the 'soap opera effect' (and how to fix it)</title>
-<link>https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off</link>
-<guid isPermaLink="false">7ff37b6dc89b78bc43f113f0927a5b69f7a0005e2a3f0dbd09d1035dcc3fe9b4</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 23:00:00 +0000</pubDate>
-<description>Movies look the way they do for a reason, with a lot of it boiling down to the fact that they run at 24 fps. Motion smoothing ruins that; here's why.</description>
-<enclosure url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/why-your-tvs-motion-smoothing-is-causing-the-soap-opera-effect-and-how-to-fix-it/l-intro-1796795855.jpg" medium="image"/>
 </item>
 <item>
 <title>Magic Keyboard, Mouse, and Trackpad get new firmware updates</title>
@@ -2079,17 +2189,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>The Perfect Tech Travel Kit (2026): 3 Anker Chargers</title>
-<link>https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026</link>
-<guid isPermaLink="false">9c2411541fd3709054d26bd0093618fd4d64a877d97b1bcc2cbcb8aeec0a60dc</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 10:45:00 +0000</pubDate>
-<description>Three Anker chargers are all you need to power your gadgets.</description>
-<enclosure url="https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg" medium="image"/>
-</item>
-<item>
 <title>26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)</title>
 <link>https://www.wired.com/gallery/best-gifts-for-manly-men-2026</link>
 <guid isPermaLink="false">f558eaf2a82dcbb55e7823c5789da820819ff3583eb19cf5bdcc160a923fbc47</guid>
@@ -2099,6 +2198,17 @@
 <description>When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.</description>
 <enclosure url="https://media.wired.com/photos/6ad2adfc85712117ad7fac60/master/pass/The%20Best%20Gifts%20for%20Men,%20Manly%20Men,%20and%20Menly%20Man%20Men%20top%20art%20SOURCE%20Amazon-Home%20Depot.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6ad2adfc85712117ad7fac60/master/pass/The%20Best%20Gifts%20for%20Men,%20Manly%20Men,%20and%20Menly%20Man%20Men%20top%20art%20SOURCE%20Amazon-Home%20Depot.jpg" medium="image"/>
+</item>
+<item>
+<title>The Perfect Tech Travel Kit (2026): 3 Anker Chargers</title>
+<link>https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026</link>
+<guid isPermaLink="false">9c2411541fd3709054d26bd0093618fd4d64a877d97b1bcc2cbcb8aeec0a60dc</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 10:45:00 +0000</pubDate>
+<description>Three Anker chargers are all you need to power your gadgets.</description>
+<enclosure url="https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg" medium="image"/>
 </item>
 <item>
 <title>The Best 3-in-1 Apple Charging Stations After Testing 30+ Models</title>
@@ -2156,17 +2266,6 @@
 <media:content url="https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg" medium="image"/>
 </item>
 <item>
-<title>Valvoline Coupons and Promo Codes for December 2026</title>
-<link>https://www.wired.com/story/valvoline-coupons</link>
-<guid isPermaLink="false">81a691ff48a8e9c7069be7f347870d7970581bdfc7da8f16506c57feeae00da8</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.</description>
-<enclosure url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" medium="image"/>
-</item>
-<item>
 <title>Disney Plus Discount Codes: 52% Off December 2026</title>
 <link>https://www.wired.com/story/disney-plus-discounts</link>
 <guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
@@ -2189,15 +2288,15 @@
 <media:content url="https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png" medium="image"/>
 </item>
 <item>
-<title>30% Off Canon Promo Codes | December 2026</title>
-<link>https://www.wired.com/story/canon-promo-code</link>
-<guid isPermaLink="false">b7b297c4c57110a535ebb7e21ce3aa1ad5547e25ec9499eef52e4ec8f670dea2</guid>
+<title>TurboTax Full Service Coupons This December 2026</title>
+<link>https://www.wired.com/story/turbotax-coupon</link>
+<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.</description>
-<enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
+<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
+<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
 </item>
 <item>
 <title>B&amp;H Photo Promo Codes and Deals This December 2026</title>
@@ -2211,6 +2310,17 @@
 <media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
 </item>
 <item>
+<title>Valvoline Coupons and Promo Codes for December 2026</title>
+<link>https://www.wired.com/story/valvoline-coupons</link>
+<guid isPermaLink="false">81a691ff48a8e9c7069be7f347870d7970581bdfc7da8f16506c57feeae00da8</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
+<description>We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.</description>
+<enclosure url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png" medium="image"/>
+</item>
+<item>
 <title>Columbia Promo Codes: 15% Off | December 2026</title>
 <link>https://www.wired.com/story/columbia-promo-code</link>
 <guid isPermaLink="false">d92e3430c244b8595ae0d27d600500f05e5700a4e6d129483bcece5c94194657</guid>
@@ -2220,39 +2330,6 @@
 <description>Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.</description>
 <enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
-</item>
-<item>
-<title>TurboTax Full Service Coupons This December 2026</title>
-<link>https://www.wired.com/story/turbotax-coupon</link>
-<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
-<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
-</item>
-<item>
-<title>Litter-Robot Promo Codes: Up to $150 Off</title>
-<link>https://www.wired.com/story/litter-robot-promo-code</link>
-<guid isPermaLink="false">762b433441f24218f1ee22d4f82ffcc26e660eb6e944fbba5bf30cb17b4b761e</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>Get the latest Litter-Robot Discounts on Litter-Robot self-cleaning litter boxes, accessories, and more.</description>
-<enclosure url="https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png" medium="image"/>
-</item>
-<item>
-<title>H&amp;R Block Coupon: 25% Off DIY + Tax Pro Assist</title>
-<link>https://www.wired.com/story/hr-block-coupon</link>
-<guid isPermaLink="false">8359e93564ce0a73f75df3f1ee91ba0600976e0903ce12941ecdbef8b4366033</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save over 25% when you opt for H&amp;R Block’s free online offering, plus a tax pro review.</description>
-<enclosure url="https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg" medium="image"/>
 </item>
 <item>
 <title>Report: Apple’s enforcement of EU sanctions hits developers who left Russia years ago [U]</title>
@@ -2783,17 +2860,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg" medium="image"/>
 </item>
 <item>
-<title>Hackintosh running macOS 27 natively on a Lenovo laptop with Snapdragon chip</title>
-<link>https://9to5mac.com/2026/12/14/hackintosh-running-macos-27-natively-on-a-lenovo-laptop-with-snapdragon-chip</link>
-<guid isPermaLink="false">fdfc4f5908f3425ef69357d1ed4ddc414dbbc4752f002900887f1262a4829235</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 12:58:17 +0000</pubDate>
-<description>Apple’s switch from Intel to Apple Silicon seemed to have put an end to Hackintoshes – third-party machines running macOS. Even Intel Hackintoshes had become problematic in recent years thanks to lack of driver support. However, a developer has shown macOS 27 running natively on a Lenovo laptop with Snapdragon chip. This is an ARM chips the same architecture Apple uses for its custom-designed Mac processors, and while the Hackintosh isn’t yet 100% functional, it does appear to largely work … more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Hackintosh-running-macOS-27-natively-on-a-Lenovo-laptop-with-Snapdragon-chip.jpeg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Hackintosh-running-macOS-27-natively-on-a-Lenovo-laptop-with-Snapdragon-chip.jpeg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
 <title>Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
 <link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
 <guid isPermaLink="false">860b8c99f41c0fa4d1a76a9101e5feba34a5c5036de43043352f9918e75e10af</guid>
@@ -3001,71 +3067,5 @@
 <description>Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. "As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png" medium="image"/>
-</item>
-<item>
-<title>Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud</title>
-<link>https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html</link>
-<guid isPermaLink="false">51e0cf36d7ce30fc0bfe053f69497e8490b43358a12bc2f529439967036047f5</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 06:35:13 +0000</pubDate>
-<description>Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg" medium="image"/>
-</item>
-<item>
-<title>Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability</title>
-<link>https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html</link>
-<guid isPermaLink="false">95ba4e296d00127534af754a6cac1d3d6c9207f521549f783d25fec21879ddc0</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Fri, 11 Dec 2026 05:03:54 +0000</pubDate>
-<description>Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. "Successful exploitation requires an affected application to use ASP.NET Forms</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg" medium="image"/>
-</item>
-<item>
-<title>Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation</title>
-<link>https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</link>
-<guid isPermaLink="false">9c4e2559dc9615d91183f36e8f4e90a055aadbe68ba2f13a6104c1e5e5f53c32</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 18:44:25 +0000</pubDate>
-<description>A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. "An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJtjpJkItEOOfW_eIoZxHaHMo3JyUIb8XNeAJ5oGRn-pOVdr6x7GOiG0e_lcbYVEjxybKm9J5oXAZ5qxKlCHTdZ0prvzRDK_JYTHFMDOkeSzHNwnMsezPH3Ibqcthf5PC_IIyZ8tltlaScDckMl0gKCkW-zVT52afn14aGd4Zap-7mwkkOlhYp-pKj50O7/s1600/forti.jpg" medium="image"/>
-</item>
-<item>
-<title>Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls</title>
-<link>https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html</link>
-<guid isPermaLink="false">7439ef6d511e00b43fa8f060faf2e6760e6bdde7cc8a0bb38c76883908363bea</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 18:18:28 +0000</pubDate>
-<description>Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg" medium="image"/>
-</item>
-<item>
-<title>ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories</title>
-<link>https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html</link>
-<guid isPermaLink="false">308be684dd6a1e69ba873895420bfcd720e4fbdcc207c84eb82c3f3d83e212d1</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 18:07:02 +0000</pubDate>
-<description>How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGp3SpAEXgsgdjjfUaHLxKLfh2vE0Irquv4WGJ_xoBFoAVPryLJ9ZFZMxX0hptHkzN0SV8FW2KXPQ8EKLBooa7aGvee1yUX9e8o-j0JO58mmM445ibfuO9_cix2vmret4wF18mWFjvCUrzJ67qj2Z1aTXzhhn6pdipmyqJqkC0ofCeWLrjLtPfQO80xvnY/s1600/tday-dec.png" medium="image"/>
-</item>
-<item>
-<title>Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws</title>
-<link>https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</link>
-<guid isPermaLink="false">7947fd21641ad5747e3d95dd9a5c05c557b3d118a04665c515c73928ef6efae6</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 10 Dec 2026 17:43:18 +0000</pubDate>
-<description>Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhN9cRaTx6vh_JP_bITu2uULVkXBLwy4Xb7a3ako_88v6p3hXJdGyFaI7o2WO8PmmIqjscywldQtvceCcNC8y24M1CWPDSXGA9K-1zZpWWCshN-FYm-fw59LSOSLoW6CJvVbjNsKjcCe9y1yBg57PtPFkueYQVdfwqtjaFIy2WPbkCYDoRXxQqcrAkhQ7I/s1600/pythin-json.jpg" medium="image"/>
 </item>
 </channel></rss>
