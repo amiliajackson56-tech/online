@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>NASA-Supported Mission to Test Cryogenic Propellant Technologies</title>
+<link>https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies</link>
+<guid isPermaLink="false">88d9a03ae2abb0121aeddff3c6fa3a8f88189a251c2d1d7e85e683c88d51437c</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 20:21:49 +0000</pubDate>
+<description>An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048" medium="image"/>
+</item>
+<item>
+<title>NASA Takes Quantum Communications to Skies</title>
+<link>https://www.nasa.gov/aeronautics/quantum-communications-first</link>
+<guid isPermaLink="false">e09d4a8905607bcfb61c0d5531f0f4b1d0401ab97e347386470b06325c682d4b</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 19:22:10 +0000</pubDate>
+<description>In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048" medium="image"/>
+</item>
+<item>
+<title>Space Station Festivities</title>
+<link>https://www.nasa.gov/image-article/space-station-festivities</link>
+<guid isPermaLink="false">82c45dcd57ae4aca7f07cf76907fde63273e20276dda376cf1a6f1535054a294</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 17:10:13 +0000</pubDate>
+<description>NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048" medium="image"/>
+</item>
+<item>
+<title>NASA’s Dragonfly Gears Up to Probe Titan, Element by Element</title>
+<link>https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element</link>
+<guid isPermaLink="false">9d56e3f2e6ddd17e149757dda6b633d71b5f5270d5e8617b4e98287897e38658</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 16:56:28 +0000</pubDate>
+<description>Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>EIC: Earth Science Technology Office</title>
+<link>https://science.nasa.gov/svs/eic-earth-science-technology-office</link>
+<guid isPermaLink="false">0d745ab9b18514fa92473f048162ddd957e9e8ca2eabe325b75b7d7cc02a37c3</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<description>The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&amp;h=150&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&amp;h=150&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>NASA Announces New Awards for 11 Innovative Aerospace Concepts</title>
 <link>https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts</link>
 <guid isPermaLink="false">b4732e0b1467e047fcb7330ee7a4ca1b12835ed028fcb9f98e4bcdd041ddc2d8</guid>
@@ -57,61 +112,6 @@
 <description>Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]</description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317" type="image/jpeg"/>
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317" medium="image"/>
-</item>
-<item>
-<title>A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]</title>
-<link>https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash</link>
-<guid isPermaLink="false">4052979337b5be73318c53f02aab90af8db748a3fbe99c67b4f43fc13e744b25</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:22:33 +0000</pubDate>
-<description>Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communication occurs. […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991" medium="image"/>
-</item>
-<item>
-<title>Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice</title>
-<link>https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice</link>
-<guid isPermaLink="false">2d2f6c59dc2afa9414fe373682e39bfff7427aea2b34c9c7a66ff21e46e47b50</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:22:12 +0000</pubDate>
-<description>Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png?w=1324" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png?w=1324" medium="image"/>
-</item>
-<item>
-<title>Hybrid Observatory for Earthlike Exoplanets (HOEE)</title>
-<link>https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee</link>
-<guid isPermaLink="false">059e482b985b4b694f9957c45183c12d4f4b58eac022ac822dd5d145436f8602</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:21:17 +0000</pubDate>
-<description>John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg?w=1014" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-mather.jpg?w=1014" medium="image"/>
-</item>
-<item>
-<title>ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints</title>
-<link>https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints</link>
-<guid isPermaLink="false">cfb701143584f759c545a67146112bbcc5014a5fb6490ccea88ecc7eeea18ea4</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:20:37 +0000</pubDate>
-<description>Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png?w=1114" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-phase-2-labine.png?w=1114" medium="image"/>
-</item>
-<item>
-<title>MitoMars Phase II: Targeted Mitochondria Replacement Therapy to Boost Deep Space Endurance</title>
-<link>https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance</link>
-<guid isPermaLink="false">b30b247ff4f0ba5d054b44c68d6f55d0803720d9ef9509facc5ee83f80cc0ab8</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:19:55 +0000</pubDate>
-<description>Robert Hinshaw NASA Ames Research Center MitoMars Phase II aims to further establish the biological and engineering feasibility of mitochondrial replacement therapy as a reactive countermeasure to space radiation exposure enabling sustained human space exploration. Astronauts on deep space missions will be subject to cellular degeneration akin to accelerated aging due in large part to radiation-induced […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-hinshaw.png?w=1229" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase2-hinshaw.png?w=1229" medium="image"/>
 </item>
 <item>
 <title>Scientists reveal the hidden cost of losing weight too quickly</title>
@@ -213,6 +213,15 @@
 <description>Repeated antibiotic use during childhood and early adulthood has been linked to significantly higher odds of developing IBS by age 24. Scientists suspect that persistent changes to the gut microbiome may help explain this connection, with certain antibiotics showing particularly strong associations.</description>
 </item>
 <item>
+<title>Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria</title>
+<link>https://www.nature.com/articles/s41586-026-11216-w</link>
+<guid isPermaLink="false">67b4dc3f6f38b5b6d2ad6d0545deb0f39f06ca802c503f38855da8d48e7a16b1</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria</description>
+</item>
+<item>
 <title>Magical leaves and dug-up poetry: Books in brief</title>
 <link>https://www.nature.com/articles/d41586-026-04046-3</link>
 <guid isPermaLink="false">481dff187c32c64dda804e9f71796c47dc23aa82eda5c907f6b7c10e677a10ad</guid>
@@ -220,6 +229,24 @@
 <category>science</category>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.</description>
+</item>
+<item>
+<title>Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene</title>
+<link>https://www.nature.com/articles/s41586-026-11410-w</link>
+<guid isPermaLink="false">67ecaa3f9a0a599d6d05285a0bb7edd47479cf3d3928d599334fecd70d053d28</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene</description>
+</item>
+<item>
+<title>Briefing Chat: What's in store for AI in 2027?</title>
+<link>https://www.nature.com/articles/d41586-026-04172-y</link>
+<guid isPermaLink="false">99603376e2294976a36c0aff3a68ce63edbc6543fecc1a07a75da54242ffbcf8</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.</description>
 </item>
 <item>
 <title>The nostalgia trap</title>
@@ -231,6 +258,15 @@
 <description>Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04091-y Better by design.</description>
 </item>
 <item>
+<title>The setbacks that catapulted these 14 scientists to career success</title>
+<link>https://www.nature.com/articles/d41586-026-04073-0</link>
+<guid isPermaLink="false">951564d92a6a3d1f26371cf967e57095030b73ddfdf5ef092085464dce693936</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04073-0 Undiagnosed dyslexia, childhood piano exam failures and negative results loom large in this list of character-building obstacles told to Nada Soufi.</description>
+</item>
+<item>
 <title>Developing your grant-proposal playbook</title>
 <link>https://www.nature.com/articles/d41586-026-03778-6</link>
 <guid isPermaLink="false">8818ed8d816f4f22f9892081a5d1c693b7d05f835fe79658169286851c947bfe</guid>
@@ -238,6 +274,15 @@
 <category>science</category>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03778-6 Writing your first independent grant application can be daunting. Successful researchers share strategies for hitting the mark.</description>
+</item>
+<item>
+<title>European research funding under threat as ‘runner up’ schemes face budget cuts</title>
+<link>https://www.nature.com/articles/d41586-026-03912-4</link>
+<guid isPermaLink="false">57dacdc0c8fb97a33d6200cddfb955daae7afde9c65cb6d9ff3112ec7c154cff</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-03912-4 Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure.</description>
 </item>
 <item>
 <title>The super El Niño is spurring an ‘unprecedented’ surge of CO&lt;sub&gt;2&lt;/sub&gt; in Earth’s atmosphere</title>
@@ -480,7 +525,7 @@
 <source>Nature News</source>
 <category>science</category>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves.</description>
+<description>Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04116-6 Large-scale, AI-powered literature searches have raised concerns about both the integrity of research and the methods used to audit studies.</description>
 </item>
 <item>
 <title>Scientists make healthier bread using an ingredient we usually throw away</title>
@@ -1039,51 +1084,6 @@
 <category>science</category>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11373-y A single proteolysis-targeting chimera eliminates all common TREX1 variants causing retinal vasculopathy with cerebral leukoencephalopathy while sparing membrane-anchored wild-type TREX1.</description>
-</item>
-<item>
-<title>Site-specific micro- and mesostructure control in metal 3D printing</title>
-<link>https://www.nature.com/articles/s41586-026-11378-7</link>
-<guid isPermaLink="false">3114ffb1970f684ef49600afc89878b9c2ce62f6f179dff65f6b6ed3ef1e22e5</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11378-7 This Perspective summarizes recent advances in site-specific micro- and mesostructure control of metals produced by 3D printing and considers how to define the ideal architectures to access new and interesting combinations of properties.</description>
-</item>
-<item>
-<title>CAR-DC1s drive polyclonal neoantigen-specific immunity</title>
-<link>https://www.nature.com/articles/s41586-026-11413-7</link>
-<guid isPermaLink="false">19d04bbb1b30779528f244cb5a05f9f477233c9880c3acbcb3138af8cf990ac5</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11413-7 Nanobody-based chimeric antigen receptors overcome DC1-specific expression constraints, enabling tumour-triggered Toll-like receptor signalling that enhances cross-presentation, induces durable tumour rejection, and expands stem-like, polyclonal neoantigen-specific T cell immunity and memory.</description>
-</item>
-<item>
-<title>Mass-manufacturable 448-Gbps-class monolithic germanium photodetectors</title>
-<link>https://www.nature.com/articles/s41586-026-11314-9</link>
-<guid isPermaLink="false">b86d991ab6e993dd7c087ffcf1e1c65e8a8de714d28500ab3e9c31536aceee06</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11314-9 A foundry-compatible germanium-on-silicon photodetector achieves data rates up to 520 Gbps, combining exceptional bandwidth, quantum efficiency and optical-power tolerance for next-generation high-speed optical communications.</description>
-</item>
-<item>
-<title>FOS binding sites shape evolution of human activity-dependent gene programs</title>
-<link>https://www.nature.com/articles/s41586-026-11432-4</link>
-<guid isPermaLink="false">5388c94abb18643f8155448d7b6bd2cdf0bd5baaab0b7de4154dcbc22b696529</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11432-4 Species differences in activity-dependent gene expression are frequently driven by human-specific variants in FOS binding sites, leading to changes in neuronal firing and potentially contributing to distinctive human brain development and plasticity.</description>
-</item>
-<item>
-<title>Neglected carbon leakage across global metal recycling supply chains</title>
-<link>https://www.nature.com/articles/s41586-026-11371-0</link>
-<guid isPermaLink="false">413e64796555996b8f383e1f021ae44b070f47467f5d6bc223f066d99f176f8a</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11371-0 Coordinated stakeholder-specific interventions are needed to reduce recycling-related carbon leakage across metals.</description>
 </item>
 <item>
 <title>AI could help prevent rheumatoid arthritis before the pain begins</title>
