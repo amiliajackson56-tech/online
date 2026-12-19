@@ -4,6 +4,35 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Honeybee semen contains a secret weapon against a deadly parasite</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261217005639.htm</link>
+<guid isPermaLink="false">6c241f526a098afdb4c2546b97a8383c84b607b93ffde594fc1916d5172c039b</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Sat, 19 Dec 2026 04:11:40 +0000</pubDate>
+<description>Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.</description>
+</item>
+<item>
+<title>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data</title>
+<link>https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data</link>
+<guid isPermaLink="false">8181df88ceccdc6a3ea5adbc3a1d65b20acb11fc8035686374b45dc08c3fc8fa</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Sat, 19 Dec 2026 03:21:02 +0000</pubDate>
+<description>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365" medium="image"/>
+</item>
+<item>
+<title>How powerful forces near Japan helped rip Baja California away from Mexico</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261214215233.htm</link>
+<guid isPermaLink="false">9dd0d84b1735f53e539e0bd044b3f869e28683fc2fd69a19b4dd818bde1277dd</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Sat, 19 Dec 2026 02:35:19 +0000</pubDate>
+<description>Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.</description>
+</item>
+<item>
 <title>Space Technology Early Stage Innovations Smallsat Technology Partnerships Released</title>
 <link>https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships</link>
 <guid isPermaLink="false">21dc4c299301d1965f5702c1e3db472d6f41979f7392cd3b6946bc8622b8ae29</guid>
@@ -101,17 +130,6 @@
 <description>Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions remaining after Phase I (in which a practical […]</description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820" type="image/jpeg"/>
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820" medium="image"/>
-</item>
-<item>
-<title>Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)</title>
-<link>https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie</link>
-<guid isPermaLink="false">711f98c42abd6797c59a83c93949a0a8e10fba8c105aaabdfd76344348af3eb7</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:23:15 +0000</pubDate>
-<description>Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898" medium="image"/>
 </item>
 <item>
 <title>Scientists reveal the hidden cost of losing weight too quickly</title>
@@ -616,15 +634,6 @@
 <category>science</category>
 <pubDate>Wed, 16 Dec 2026 04:25:00 +0000</pubDate>
 <description>Could the type of meat you eat influence your risk of depression and anxiety? A review of 22 studies found that fish consumption had the most consistent links to better mental health, while poultry generally showed favorable or neutral associations. Red and processed meats presented a more complicated picture.</description>
-</item>
-<item>
-<title>A breakthrough transistor that keeps working at a blistering 1,112°F</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261211205705.htm</link>
-<guid isPermaLink="false">cf9831afa9b378958909600cccce2b5ec96a4259de43e6131ea8fd7f861a484b</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 01:53:22 +0000</pubDate>
-<description>Researchers have developed a transistor capable of functioning at an astonishing 600°C (1,112°F), overcoming longstanding barriers to extreme-temperature electronics. The breakthrough could unlock a new generation of electronic devices capable of operating in environments far too hot for conventional silicon chips.</description>
 </item>
 <item>
 <title>NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough</title>
@@ -1138,15 +1147,6 @@
 <category>science</category>
 <pubDate>Tue, 15 Dec 2026 10:38:55 +0000</pubDate>
 <description>A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of Alzheimer’s, in two animal models.</description>
-</item>
-<item>
-<title>Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261211205703.htm</link>
-<guid isPermaLink="false">3fe0b9655d046f143928edd2e6f11b0cab7b0231d7cc5a959ed7e133bfbb0c1d</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Tue, 15 Dec 2026 03:49:38 +0000</pubDate>
-<description>A newly discovered “fire amoeba” living in California’s volcanic hot springs can thrive at temperatures previously thought impossible for organisms with complex cells. The microscopic creature reproduces at 145°F and can survive exposure to 158°F by forming a protective outer layer. Scientists uncovered special genetic and molecular adaptations that may explain its extraordinary heat tolerance.</description>
 </item>
 <item>
 <title>Chemistry textbooks may need rewriting after scientists challenge a century-old concept</title>
