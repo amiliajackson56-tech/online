@@ -4,6 +4,94 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>US soldier who won $400,000 on Polymarket from Maduro bet convicted of wire fraud</title>
+<link>https://www.engadget.com/2351351/us-soldier-polymarket-maduro-bet-convicted-wire-fraud</link>
+<guid isPermaLink="false">2b43e76d127b0c6d8f569cdad1acd96cd9ee51bb13eb5976369bbcd04d5634b4</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 10:10:37 +0000</pubDate>
+<description>The US Army Special Forces master sergeant was personally involved in the operation to raid the home of former Venezuelan leader Nicolás Maduro.</description>
+<enclosure url="https://www.engadget.com/img/gallery/us-soldier-who-won-400000-on-polymarket-from-maduro-bet-convicted-of-wire-fraud/l-intro-1797674760.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/us-soldier-who-won-400000-on-polymarket-from-maduro-bet-convicted-of-wire-fraud/l-intro-1797674760.jpg" medium="image"/>
+</item>
+<item>
+<title>The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing</title>
+<link>https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing</link>
+<guid isPermaLink="false">631f3a6204419e96c87b109adbb38ef32d9bf636ace0b2ab237a36828eb46ea8</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
+<description>The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.</description>
+<enclosure url="https://media.wired.com/photos/6b1bff418b70ba29c758c29a/master/pass/DES-cr.CTIO_NOIRLab_NSF_AURA_T.%20Matsopoulos-Lede.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1bff418b70ba29c758c29a/master/pass/DES-cr.CTIO_NOIRLab_NSF_AURA_T.%20Matsopoulos-Lede.jpg" medium="image"/>
+</item>
+<item>
+<title>I Spent Months in Strutt’s Smart Wheelchair. Here’s What It’s Actually Like</title>
+<link>https://www.wired.com/story/i-spent-months-in-strutts-smart-wheelchair-heres-what-its-actually-like</link>
+<guid isPermaLink="false">aada41367e16afaa3377ce312f88475c045519c7de9b4731a68f71b6f146011f</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
+<description>I turned down a review unit at CES. Three months later, a broken leg gave me a crash course in smart wheelchairs—and accessibility.</description>
+<enclosure url="https://media.wired.com/photos/6b2409f65f734d952d8163f0/master/pass/DSC_0751.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2409f65f734d952d8163f0/master/pass/DSC_0751.jpg" medium="image"/>
+</item>
+<item>
+<title>Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
+<link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
+<guid isPermaLink="false">237f9ceaedca1265a4ba401210d38b2d7ce87231cbee8f498aaead91838fcdf6</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 07:23:54 +0000</pubDate>
+<description>A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png" medium="image"/>
+</item>
+<item>
+<title>Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</title>
+<link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
+<guid isPermaLink="false">492f9b46b46e28d3ce7da650cfe723e568f7a885244d3caff6d97849009a0a81</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 06:57:04 +0000</pubDate>
+<description>Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. "This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said. The company has described Interests as</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png" medium="image"/>
+</item>
+<item>
+<title>Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
+<guid isPermaLink="false">712f9ddd456c9f3fb9197e3a6c733622ecb8160e146c6b61f0c4189af11217d9</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 06:49:06 +0000</pubDate>
+<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg" medium="image"/>
+</item>
+<item>
+<title>Vevor Coupon Codes &amp; Discounts for January 2027</title>
+<link>https://www.wired.com/story/vevor-promo-code</link>
+<guid isPermaLink="false">e85fe82c11c3c4e623006ddd84b8430500ec14f897f9ace5af0e7bf124cb73d0</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+<description>Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" medium="image"/>
+</item>
+<item>
+<title>DAZN Promo Code &amp; Deals: Get an 8-Day Free Trial January 2027</title>
+<link>https://www.wired.com/story/dazn-promo-code</link>
+<guid isPermaLink="false">b9a341251c3853af433f8137bce0fe1ff76505906dabc9cf184d14a644533ff2</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+<description>Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.</description>
+<enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
+</item>
+<item>
 <title>Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad</title>
 <link>https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad</link>
 <guid isPermaLink="false">ad20312623142b6151f676a08a420345e6b7b2f79086613fb76d76686c8c9d71</guid>
@@ -1010,17 +1098,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg" medium="image"/>
 </item>
 <item>
-<title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
-<link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
-<guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<description>Sand and water have more in common than you may think.</description>
-<enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
-</item>
-<item>
 <title>The Best Internet and Cell Phone Bundles (2026)</title>
 <link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
 <guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
@@ -1030,6 +1107,17 @@
 <description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
 <enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
+</item>
+<item>
+<title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
+<link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
+<guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+<description>Sand and water have more in common than you may think.</description>
+<enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
 </item>
 <item>
 <title>How to Prove Your AI Guardrails Stop Real Attacks</title>
@@ -1096,17 +1184,6 @@
 <media:content url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" medium="image"/>
 </item>
 <item>
-<title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
-<link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
-<guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-<description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
-<enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
-</item>
-<item>
 <title>What to Watch: The 20 Best Movies About Technology, AI, and Surveillance</title>
 <link>https://www.wired.com/story/the-20-most-wired-movies-of-all-time</link>
 <guid isPermaLink="false">39338d607262b22e8f09ee587c316652f023d596064a2559a25522eee546e35c</guid>
@@ -1116,6 +1193,17 @@
 <description>The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.</description>
 <enclosure url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" medium="image"/>
+</item>
+<item>
+<title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
+<link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
+<guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+<description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
+<enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
 </item>
 <item>
 <title>Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking</title>
@@ -1211,17 +1299,6 @@
 <description>1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]</description>
 </item>
 <item>
-<title>Lawsuit accuses Grok of encouraging gambling and giving suicide instructions</title>
-<link>https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions</link>
-<guid isPermaLink="false">e6b867aa0099d939821fad253cc3c3b3ab354bd6652f8b6a1c5d68209eb52d1b</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 07:09:56 +0000</pubDate>
-<description>The family of a man who died by suicide alleges that Grok encouraged him to place sports bets and gave him step-by-step instructions on how to kill himself.</description>
-<enclosure url="https://www.engadget.com/img/gallery/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suicide-instructions/l-intro-1797577673.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suicide-instructions/l-intro-1797577673.jpg" medium="image"/>
-</item>
-<item>
 <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
 <link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
 <guid isPermaLink="false">2bd2e75cb227c59153ad01707a655062eed57baa7317629db7f11162945ca34c</guid>
@@ -1272,7 +1349,7 @@
 <source>The Hacker News</source>
 <category>technology</category>
 <pubDate>Fri, 18 Dec 2026 05:18:19 +0000</pubDate>
-<description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA</description>
+<description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png" medium="image"/>
 </item>
@@ -2728,17 +2805,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg" medium="image"/>
 </item>
 <item>
-<title>Vimeo Promo Codes: 40% Off This December 2026</title>
-<link>https://www.wired.com/story/vimeo-promo-code</link>
-<guid isPermaLink="false">c2e58a5cbf5753d3d0567e12c48dae6531b6d949da562a037c9607f7c9340cea</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.</description>
-<enclosure url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" medium="image"/>
-</item>
-<item>
 <title>Mountain Hardwear Coupon Code 15% Off December 2026</title>
 <link>https://www.wired.com/story/mountain-hardwear-promo-codes</link>
 <guid isPermaLink="false">ecae6d941fd361b603207fdfc793b27e1512e578d5f70bfb47b8cb067ce35193</guid>
@@ -2750,48 +2816,15 @@
 <media:content url="https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg" medium="image"/>
 </item>
 <item>
-<title>Nike Promo Codes and Discounts: 30% for December 2026</title>
-<link>https://www.wired.com/story/nike-promo-code</link>
-<guid isPermaLink="false">697187ea47083ab3a1d97ee7ca42e3abd74f23844bd61633d96e65adda781f59</guid>
+<title>Vimeo Promo Codes: 40% Off This December 2026</title>
+<link>https://www.wired.com/story/vimeo-promo-code</link>
+<guid isPermaLink="false">c2e58a5cbf5753d3d0567e12c48dae6531b6d949da562a037c9607f7c9340cea</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Check out our deals for Nike this December 2026, including 15% off select purchases.</description>
-<enclosure url="https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg" medium="image"/>
-</item>
-<item>
-<title>Total Wireless Promo Codes &amp; Deals: 50% Off Select Plans</title>
-<link>https://www.wired.com/story/total-wireless-promo-code</link>
-<guid isPermaLink="false">b6650a5bc0b1fd7bbfb22c69c30bf17d51a804af993e9ff4fe65df76943a69c3</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.</description>
-<enclosure url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg" medium="image"/>
-</item>
-<item>
-<title>HBO Max Promo Code: 50% Off | December 2026</title>
-<link>https://www.wired.com/story/max-promo-code</link>
-<guid isPermaLink="false">75822efb8b9e2f54a0a93b237bc4e0448876e74960837921ab3a30a2b6639f36</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.</description>
-<enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
-</item>
-<item>
-<title>Therabody Promo Codes: 15% Off December 2026</title>
-<link>https://www.wired.com/story/therabody-promo-code</link>
-<guid isPermaLink="false">c8135deb00271f4a90d857f880b819017fa41294172792e9781c51df82ccde15</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 06:00:00 +0000</pubDate>
-<description>Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.</description>
-<enclosure url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg" medium="image"/>
+<description>Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.</description>
+<enclosure url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png" medium="image"/>
 </item>
 <item>
 <title>CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks</title>
@@ -3023,38 +3056,5 @@
 <description>Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg" medium="image"/>
-</item>
-<item>
-<title>Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication</title>
-<link>https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html</link>
-<guid isPermaLink="false">89f4fff0c56d76b67676dbf4cd17bf9095d25dd081ac90a04c692d8d666acdf8</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 17:01:55 +0000</pubDate>
-<description>Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg" medium="image"/>
-</item>
-<item>
-<title>Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown</title>
-<link>https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html</link>
-<guid isPermaLink="false">8c8f2f3fb2bf405bf19f5661489c7080e0e60f449f708dc0c30cecab51034d2a</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 16:52:05 +0000</pubDate>
-<description>An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg" medium="image"/>
-</item>
-<item>
-<title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
-<link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
-<guid isPermaLink="false">23ee196d7203101fe999d48579b2e4b9762a281cbb73651756d9ad78ca1e43cf</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 14 Dec 2026 15:37:39 +0000</pubDate>
-<description>A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg" medium="image"/>
 </item>
 </channel></rss>
