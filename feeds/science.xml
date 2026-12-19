@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2026 December 19 – Pinhole Panorama Solargraph</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph</link>
+<guid isPermaLink="false">fccdc1d37c541ff89a3db426a0923ddf865bf768274fb6b5d61d822020e9ad0c</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Sat, 19 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&amp;h=4397&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&amp;h=4397&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>Honeybee semen contains a secret weapon against a deadly parasite</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261217005639.htm</link>
 <guid isPermaLink="false">6c241f526a098afdb4c2546b97a8383c84b607b93ffde594fc1916d5172c039b</guid>
@@ -11,6 +22,17 @@
 <category>science</category>
 <pubDate>Sat, 19 Dec 2026 04:11:40 +0000</pubDate>
 <description>Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.</description>
+</item>
+<item>
+<title>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data</title>
+<link>https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data</link>
+<guid isPermaLink="false">8181df88ceccdc6a3ea5adbc3a1d65b20acb11fc8035686374b45dc08c3fc8fa</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Sat, 19 Dec 2026 03:21:02 +0000</pubDate>
+<description>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365" medium="image"/>
 </item>
 <item>
 <title>How powerful forces near Japan helped rip Baja California away from Mexico</title>
@@ -29,6 +51,94 @@
 <category>science</category>
 <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.</description>
+</item>
+<item>
+<title>Space Technology Early Stage Innovations Smallsat Technology Partnerships Released</title>
+<link>https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships</link>
+<guid isPermaLink="false">21dc4c299301d1965f5702c1e3db472d6f41979f7392cd3b6946bc8622b8ae29</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 23:22:21 +0000</pubDate>
+<description>The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled "Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg?w=2048" medium="image"/>
+</item>
+<item>
+<title>NASA-Supported Mission to Test Cryogenic Propellant Technologies</title>
+<link>https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies</link>
+<guid isPermaLink="false">88d9a03ae2abb0121aeddff3c6fa3a8f88189a251c2d1d7e85e683c88d51437c</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 20:21:49 +0000</pubDate>
+<description>An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048" medium="image"/>
+</item>
+<item>
+<title>NASA Takes Quantum Communications to Skies</title>
+<link>https://www.nasa.gov/aeronautics/quantum-communications-first</link>
+<guid isPermaLink="false">e09d4a8905607bcfb61c0d5531f0f4b1d0401ab97e347386470b06325c682d4b</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 19:22:10 +0000</pubDate>
+<description>In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048" medium="image"/>
+</item>
+<item>
+<title>Space Station Festivities</title>
+<link>https://www.nasa.gov/image-article/space-station-festivities</link>
+<guid isPermaLink="false">82c45dcd57ae4aca7f07cf76907fde63273e20276dda376cf1a6f1535054a294</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 17:10:13 +0000</pubDate>
+<description>NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048" medium="image"/>
+</item>
+<item>
+<title>NASA’s Dragonfly Gears Up to Probe Titan, Element by Element</title>
+<link>https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element</link>
+<guid isPermaLink="false">9d56e3f2e6ddd17e149757dda6b633d71b5f5270d5e8617b4e98287897e38658</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 16:56:28 +0000</pubDate>
+<description>Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>EIC: Earth Science Technology Office</title>
+<link>https://science.nasa.gov/svs/eic-earth-science-technology-office</link>
+<guid isPermaLink="false">0d745ab9b18514fa92473f048162ddd957e9e8ca2eabe325b75b7d7cc02a37c3</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+<description>The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&amp;h=150&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&amp;h=150&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>NASA Announces New Awards for 11 Innovative Aerospace Concepts</title>
+<link>https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts</link>
+<guid isPermaLink="false">b4732e0b1467e047fcb7330ee7a4ca1b12835ed028fcb9f98e4bcdd041ddc2d8</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 15:42:24 +0000</pubDate>
+<description>NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048" medium="image"/>
+</item>
+<item>
+<title>Venus Atmosphere and Cloud Particle Sample Return for Astrobiology</title>
+<link>https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2</link>
+<guid isPermaLink="false">3d63d8a08663d7a761f6e09840ef1daf07ef0e53898de13ca7528e4f0be6f28d</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 18 Dec 2026 15:27:54 +0000</pubDate>
+<description>Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370" medium="image"/>
 </item>
 <item>
 <title>Scientists reveal the hidden cost of losing weight too quickly</title>
