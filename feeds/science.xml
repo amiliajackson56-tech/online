@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2026 December 20 – Solstice: A Year of California Sunsets</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets</link>
+<guid isPermaLink="false">bd4a71a668d5458e7cb9cd316a820179c899b1a8c60b76129ef071ec81db40af</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Sun, 20 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>APOD: 2026 December 19 – Pinhole Panorama Solargraph</title>
 <link>https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph</link>
 <guid isPermaLink="false">fccdc1d37c541ff89a3db426a0923ddf865bf768274fb6b5d61d822020e9ad0c</guid>
@@ -128,17 +139,6 @@
 <description>NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]</description>
 <enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048" type="image/jpeg"/>
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048" medium="image"/>
-</item>
-<item>
-<title>Venus Atmosphere and Cloud Particle Sample Return for Astrobiology</title>
-<link>https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2</link>
-<guid isPermaLink="false">3d63d8a08663d7a761f6e09840ef1daf07ef0e53898de13ca7528e4f0be6f28d</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:27:54 +0000</pubDate>
-<description>Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370" medium="image"/>
 </item>
 <item>
 <title>Scientists reveal the hidden cost of losing weight too quickly</title>

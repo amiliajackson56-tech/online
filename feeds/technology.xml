@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>What do the different lines mean on Google Maps?</title>
+<link>https://www.engadget.com/2345348/google-maps-different-lines-meaning</link>
+<guid isPermaLink="false">56b6ea639ddded0c7281e6d0d33b384a153fb9cbb8972f47ab90f532f6c08387</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Sun, 20 Dec 2026 01:30:00 +0000</pubDate>
+<description>Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?</description>
+<enclosure url="https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg" medium="image"/>
+</item>
+<item>
 <title>What does it mean when your Roku player has a red light?</title>
 <link>https://www.engadget.com/2345343/red-light-on-roku-player-meaning</link>
 <guid isPermaLink="false">03fab0849fffa3c8d4c3d501f2e31b3b1879e1922bc90d41f49c2515e7fa7c65</guid>
@@ -304,17 +315,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>6 Subaru Trailseeker features we wish every car had</title>
-<link>https://www.engadget.com/2343104/subaru-trailseeker-features-wish-every-car-had</link>
-<guid isPermaLink="false">ecb7951f08818e0618d5fa090bad41a6aa415be2f2c0b572c6589ad92388b227</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 18:00:00 +0000</pubDate>
-<description>Subaru's 2026 Trailseeker has a lot of technical features we demand to see in other cars.</description>
-<enclosure url="https://www.engadget.com/img/gallery/6-subaru-trailseeker-features-we-wish-every-car-had/l-intro-1796984020.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/6-subaru-trailseeker-features-we-wish-every-car-had/l-intro-1796984020.jpg" medium="image"/>
-</item>
-<item>
 <title>Perplexity for Mac can now import your Codex and Claude Code setup</title>
 <link>https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code</link>
 <guid isPermaLink="false">286565e1978cd243d0198c3bd0632875d620e19c84fd6fb2dd0d74699d800b0b</guid>
@@ -507,17 +507,6 @@
 <media:content url="https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&amp;T-Plans-Explained.jpg" medium="image"/>
 </item>
 <item>
-<title>The Best Sonos Deals (2026): 30% Off Soundbars and Speakers</title>
-<link>https://www.wired.com/story/best-sonos-deals-december-2026</link>
-<guid isPermaLink="false">737cee4ddaf7c6ab86cf89912d69f5528f68c1c047ef6f4e37b4e6e2b129bef8</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
-<description>Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.</description>
-<enclosure url="https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg" medium="image"/>
-</item>
-<item>
 <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
 <link>https://www.wired.com/story/dune-ai-weapons-warfare</link>
 <guid isPermaLink="false">4eb8f53ad7c2124b7a69ac31c761094ce5adb2ad3a78eb340c6fb2045c482b91</guid>
@@ -527,6 +516,17 @@
 <description>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</description>
 <enclosure url="https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg" medium="image"/>
+</item>
+<item>
+<title>The Best Sonos Deals (2026): 30% Off Soundbars and Speakers</title>
+<link>https://www.wired.com/story/best-sonos-deals-december-2026</link>
+<guid isPermaLink="false">737cee4ddaf7c6ab86cf89912d69f5528f68c1c047ef6f4e37b4e6e2b129bef8</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
+<description>Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.</description>
+<enclosure url="https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg" medium="image"/>
 </item>
 <item>
 <title>The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing</title>
