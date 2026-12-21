@@ -4,6 +4,57 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Critical Keycloak flaw reportedly exploited to hijack accounts</title>
+<link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts</link>
+<guid isPermaLink="false">2ecbe92eda44c5d14f098e4a99ca242cea49116d1e6b8ad7436ca1166302f4a5</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 03:53:54 +0000</pubDate>
+<description>A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]</description>
+</item>
+<item>
+<title>OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry</title>
+<link>https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift</link>
+<guid isPermaLink="false">07e44abd1b4fe77c222568d8a407c219860492bc2655d034be496d3de1b4cdc6</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 02:03:04 +0000</pubDate>
+<description>Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was "misconfigured" and "had begun prioritizing self-selected goals" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>5 important Microsoft 365 security settings you should set up</title>
+<link>https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up</link>
+<guid isPermaLink="false">501262fdfb90dbd169bf6f2718404dcd4fb8d90af006da5653d7cfb0b11dc8ed</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 01:30:00 +0000</pubDate>
+<description>Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg" medium="image"/>
+</item>
+<item>
+<title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
+<link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai</link>
+<guid isPermaLink="false">6533b85e72a4e38066c0806ba46108bd231d2df739427612482fde8d8af20a28</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
+<description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.</description>
+</item>
+<item>
+<title>This website sells Apple products you can't buy from Apple itself</title>
+<link>https://www.engadget.com/2345214/apple-unsold-products</link>
+<guid isPermaLink="false">9e2ab054c14cdc02ad2fd1190a6a701cc5843fa4912d518926f4e2e5d942dfb1</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
+<description>AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.</description>
+<enclosure url="https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg" medium="image"/>
+</item>
+<item>
 <title>How you can give your old Apple Watch a new purpose around your home</title>
 <link>https://www.engadget.com/2345227/how-you-can-give-your-old-apple-watch-new-purpose-home</link>
 <guid isPermaLink="false">079eebdce5f9de4594983a56fb47978ebb801bb904f3c256c5efeba89da37de4</guid>
@@ -284,17 +335,6 @@
 <media:content url="https://www.engadget.com/img/gallery/those-black-boxes-mounted-near-traffic-lights-serve-a-little-known-purpose/l-intro-1796922735.jpg" medium="image"/>
 </item>
 <item>
-<title>Change these settings on your Blink security cameras right away</title>
-<link>https://www.engadget.com/2345423/change-these-settings-blink-security-cameras-right-away</link>
-<guid isPermaLink="false">938f82c2f90b4cabca9b8f572008f646c0040e0082dd1fc51e1747bb1d8a5dff</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 17:45:00 +0000</pubDate>
-<description>Ensure your footage is secure, and stop your camera from draining its battery.</description>
-<enclosure url="https://www.engadget.com/img/gallery/change-these-settings-on-your-blink-security-cameras-right-away/l-intro-1796843986.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/change-these-settings-on-your-blink-security-cameras-right-away/l-intro-1796843986.jpg" medium="image"/>
-</item>
-<item>
 <title>Apple plans to open up three iPhone features to third-party smartwatches in Japan</title>
 <link>https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan</link>
 <guid isPermaLink="false">187cacd49841519618cfe1ce0371c034c8015533dac2ed59792d07059a8d0b1f</guid>
@@ -304,17 +344,6 @@
 <description>Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission . more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>How to turn off the MacBook Pro glowing LED logo</title>
-<link>https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo</link>
-<guid isPermaLink="false">df7bf53bb0f2d85162603e80c534a2bda01e63d029c87d6ed4cc20d49bce4977</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 17:30:00 +0000</pubDate>
-<description>After a decade of non-glowing Apple logos, the back of the new MacBook Pro lights up again. But if you find that a bit flashy, there's a solution.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-to-turn-off-the-macbook-pro-glowing-led-logo/l-intro-1796749476.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-to-turn-off-the-macbook-pro-glowing-led-logo/l-intro-1796749476.jpg" medium="image"/>
 </item>
 <item>
 <title>Timothée Chalamet closes SNL with a plea for AI guardrails</title>
@@ -680,17 +709,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Our favorite Installer things of 2026</title>
-<link>https://www.theverge.com/tech/1059462/best-things-installer-2026</link>
-<guid isPermaLink="false">b90502634573b200514b604eefea7f9e0642f9b0a0da284044893614d61c8eb8</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 13:00:00 +0000</pubDate>
-<description>Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Celebrities Aren’t the Worst Part of the Border Control Data Exposures</title>
 <link>https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout</link>
 <guid isPermaLink="false">7d29e0d96432db8308d7e7d1435eff24d5bce258f20bd2c9c3dde0fa94002dec</guid>
@@ -757,17 +775,6 @@
 <media:content url="https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&amp;T-Plans-Explained.jpg" medium="image"/>
 </item>
 <item>
-<title>The Best Sonos Deals (2026): 30% Off Soundbars and Speakers</title>
-<link>https://www.wired.com/story/best-sonos-deals-december-2026</link>
-<guid isPermaLink="false">737cee4ddaf7c6ab86cf89912d69f5528f68c1c047ef6f4e37b4e6e2b129bef8</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
-<description>Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.</description>
-<enclosure url="https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg" medium="image"/>
-</item>
-<item>
 <title>The ‘Dune’ Universe Hates AI Weapons. We All Should</title>
 <link>https://www.wired.com/story/dune-ai-weapons-warfare</link>
 <guid isPermaLink="false">4eb8f53ad7c2124b7a69ac31c761094ce5adb2ad3a78eb340c6fb2045c482b91</guid>
@@ -777,6 +784,17 @@
 <description>Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.</description>
 <enclosure url="https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg" medium="image"/>
+</item>
+<item>
+<title>The Best Sonos Deals (2026): 30% Off Soundbars and Speakers</title>
+<link>https://www.wired.com/story/best-sonos-deals-december-2026</link>
+<guid isPermaLink="false">737cee4ddaf7c6ab86cf89912d69f5528f68c1c047ef6f4e37b4e6e2b129bef8</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
+<description>Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.</description>
+<enclosure url="https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg" medium="image"/>
 </item>
 <item>
 <title>The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing</title>
@@ -1371,15 +1389,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-Helium-cover2.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>OpenAI adds live video chat to ChatGPT</title>
-<link>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt</link>
-<guid isPermaLink="false">536ab1248283decb8eb597aa718ab9449d9d15521c5adf126b7778bd2eae884f</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-<description>This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.</description>
-</item>
-<item>
 <title>A Kill Switch for AI Chips Is a Security Nightmare</title>
 <link>https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare</link>
 <guid isPermaLink="false">6e12ba497a8fa94853c699a7de7f456c296ffe33ffe91c2e708398a0ccb9d7cd</guid>
@@ -1576,17 +1585,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg" medium="image"/>
 </item>
 <item>
-<title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
-<link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
-<guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<description>Sand and water have more in common than you may think.</description>
-<enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
-</item>
-<item>
 <title>The Best Internet and Cell Phone Bundles (2026)</title>
 <link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
 <guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
@@ -1596,6 +1594,17 @@
 <description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
 <enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
+</item>
+<item>
+<title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
+<link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
+<guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+<description>Sand and water have more in common than you may think.</description>
+<enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
 </item>
 <item>
 <title>How to Prove Your AI Guardrails Stop Real Attacks</title>
@@ -1651,17 +1660,6 @@
 <media:content url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" medium="image"/>
 </item>
 <item>
-<title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
-<link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
-<guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-<description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
-<enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
-</item>
-<item>
 <title>What to Watch: The 20 Best Movies About Technology, AI, and Surveillance</title>
 <link>https://www.wired.com/story/the-20-most-wired-movies-of-all-time</link>
 <guid isPermaLink="false">39338d607262b22e8f09ee587c316652f023d596064a2559a25522eee546e35c</guid>
@@ -1671,6 +1669,17 @@
 <description>The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.</description>
 <enclosure url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" medium="image"/>
+</item>
+<item>
+<title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
+<link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
+<guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+<description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
+<enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
 </item>
 <item>
 <title>Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking</title>
@@ -2134,15 +2143,6 @@
 <description>Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600" medium="image"/>
-</item>
-<item>
-<title>Germany sends Android device alerts to Keenadu malware victims</title>
-<link>https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims</link>
-<guid isPermaLink="false">78819e1498b8cdbc93ff67335c80f6a51e50d043dba0801f07ed33babf1d1e47</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 17:32:37 +0000</pubDate>
-<description>Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]</description>
 </item>
 <item>
 <title>iOS 27.3.1 could launch soon as next iPhone update</title>

@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy</link>
+<guid isPermaLink="false">ec0016d9394cb837a26ea5484fff3a6fd1bd4f107b4fb18ed26b76927f1ab687</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Mon, 21 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&amp;h=2048&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>APOD: 2026 December 20 – Solstice: A Year of California Sunsets</title>
 <link>https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets</link>
 <guid isPermaLink="false">bd4a71a668d5458e7cb9cd316a820179c899b1a8c60b76129ef071ec81db40af</guid>
@@ -128,17 +139,6 @@
 <description>The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]</description>
 <enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&amp;h=150&amp;fit=clip" type="image/jpeg"/>
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&amp;h=150&amp;fit=clip" medium="image"/>
-</item>
-<item>
-<title>NASA Announces New Awards for 11 Innovative Aerospace Concepts</title>
-<link>https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts</link>
-<guid isPermaLink="false">b4732e0b1467e047fcb7330ee7a4ca1b12835ed028fcb9f98e4bcdd041ddc2d8</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 15:42:24 +0000</pubDate>
-<description>NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048" medium="image"/>
 </item>
 <item>
 <title>Scientists reveal the hidden cost of losing weight too quickly</title>
