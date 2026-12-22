@@ -4,6 +4,158 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>FTC accuses Roblox of making misleading safety claims to appeal to kids and their parents</title>
+<link>https://www.engadget.com/2353611/ftc-roblox-lawsuit</link>
+<guid isPermaLink="false">e1a38d8a39de3bebd2c25787e806aa91617a6f66d2d7e0abcab14cbc77241af9</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 03:11:41 +0000</pubDate>
+<description>The FTC has filed a lawsuit against Roblox, calling its safety measures 'empty promises.'</description>
+<enclosure url="https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/ftc-accuses-roblox-of-making-misleading-safety-claims-to-appeal-to-kids-and-their-parents/l-intro-1797908955.jpg" medium="image"/>
+</item>
+<item>
+<title>Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
+<link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
+<guid isPermaLink="false">1275d9a358d9f7db2ddaed1bd6b2241c6f5b4944d216063c4f5b71bfe1ad5237</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 02:39:40 +0000</pubDate>
+<description>Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg" medium="image"/>
+</item>
+<item>
+<title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
+<link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
+<guid isPermaLink="false">03e08597edede43fb38fb514d345c2e710a9d382f20478bd8b9851c844e259ae</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 02:28:11 +0000</pubDate>
+<description>Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. "The activity involved unauthorized access and use of application credentials used to access</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg" medium="image"/>
+</item>
+<item>
+<title>ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants</title>
+<link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
+<guid isPermaLink="false">54b25a0b61cc7207c5033a35ff6e22a6bc3832c434029f86e6a1249b886036bb</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 02:26:28 +0000</pubDate>
+<description>Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets. "As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity," Click said in an alert. "We are treating this matter as a high priority and are working</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg" medium="image"/>
+</item>
+<item>
+<title>SpaceX recovers Super Heavy booster in its second Starship double catch attempt</title>
+<link>https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16</link>
+<guid isPermaLink="false">7f03c439580bff583d32aab6d2cf19782beec8b0bddeceb688835eca13a2dadd</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 02:11:05 +0000</pubDate>
+<description>SpaceX has successfully captured Flight 16's Super Heavy booster. It will try to catch Starship next.</description>
+<enclosure url="https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/spacex-recovers-super-heavy-booster-in-its-second-starship-double-catch-attempt/l-intro-1797905212.jpg" medium="image"/>
+</item>
+<item>
+<title>5 reasons you should start using a VPN</title>
+<link>https://www.engadget.com/2347320/reasons-start-using-vpn</link>
+<guid isPermaLink="false">93c678c7a2dfdd820e853596cb3b7cf84e7fec039e94c26fc7297317798dd629</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
+<description>Easily keep your data secure and view region-locked content with a VPN.</description>
+<enclosure url="https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/5-reasons-you-should-start-using-a-vpn/l-intro-1797271542.jpg" medium="image"/>
+</item>
+<item>
+<title>Improve your Apple TV 4K experience by doing these simple things</title>
+<link>https://www.engadget.com/2347326/improve-apple-tv-4k-experience-doing-simple-things</link>
+<guid isPermaLink="false">801ab6d44189746924a1371350cdf443898ffe87817145d50b674691ae5bb64e</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 00:30:00 +0000</pubDate>
+<description>Apple TV works well out of the box, but its menus hide plenty of tricks. None of them take more than a minute or two, so you can start tonight on the couch.</description>
+<enclosure url="https://www.engadget.com/img/gallery/improve-your-apple-tv-4k-experience-by-doing-these-simple-things/l-intro-1797346433.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/improve-your-apple-tv-4k-experience-by-doing-these-simple-things/l-intro-1797346433.jpg" medium="image"/>
+</item>
+<item>
+<title>Meta launches Muse Network, letting users' personal AI agents work together</title>
+<link>https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together</link>
+<guid isPermaLink="false">b795e0ae2503d10e7eec52032e9907ffcf691adbbbac8da5976e91a8fb2e6b39</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 23:50:55 +0000</pubDate>
+<description>For making plans via AI assistants, rather than actually talking to people you know.</description>
+<enclosure url="https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/l-intro-1797896913.jpg" medium="image"/>
+</item>
+<item>
+<title>Why the difference between Ethernet cable types and categories matter</title>
+<link>https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained</link>
+<guid isPermaLink="false">e9e7fd44834b7016503c6aaa45f17f5dd94875fbcc15aba1b4ff2c262b1f2260</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 23:30:00 +0000</pubDate>
+<description>You may be surprised to find different types and categories of Ethernet cables. Understanding each means going beneath the surface of these cables.</description>
+<enclosure url="https://www.engadget.com/img/gallery/why-the-difference-between-ethernet-cable-types-and-categories-matter/l-intro-1797291028.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/why-the-difference-between-ethernet-cable-types-and-categories-matter/l-intro-1797291028.jpg" medium="image"/>
+</item>
+<item>
+<title>WhatsApp is testing a new way to alert you about incoming messages and calls</title>
+<link>https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls</link>
+<guid isPermaLink="false">ba6e4295f5ead23bd380b59c158c46b26ee3ccccc5e01d9e02dd9363f73a6642</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 23:27:55 +0000</pubDate>
+<description>WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices. Here are the details. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-05.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-05.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Apple's latest OS updates fix security flaw that 'may have been exploited'</title>
+<link>https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited</link>
+<guid isPermaLink="false">6800cfd24f2041da0cb8cf1d8d07b184c9cd98d280fa70fce8dfb84e2491c352</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 23:14:35 +0000</pubDate>
+<description>The issue "may have been exploited in an extremely sophisticated attack against specific targeted individuals."</description>
+<enclosure url="https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg" medium="image"/>
+</item>
+<item>
+<title>Nvidia scandal propels Congress to crack down on chip exports</title>
+<link>https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia</link>
+<guid isPermaLink="false">aa140ca0ac26bc4af93f69b1dc40887ed428bac4eb06d46b680e6104c5c0e20e</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 23:05:26 +0000</pubDate>
+<description>Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>Yazio data breach exposes personal data of 26.5 million users</title>
+<link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users</link>
+<guid isPermaLink="false">f417b2d1305f6fab5da4e3a0f7d053d708ab5990235554e6c18633c508a01c61</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 23:00:16 +0000</pubDate>
+<description>Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]</description>
+</item>
+<item>
+<title>Samsung unveils 2027 soundbar lineup ahead of CES</title>
+<link>https://www.engadget.com/2353144/samsung-unveils-2027-soundbar-lineup-ahead-of-ces</link>
+<guid isPermaLink="false">74ddbe767617f04ff77b74a3d19c9dd31fc9baa207947e696790063b7ed35f81</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
+<description>Samsung's HW-Q1000J will adds "ground-level effects" like footsteps and impacts to the audio field.</description>
+<enclosure url="https://www.engadget.com/img/gallery/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/l-intro-1797882895.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/samsung-unveils-2027-soundbar-lineup-ahead-of-ces/l-intro-1797882895.jpg" medium="image"/>
+</item>
+<item>
 <title>Congress approves warrantless surveillance — but swears change is coming</title>
 <link>https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed</link>
 <guid isPermaLink="false">8e9a121d2cb8f843fad9344e22cbdb041bffd8a49f85632f202474b6377b7f28</guid>
@@ -63,7 +215,7 @@
 <source>TechCrunch</source>
 <category>technology</category>
 <pubDate>Mon, 21 Dec 2026 21:46:02 +0000</pubDate>
-<description>Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.</description>
+<description>Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.</description>
 </item>
 <item>
 <title>Vibe coders take on Strava's $80 "Year in Sport" paywall</title>
@@ -123,7 +275,7 @@
 <source>TechCrunch</source>
 <category>technology</category>
 <pubDate>Mon, 21 Dec 2026 21:31:09 +0000</pubDate>
-<description>EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message “Production is rolling. Next up: your turn to […]</description>
+<description>Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.</description>
 </item>
 <item>
 <title>Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie</title>
@@ -877,39 +1029,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/How-to-use-Claude-to-check-for-redundant-Mac-apps-and-login-items.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>Can 'always-on' USB ports drain your laptop's battery?</title>
-<link>https://www.engadget.com/2345590/can-always-on-usb-ports-drain-laptop-battery</link>
-<guid isPermaLink="false">f56fc2ac6258509636401f278f677be40526e02f1a97f94b9d8d78febcb4474c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 14:15:00 +0000</pubDate>
-<description>Many laptops have USB ports that are always delivering power, even when your machine is asleep. Here's how to stop them from draining your PC's battery.</description>
-<enclosure url="https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/can-always-on-usb-ports-drain-your-laptops-battery/l-intro-1797020738.jpg" medium="image"/>
-</item>
-<item>
-<title>Instinct is the first AI agent given access to Amazon listings</title>
-<link>https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration</link>
-<guid isPermaLink="false">330def6cec5a330b5f472c23221c49fd411ead6975061d3b18236525defef57e</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
-<description>Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
-<title>Here's how much an iPod cost in 2001 vs 2026</title>
-<link>https://www.engadget.com/2345551/how-much-apple-ipod-cost-2001-vs-2026</link>
-<guid isPermaLink="false">7c4aa4e3cf63672e914d066cc581b11955818875ad2ffd78b1e231e486132a9c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 13:45:00 +0000</pubDate>
-<description>The iPod started as a pricey 5GB music player and ended as a cheaper touch. See how Apple's lineup changed, and whether an old one is worth buying today.</description>
-<enclosure url="https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/heres-how-much-an-ipod-cost-in-2001-vs-2026/l-intro-1797271102.jpg" medium="image"/>
-</item>
-<item>
 <title>OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said</title>
 <link>https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said</link>
 <guid isPermaLink="false">864d777ba010719dbf48361a0ca072e3c9c41a681d8881148d709bb8c9b8188e</guid>
@@ -921,28 +1040,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Open-Ai-Skydive-costs-and-risks.webp?w=1600" medium="image"/>
 </item>
 <item>
-<title>5 common problems with the Xbox Series X and how to fix them</title>
-<link>https://www.engadget.com/2345548/common-problems-xbox-series-x-how-to-fix</link>
-<guid isPermaLink="false">7db063f6921a2d26e600fc38669c60776ef933a9f3664ec063608f29da139d68</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 13:15:00 +0000</pubDate>
-<description>Is your Xbox Series X overheating or refusing to power on? Learn how to troubleshoot common hardware failures and avoid expensive repair fees.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-common-problems-with-the-xbox-series-x-and-how-to-fix-them/l-intro-1797270847.jpg" medium="image"/>
-</item>
-<item>
-<title>My kingdom for better Big Tech criticism in Hollywood</title>
-<link>https://www.engadget.com/2349669/my-kingdom-for-better-big-tech-criticism-in-hollywood</link>
-<guid isPermaLink="false">eaaf1f51a333223d45dc713f7bc1eac511b06220334519a24a5eb3d112497c8c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 13:00:00 +0000</pubDate>
-<description>Let's learn from the failure of The Social Reckoning.</description>
-<enclosure url="https://www.engadget.com/img/gallery/my-kingdom-for-better-big-tech-criticism-in-hollywood/l-intro-1797534003.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/my-kingdom-for-better-big-tech-criticism-in-hollywood/l-intro-1797534003.jpg" medium="image"/>
-</item>
-<item>
 <title>Nestlé data breach exposed information of 1 million accounts</title>
 <link>https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts</link>
 <guid isPermaLink="false">ca0ea7108b07230b2baf13026d729f4576667c3cba7e4bcd88d4f0431305d02c</guid>
@@ -950,28 +1047,6 @@
 <category>technology</category>
 <pubDate>Mon, 21 Dec 2026 12:56:24 +0000</pubDate>
 <description>Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]</description>
-</item>
-<item>
-<title>Senate unanimously passes bill to curb AI chip exports amid China concerns</title>
-<link>https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns</link>
-<guid isPermaLink="false">4ead76daf402119d84446bfd0738e0af84da44f62f9be3ceddfdc07c494e6b5b</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 12:34:08 +0000</pubDate>
-<description>Lawmakers are fast-tracking legislation that would put tighter restrictions on exports of chips made by the likes of NVIDIA.</description>
-<enclosure url="https://www.engadget.com/img/gallery/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/l-intro-1797856373.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/l-intro-1797856373.jpg" medium="image"/>
-</item>
-<item>
-<title>Xbox and Skydance team up to make a Halo movie and Warcraft TV series</title>
-<link>https://www.engadget.com/2352039/xbox-and-skydance-team-up-to-make-a-halo-movie-and-warcraft-tv-series</link>
-<guid isPermaLink="false">6829d66cf4f3ed795225ede69dca73195ce887409977d8edc9a0ebfb2b68fc0c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 12:31:22 +0000</pubDate>
-<description>Xbox is making a Halo movie and Warcraft TV show with the help of Skydance, which is behind the Minecraft and Call of Duty films.</description>
-<enclosure url="https://www.engadget.com/img/gallery/xbox-confirms-a-halo-movie-is-finally-happening-along-with-a-warcraft-tv-show/l-intro-1797855991.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/xbox-confirms-a-halo-movie-is-finally-happening-along-with-a-warcraft-tv-show/l-intro-1797855991.jpg" medium="image"/>
 </item>
 <item>
 <title>Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
@@ -1082,28 +1157,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg" medium="image"/>
 </item>
 <item>
-<title>Why People Hate Data Centers This Time Around</title>
-<link>https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers</link>
-<guid isPermaLink="false">9a5e1e9d1003ad6e19fb8113241339893203221486cda32be513891479585d2e</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</description>
-<enclosure url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
-</item>
-<item>
-<title>2026 Was the Year of ‘Too Big to Fire’</title>
-<link>https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo</link>
-<guid isPermaLink="false">a86cb94e559f09e04362095a1da48c03c2dffdd3293c2fb715df851acf341877</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.</description>
-<enclosure url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" medium="image"/>
-</item>
-<item>
 <title>Rich People Can’t Buy Elections Like They Used To</title>
 <link>https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations</link>
 <guid isPermaLink="false">63986b3442c364cae026faef07d399fa505c2f6b0a2f2a2a01450a548e5c7f28</guid>
@@ -1126,15 +1179,26 @@
 <media:content url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" medium="image"/>
 </item>
 <item>
-<title>Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way</title>
-<link>https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way</link>
-<guid isPermaLink="false">163e2d5fe0f0f69852b9a6621852930aad17752643fb5d9c7134698623fb2437</guid>
+<title>Why People Hate Data Centers This Time Around</title>
+<link>https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers</link>
+<guid isPermaLink="false">9a5e1e9d1003ad6e19fb8113241339893203221486cda32be513891479585d2e</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>A raft of reports document that more than 100 sites have been infected in recent weeks.</description>
-<enclosure url="https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg" medium="image"/>
+<description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</description>
+<enclosure url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
+</item>
+<item>
+<title>2026 Was the Year of ‘Too Big to Fire’</title>
+<link>https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo</link>
+<guid isPermaLink="false">a86cb94e559f09e04362095a1da48c03c2dffdd3293c2fb715df851acf341877</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.</description>
+<enclosure url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b244d25e75e7f7fb9751c01/master/pass/business_too_big_to_fail_jensen.jpg" medium="image"/>
 </item>
 <item>
 <title>Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog</title>
@@ -1146,6 +1210,17 @@
 <description>It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.</description>
 <enclosure url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" medium="image"/>
+</item>
+<item>
+<title>Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way</title>
+<link>https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way</link>
+<guid isPermaLink="false">163e2d5fe0f0f69852b9a6621852930aad17752643fb5d9c7134698623fb2437</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>A raft of reports document that more than 100 sites have been infected in recent weeks.</description>
+<enclosure url="https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg" medium="image"/>
 </item>
 <item>
 <title>I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work</title>
@@ -1190,17 +1265,6 @@
 <description>A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]</description>
 </item>
 <item>
-<title>5 important Microsoft 365 security settings you should set up</title>
-<link>https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up</link>
-<guid isPermaLink="false">501262fdfb90dbd169bf6f2718404dcd4fb8d90af006da5653d7cfb0b11dc8ed</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 01:30:00 +0000</pubDate>
-<description>Protect your cloud data from AI-powered phishing. Learn which five Microsoft 365 security settings you must configure now to stay secure online.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg" medium="image"/>
-</item>
-<item>
 <title>In India, astrology apps have overtaken dating apps, with a boost from AI</title>
 <link>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai</link>
 <guid isPermaLink="false">6533b85e72a4e38066c0806ba46108bd231d2df739427612482fde8d8af20a28</guid>
@@ -1208,17 +1272,6 @@
 <category>technology</category>
 <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
 <description>Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.</description>
-</item>
-<item>
-<title>This website sells Apple products you can't buy from Apple itself</title>
-<link>https://www.engadget.com/2345214/apple-unsold-products</link>
-<guid isPermaLink="false">9e2ab054c14cdc02ad2fd1190a6a701cc5843fa4912d518926f4e2e5d942dfb1</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
-<description>AppleUnsold resells the stands, chargers and displays you've probably seen at an Apple Store.</description>
-<enclosure url="https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/this-website-sells-apple-products-you-cant-buy-from-apple-itself/l-intro-1797000690.jpg" medium="image"/>
 </item>
 <item>
 <title>Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards</title>
@@ -1658,17 +1711,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg" medium="image"/>
 </item>
 <item>
-<title>DAZN Promo Code &amp; Deals: Get an 8-Day Free Trial January 2027</title>
-<link>https://www.wired.com/story/dazn-promo-code</link>
-<guid isPermaLink="false">b9a341251c3853af433f8137bce0fe1ff76505906dabc9cf184d14a644533ff2</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
-<description>Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.</description>
-<enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
-</item>
-<item>
 <title>Vevor Coupon Codes &amp; Discounts for January 2027</title>
 <link>https://www.wired.com/story/vevor-promo-code</link>
 <guid isPermaLink="false">e85fe82c11c3c4e623006ddd84b8430500ec14f897f9ace5af0e7bf124cb73d0</guid>
@@ -1678,6 +1720,17 @@
 <description>Learn how to maximize your savings on machinery, home tools, and heavy-duty equipment using verified Vevor promo codes and checkout strategies.</description>
 <enclosure url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png" medium="image"/>
+</item>
+<item>
+<title>DAZN Promo Code &amp; Deals: Get an 8-Day Free Trial January 2027</title>
+<link>https://www.wired.com/story/dazn-promo-code</link>
+<guid isPermaLink="false">b9a341251c3853af433f8137bce0fe1ff76505906dabc9cf184d14a644533ff2</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+<description>Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.</description>
+<enclosure url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png" medium="image"/>
 </item>
 <item>
 <title>Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad</title>
@@ -1870,15 +1923,6 @@
 <description>This week the Television Critics Association named its 20 best TV shows of the year, and Apple TV topped all other streamers and studios with five series making the list. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-tvos26-screensaver-01.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-tvos26-screensaver-01.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Side-channel attack could leak 1Password vault data to any site</title>
-<link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site</link>
-<guid isPermaLink="false">5b22ccd64b12dc8ba3028b10ff7c0d0abc079811260791aa7aff637c9ee9054a</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 19:54:51 +0000</pubDate>
-<description>A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]</description>
 </item>
 <item>
 <title>Channels cord-cutting app adds iPhone Duo support, much more</title>
@@ -2200,17 +2244,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg" medium="image"/>
 </item>
 <item>
-<title>The Best Internet and Cell Phone Bundles (2026)</title>
-<link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
-<guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
-<enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
-</item>
-<item>
 <title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
 <link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
 <guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
@@ -2220,6 +2253,17 @@
 <description>Sand and water have more in common than you may think.</description>
 <enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
+</item>
+<item>
+<title>The Best Internet and Cell Phone Bundles (2026)</title>
+<link>https://www.wired.com/story/best-internet-and-cell-phone-bundles</link>
+<guid isPermaLink="false">60dca86e159d0dda9c68394e0927f37a8f17fd6450f15563c6f0d73c79218e57</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
+<description>I dug through the fine print to find out what major carriers’ bundles actually cost, who qualifies, and what happens when the discounts end.</description>
+<enclosure url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
 </item>
 <item>
 <title>How to Prove Your AI Guardrails Stop Real Attacks</title>
@@ -2266,17 +2310,6 @@
 <media:content url="https://media.wired.com/photos/6ac027cfd5ba006200028110/master/pass/Best%20Gifts%20Under%20$25%20102026%20top%20art%20SOURCE%20Amazon.jpg" medium="image"/>
 </item>
 <item>
-<title>What to Watch: The 20 Best Movies About Technology, AI, and Surveillance</title>
-<link>https://www.wired.com/story/the-20-most-wired-movies-of-all-time</link>
-<guid isPermaLink="false">39338d607262b22e8f09ee587c316652f023d596064a2559a25522eee546e35c</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-<description>The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.</description>
-<enclosure url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" medium="image"/>
-</item>
-<item>
 <title>20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
 <link>https://www.wired.com/story/the-20-most-wired-books-of-all-time</link>
 <guid isPermaLink="false">39370dba618bdf4e6db59ac7f8ac0f5d514a87c1999a649e8d57a436f10a2c51</guid>
@@ -2286,6 +2319,17 @@
 <description>Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.</description>
 <enclosure url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg" medium="image"/>
+</item>
+<item>
+<title>What to Watch: The 20 Best Movies About Technology, AI, and Surveillance</title>
+<link>https://www.wired.com/story/the-20-most-wired-movies-of-all-time</link>
+<guid isPermaLink="false">39338d607262b22e8f09ee587c316652f023d596064a2559a25522eee546e35c</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+<description>The best movies can either tighten our grip on our tech-accelerated reality or take us completely, blissfully out of it.</description>
+<enclosure url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1b6d70e6f11bb385c50787/master/pass/Get-WIRED-Movies-Culture.jpg" medium="image"/>
 </item>
 <item>
 <title>Best Electric Bikes (2026): Commuting, Cargo Bikes, Mountain Biking</title>
@@ -2948,17 +2992,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg" medium="image"/>
 </item>
 <item>
-<title>Gemini agent is widely rolling out in 4 countries for free</title>
-<link>https://9to5google.com/2026/12/16/gemini-agent-rollout</link>
-<guid isPermaLink="false">7d51d4e4671739918ef16eeb22c9f060c0f539b26e1b4cf9035630c1bc768b0f</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 03:34:28 +0000</pubDate>
-<description>Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
 <title>New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
 <link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
 <guid isPermaLink="false">9899deee36c60c274d3f232b2b08d0369fac0ed9d56a08ff039b202cb191c3f6</guid>
@@ -3034,38 +3067,5 @@
 <description>For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg" medium="image"/>
-</item>
-<item>
-<title>GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images</title>
-<link>https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html</link>
-<guid isPermaLink="false">060ccb7239dabcea1159c1f9e5fd7867d3641852a8d7104b5d53ece813fb9f39</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 11:24:34 +0000</pubDate>
-<description>GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. "This release addresses the security issue CVE-2026-151084, a vulnerability</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzeOmIGockMYA-ASHPzAp7CBaXuoNO6TAFkHaEL3s3mM99G-iSvdk_pcApOTpdmVo9177_kQRuXSGVJl6uIh9yG7Ni950KM9sMkVoOloxy0s-ECSx6F00baIi-GijQCt8Jrobl4i0OGb5nk4xdeUa1ZIkcwZFfbUgmPkPtrCcucN4ACpqXuwjAbmqDIh4E/s1600/gitlab-exiftool.jpg" medium="image"/>
-</item>
-<item>
-<title>Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html</link>
-<guid isPermaLink="false">f6332e48a957833fcd09f88e2d304ee882636fb3826f091334f005e1f3f5a19d</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 10:24:02 +0000</pubDate>
-<description>Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. "SAP NetWeaver AS ABAP and ABAP</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg" medium="image"/>
-</item>
-<item>
-<title>New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</title>
-<link>https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html</link>
-<guid isPermaLink="false">a2a123c48734bd400dfefec930629dd936dbe2ead5d8667e97a92207dbf5ae7a</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Wed, 16 Dec 2026 07:14:09 +0000</pubDate>
-<description>A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg" medium="image"/>
 </item>
 </channel></rss>
