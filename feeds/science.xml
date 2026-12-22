@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage</title>
+<link>https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage</link>
+<guid isPermaLink="false">b3702741fa6ab8b4f6560808437edf81b5579d8bc0a7444f3baa67b3b48cc11d</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Tue, 22 Dec 2026 22:28:49 +0000</pubDate>
+<description>NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]</description>
+<enclosure url="https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" type="image/jpeg"/>
+<media:content url="https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" medium="image"/>
+</item>
+<item>
+<title>NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module</title>
+<link>https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module</link>
+<guid isPermaLink="false">ea0dd83c8572ac1b1d4f1ec9f0ce95fd132f3c26d86d77f396f63d17dfa25fff</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Tue, 22 Dec 2026 21:57:06 +0000</pubDate>
+<description>NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a.m. EST on Thursday, Dec. 24, with coverage […]</description>
+<enclosure url="https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" type="image/jpeg"/>
+<media:content url="https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" medium="image"/>
+</item>
+<item>
+<title>NASA’s Golden Age: Historic 2026, From Moon to Mars</title>
+<link>https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars</link>
+<guid isPermaLink="false">b43c4263ed4f2f839a75517ba5ea738a0e98e8a418e04d116d2b61a90b5e9fd9</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Tue, 22 Dec 2026 20:29:55 +0000</pubDate>
+<description>2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]</description>
+<enclosure url="https://www.youtube.com/embed/Yp4uTeQWb1Y" type="image/jpeg"/>
+<media:content url="https://www.youtube.com/embed/Yp4uTeQWb1Y" medium="image"/>
+</item>
+<item>
 <title>Space Out in the Large Magellanic Cloud</title>
 <link>https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud</link>
 <guid isPermaLink="false">e4d8872f9b18d748811e152c1e4b772791ebe660b568c71f2e309184a50975a5</guid>
@@ -167,39 +200,6 @@
 <description>LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.</description>
 <enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&amp;h=861&amp;fit=clip" type="image/jpeg"/>
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&amp;h=861&amp;fit=clip" medium="image"/>
-</item>
-<item>
-<title>SpaceX Super Heavy Booster Heads to Launch Pad</title>
-<link>https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad</link>
-<guid isPermaLink="false">b02a671b90049fa6ae8f2d592a3765a249bfd2f328ff810a78e49eceb22d1cd5</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Mon, 21 Dec 2026 19:56:24 +0000</pubDate>
-<description>SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048" medium="image"/>
-</item>
-<item>
-<title>NASA Odyssey’s Final Images of Mars Show Cratered Landscape</title>
-<link>https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape</link>
-<guid isPermaLink="false">2b51dda2b2943e384f54f55aa2efbf1e2ae8ae7bda5c62c9adf3dfa7d6768b37</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Mon, 21 Dec 2026 16:36:57 +0000</pubDate>
-<description>For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048" medium="image"/>
-</item>
-<item>
-<title>NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior</title>
-<link>https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior</link>
-<guid isPermaLink="false">fe800b1fc87c8ae1de9631c07cf8e19102bed4fcbf6e13e89c00892d218058c3</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Mon, 21 Dec 2026 15:00:28 +0000</pubDate>
-<description>Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.</description>
-<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&amp;h=1536&amp;fit=clip" type="image/jpeg"/>
-<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&amp;h=1536&amp;fit=clip" medium="image"/>
 </item>
 <item>
 <title>Scientists discover a bizarre worm that deletes 61% of its own DNA</title>
