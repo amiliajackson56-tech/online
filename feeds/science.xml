@@ -4,6 +4,35 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261219011211.htm</link>
+<guid isPermaLink="false">90e114f9c1d155a5b19128784cc8e8351db889ce42437935cae0f39c67b97a44</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 17:27:40 +0000</pubDate>
+<description>Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.</description>
+</item>
+<item>
+<title>Are we starting statins too late? A study of nearly 20,000 young adults offers clues</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261223070714.htm</link>
+<guid isPermaLink="false">0fff755a35aea9e0f503a517c4a7d335f40305f590b1edfae5a8d88c3c20a6af</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 17:09:57 +0000</pubDate>
+<description>A study of nearly 20,000 high-risk adults under 40 linked regular statin use to a lower risk of major cardiovascular events over five years. The findings suggest that starting cholesterol-lowering treatment earlier in life could offer meaningful heart protection.</description>
+</item>
+<item>
+<title>NASA’s MoonFall Lunar Drones Taking Shape at JPL</title>
+<link>https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl</link>
+<guid isPermaLink="false">803ab0e0959c7e0ccdb4b87f4eadca2ea37386bb5da56b57bf879ccf21416a49</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 17:00:09 +0000</pubDate>
+<description>Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]</description>
+<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048" type="image/jpeg"/>
+<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048" medium="image"/>
+</item>
+<item>
 <title>NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission</title>
 <link>https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission</link>
 <guid isPermaLink="false">c7592ccca70db9e424331b78e93b04c20171c2eeaba6a95a8dede6e30548d277</guid>
@@ -26,13 +55,22 @@
 <media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960" medium="image"/>
 </item>
 <item>
+<title>This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261222034052.htm</link>
+<guid isPermaLink="false">9a1bef3ef6e6b073123bb9f945b9d96d89e7ac1adcb7aedb26418124d349ca42</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 11:51:31 +0000</pubDate>
+<description>An enhanced Mediterranean diet combined with moderate exercise and professional support reduced the risk of type 2 diabetes by 31% in a major six-year clinical trial. The findings highlight how relatively modest lifestyle changes could help combat a growing global health crisis.</description>
+</item>
+<item>
 <title>APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7</title>
 <link>https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7</link>
 <guid isPermaLink="false">988c4b7e1b97496810abfec639bdb37eb5dff82d7b3c1db68c025694173cf026</guid>
 <source>NASA Breaking News</source>
 <category>science</category>
 <pubDate>Wed, 23 Dec 2026 05:05:00 +0000</pubDate>
-<description>APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]</description>
+<description>APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]</description>
 <enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&amp;h=2048&amp;fit=clip" type="image/jpeg"/>
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&amp;h=2048&amp;fit=clip" medium="image"/>
 </item>
@@ -152,6 +190,15 @@
 <category>science</category>
 <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 <description>Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.</description>
+</item>
+<item>
+<title>Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics</title>
+<link>https://www.nature.com/articles/s41586-026-11573-6</link>
+<guid isPermaLink="false">3dac8bc95171889ceb9430010c4cc3c47ff78753bc273c87395013b22a27eed2</guid>
+<source>Nature News</source>
+<category>science</category>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics</description>
 </item>
 <item>
 <title>Lost in the machine: what AI still can’t translate</title>
@@ -331,6 +378,33 @@
 <media:content url="https://www.youtube.com/embed/Yp4uTeQWb1Y" medium="image"/>
 </item>
 <item>
+<title>A star hurtling around a black hole could reveal where Einstein’s theory breaks down</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261216074042.htm</link>
+<guid isPermaLink="false">13b4e53f40a2d38522cf8462e50333a6ec4cd853aef9c946624eb11d470bbf80</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Tue, 22 Dec 2026 19:08:51 +0000</pubDate>
+<description>A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.</description>
+</item>
+<item>
+<title>Eating less sugar early in life may protect your mental health for decades</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261218221256.htm</link>
+<guid isPermaLink="false">78d70d91caa39a644f28388c82fbbc7eee8e2731abf0be75c2874d22612c877a</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Tue, 22 Dec 2026 18:58:35 +0000</pubDate>
+<description>A historical experiment involving British sugar rationing suggests that limiting sugar during pregnancy and early childhood may offer lasting protection against anxiety and depression. People exposed to sugar restrictions throughout their first 1,000 days had substantially lower risks of both conditions and received their first recorded diagnoses years later.</description>
+</item>
+<item>
+<title>A bizarre contagious cancer is spreading from fish to fish</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261222065129.htm</link>
+<guid isPermaLink="false">026c5adf432dbd80c03637953eba5d277ef51550bb2c7462c9ed2320575dfc5c</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Tue, 22 Dec 2026 18:40:30 +0000</pubDate>
+<description>Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.</description>
+</item>
+<item>
 <title>Space Out in the Large Magellanic Cloud</title>
 <link>https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud</link>
 <guid isPermaLink="false">e4d8872f9b18d748811e152c1e4b772791ebe660b568c71f2e309184a50975a5</guid>
@@ -366,7 +440,7 @@
 <source>NASA Breaking News</source>
 <category>science</category>
 <pubDate>Tue, 22 Dec 2026 05:05:00 +0000</pubDate>
-<description>APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]</description>
+<description>APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and Sing with Gaia Explanation: How do stars move across the sky? ESA’s Gaia […]</description>
 </item>
 <item>
 <title>This bacteria-powered computer gets more powerful as it grows</title>
@@ -450,17 +524,6 @@
 <description>Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]</description>
 <enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&amp;h=1024&amp;fit=clip" type="image/jpeg"/>
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&amp;h=1024&amp;fit=clip" medium="image"/>
-</item>
-<item>
-<title>NASA Awards Contracts to Expand Moon Base Development</title>
-<link>https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development</link>
-<guid isPermaLink="false">f1f24c648de90d280d9097aab332ba20a7fdaf232600e6b4256bf8f9e96c748f</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Mon, 21 Dec 2026 22:06:50 +0000</pubDate>
-<description>NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048" medium="image"/>
 </item>
 <item>
 <title>Scientists discover a bizarre worm that deletes 61% of its own DNA</title>
@@ -688,15 +751,6 @@
 <description>Scientists have uncovered how rare mutations and common variations in our DNA can combine to disrupt the heart’s natural rhythm, potentially triggering atrial fibrillation at a surprisingly young age. The discovery could pave the way for earlier detection and prevention of life-threatening strokes.</description>
 </item>
 <item>
-<title>Rising seas are quietly swallowing thousands of acres of American farmland</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261213035457.htm</link>
-<guid isPermaLink="false">03d5b630c8aa6667093ad73f5942d408a37165cab1e594c0dfe3ce7c45dd5f88</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Sat, 19 Dec 2026 15:04:49 +0000</pubDate>
-<description>Ghost forests have become striking symbols of rising seas, but coastal farmland may be disappearing even faster. Researchers discovered that saltwater intrusion is transforming farmland into marshland at nearly twice the rate observed in forests, with approximately 25,000 acres of agricultural land lost across the Chesapeake and Delaware Bay watersheds between 1984 and 2022.</description>
-</item>
-<item>
 <title>Just three simple food swaps could make your meals healthier and up to 34% cheaper</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261217201321.htm</link>
 <guid isPermaLink="false">362d5a5d1c53f92da17c6fa3ca00dfcc253bffb973c8bcea5777817279c671d7</guid>
@@ -812,15 +866,6 @@
 <category>science</category>
 <pubDate>Fri, 18 Dec 2026 11:32:48 +0000</pubDate>
 <description>One of the most dramatic turning points in the history of life on Earth may have been fueled by something surprisingly ordinary: poop. Scientists propose that the accumulation of animal waste helped drive the Cambrian Explosion around 540 million years ago, when most major animal groups began to emerge.</description>
-</item>
-<item>
-<title>Your voice may reveal how fast your brain and body are aging</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261213035442.htm</link>
-<guid isPermaLink="false">746304958b930b5013aacddd06054e48df313bcb7d90bc63e1775fa7b0aa7ce5</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Fri, 18 Dec 2026 10:47:39 +0000</pubDate>
-<description>Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function. Speech even reflected the cumulative effects of lifelong social hardships.</description>
 </item>
 <item>
 <title>A few days of high-fat eating could fuel inflammation for weeks</title>
@@ -1183,15 +1228,6 @@
 <description>NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.</description>
 </item>
 <item>
-<title>COVID-19 vaccines generated a stunning $809 in value for every dollar spent</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261213035437.htm</link>
-<guid isPermaLink="false">d07374fb23de8dc98d8eff43420592b889d5e491e0fa131541f309fde7dcd930</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 11:50:03 +0000</pubDate>
-<description>COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173 countries estimated that vaccination delivered trillions of dollars in benefits by saving lives, preventing hospitalizations, and preserving productivity.</description>
-</item>
-<item>
 <title>Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261215075924.htm</link>
 <guid isPermaLink="false">832aa70fc0e0d8d24e0efe81dde7ba300745bc05e748b3022eff26304aea66f6</guid>
@@ -1199,15 +1235,6 @@
 <category>science</category>
 <pubDate>Wed, 16 Dec 2026 11:41:05 +0000</pubDate>
 <description>Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.</description>
-</item>
-<item>
-<title>A deadly toxin has exposed bacteria’s hidden Achilles’ heel</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261214013824.htm</link>
-<guid isPermaLink="false">22d3775ec5201e15b5e0b6794f1229c054e4d3690731e5d12985628915f1e425</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 11:12:40 +0000</pubDate>
-<description>Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.</description>
 </item>
 <item>
 <title>The secret to a longer life may involve less protein, not fewer calories</title>
@@ -1255,15 +1282,6 @@
 <description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04137-1 The region depends heavily on NASA to fly astronauts to space — now it has decided to end its reliance on partners.</description>
 </item>
 <item>
-<title>Tyres on the road going round and round darken distant ice and snow</title>
-<link>https://www.nature.com/articles/d41586-026-04076-x</link>
-<guid isPermaLink="false">df61803e1081038ed8d08c14020f5f8bbeecedd19f8e07c4c4ae00ea77d41f4b</guid>
-<source>Nature News</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<description>Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04076-x Particles created by tyre wear reduce ice reflectivity in the Alps, the Himalayas and beyond.</description>
-</item>
-<item>
 <title>A scorpion the size of a coffee table roamed Earth before trees existed</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261214203434.htm</link>
 <guid isPermaLink="false">803e9addcab6e6d15f6194ea8d5a49927a0076b08448260650df256ab4219f55</guid>
@@ -1300,15 +1318,6 @@
 <description>A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the first time in humans that an SGLT2 inhibitor can significantly reduce inflammatory cell clusters implicated in cardiovascular disease within just two weeks. The medication also reprogrammed immune cells toward a healthier, less inflammatory state.</description>
 </item>
 <item>
-<title>A planet up to twice Earth’s mass may be hiding beyond Neptune</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261214013817.htm</link>
-<guid isPermaLink="false">95e3b0bf2f5bd57c7bb30d06787adea97b5c440d53cb1cfea42565a541dc4ca1</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 13:02:35 +0000</pubDate>
-<description>A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.</description>
-</item>
-<item>
 <title>5 things Stanford scientists say you’re getting wrong about protein</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261214013840.htm</link>
 <guid isPermaLink="false">23a33624a15ec86ae4a8bf2e2f080084880dfb2aafa15ea72a597f581d80370e</guid>
@@ -1316,14 +1325,5 @@
 <category>science</category>
 <pubDate>Mon, 14 Dec 2026 10:31:34 +0000</pubDate>
 <description>From protein-packed potato chips to fortified bottled water, America’s obsession with protein has reached extraordinary levels. But Stanford Medicine experts say the science may not justify the hype, especially since most Americans already consume plenty of protein.</description>
-</item>
-<item>
-<title>Diamonds aren’t forever at eight times the speed of sound</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261213035434.htm</link>
-<guid isPermaLink="false">3f89736b13e4ef1101fb77d92216476ed90160cce0fc4458a45f8b0e11e904ec</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Mon, 14 Dec 2026 04:16:38 +0000</pubDate>
-<description>Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.</description>
 </item>
 </channel></rss>
