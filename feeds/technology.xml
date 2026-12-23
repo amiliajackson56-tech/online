@@ -4,6 +4,81 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>I Put Both Meta’s and Google’s AI Agents on My Face</title>
+<link>https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off</link>
+<guid isPermaLink="false">230f065a009f2d0666bcac3fba073510dfa8517707f94d2cdbebb3c6b5e4b17f</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+<description>The latest smart glasses from the two tech giants can now host their competing AI agents. I wore both glasses in a head-to-head test. My results were mixed.</description>
+<enclosure url="https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b258390de91bf915b236710/master/pass/DSC_0787.jpg" medium="image"/>
+</item>
+<item>
+<title>Man pleads guilty to laundering crypto stolen in $190 million heist</title>
+<link>https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist</link>
+<guid isPermaLink="false">ecfe56b4e829531967b0637c41079e8aa3d7f484ef019ebce3b51bfa8f393480</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 08:30:49 +0000</pubDate>
+<description>A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]</description>
+</item>
+<item>
+<title>WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats</title>
+<link>https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html</link>
+<guid isPermaLink="false">c64642f5acc640f9f0e1a5c2ffca5c072dd13cdd17908096edbf9a4020d3c181</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 08:21:46 +0000</pubDate>
+<description>WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg" medium="image"/>
+</item>
+<item>
+<title>Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</title>
+<link>https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html</link>
+<guid isPermaLink="false">6ecc14606646cf0568c8956ac6cbee8d065ae724bed37c8759e43a65f68fa334</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 08:06:55 +0000</pubDate>
+<description>Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg" medium="image"/>
+</item>
+<item>
+<title>Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool</title>
+<link>https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool</link>
+<guid isPermaLink="false">ae25ed569b2e739a776d428ef78c8023e9bb414b62eac387badb055d98c90db7</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 07:12:08 +0000</pubDate>
+<description>Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.</description>
+<enclosure url="https://www.engadget.com/img/gallery/grammarly-agrees-to-pay-up-to-3-5-million-to-settle-lawsuit-over-expert-review-ai-tool/l-intro-1798009739.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/grammarly-agrees-to-pay-up-to-3-5-million-to-settle-lawsuit-over-expert-review-ai-tool/l-intro-1798009739.jpg" medium="image"/>
+</item>
+<item>
+<title>Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place</title>
+<link>https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place</link>
+<guid isPermaLink="false">92cc124d0bad759363751d81f58963c690a4e6d9818a1a480898f5e38f81b9ab</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 07:00:00 +0000</pubDate>
+<description>Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.</description>
+<enclosure url="https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg" medium="image"/>
+</item>
+<item>
+<title>This free Mac app lets you fling snow off your Dock and windows</title>
+<link>https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters</link>
+<guid isPermaLink="false">d2d34f23e71aeb847a6024bd290168e987d99d36aed87d16f96a91ba05b5ba49</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 03:34:27 +0000</pubDate>
+<description>Snowy for Mac, the free app I wrote about last Christmas , now lets you fling snow around your desktop. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600" medium="image"/>
+</item>
+<item>
 <title>OLED iPad Air could be just a few months away, here’s what to expect</title>
 <link>https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors</link>
 <guid isPermaLink="false">2ea967910a56a9e13378440194b34c689166a9fd9c078afb2ed84d1c8f284162</guid>
@@ -754,7 +829,7 @@
 <source>The Hacker News</source>
 <category>technology</category>
 <pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
-<description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The</description>
+<description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg" medium="image"/>
 </item>
@@ -911,17 +986,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night</title>
-<link>https://www.engadget.com/2353180/ozlo-sleepbuds-2-review</link>
-<guid isPermaLink="false">b34f18bb3cad0da054248a5dc03fee186a417e4b4b5a6596da6450448517ee8c</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 13:00:00 +0000</pubDate>
-<description>Just don't toss out your regular buds, because these things aren't great for playing normal tunes.</description>
-<enclosure url="https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/ozlo-sleepbuds-2-review-possibly-the-most-comfortable-way-to-wear-headphones-at-night/l-intro-1797884032.jpg" medium="image"/>
-</item>
-<item>
 <title>In a year of Apple price hikes, AirPods 5 surprised by offering more for less</title>
 <link>https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less</link>
 <guid isPermaLink="false">9d6e5f852b5e9f58a77ef61b8b6cc782e5277f822f7cc7eda982f3b9c9c17bcb</guid>
@@ -1050,17 +1114,6 @@
 <description>Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]</description>
 </item>
 <item>
-<title>Audiences Don’t Want AI. Hollywood Should Listen to Them</title>
-<link>https://www.wired.com/story/expired-tired-wired-hollywood-ai</link>
-<guid isPermaLink="false">9396fdd34a2805d54192ba87861eba4c792946054f6cfc561b4a57035a9e3354</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
-<description>Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.</description>
-<enclosure url="https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg" medium="image"/>
-</item>
-<item>
 <title>MAGA Is Dead. The Battle for ‘America First’ Has Begun</title>
 <link>https://www.wired.com/story/expired-tired-wired-far-right-2027</link>
 <guid isPermaLink="false">d737c3fb05aacb26680681b805c93bf8c4673b89b9f122ded6946fca2622de28</guid>
@@ -1070,6 +1123,17 @@
 <description>The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.</description>
 <enclosure url="https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg" medium="image"/>
+</item>
+<item>
+<title>Audiences Don’t Want AI. Hollywood Should Listen to Them</title>
+<link>https://www.wired.com/story/expired-tired-wired-hollywood-ai</link>
+<guid isPermaLink="false">9396fdd34a2805d54192ba87861eba4c792946054f6cfc561b4a57035a9e3354</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+<description>Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.</description>
+<enclosure url="https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg" medium="image"/>
 </item>
 <item>
 <title>Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support</title>
@@ -1773,15 +1837,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg" medium="image"/>
 </item>
 <item>
-<title>Why Infostealer-Stolen Passwords Outlive the Infection</title>
-<link>https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection</link>
-<guid isPermaLink="false">bf5a683c994c6d6c054c1e9939671a5017dd14b00f82acd5e7d00803a20e38f4</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 15:01:11 +0000</pubDate>
-<description>Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]</description>
-</item>
-<item>
 <title>Apple Photos could soon get another app redesign, here’s what it looks like</title>
 <link>https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like</link>
 <guid isPermaLink="false">1be2af93456e2a22c530102ac2ca849f50b4d61625362bcc1cac985283def8e0</guid>
@@ -1947,17 +2002,6 @@
 <media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
 </item>
 <item>
-<title>Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog</title>
-<link>https://www.wired.com/review/klipsch-flexus-core-300</link>
-<guid isPermaLink="false">a3778e8910788c2b1393fecb1d3184b56e0263a6f9a8c7dffed3ad46a8c6478d</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.</description>
-<enclosure url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" medium="image"/>
-</item>
-<item>
 <title>Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way</title>
 <link>https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way</link>
 <guid isPermaLink="false">163e2d5fe0f0f69852b9a6621852930aad17752643fb5d9c7134698623fb2437</guid>
@@ -1967,6 +2011,17 @@
 <description>A raft of reports document that more than 100 sites have been infected in recent weeks.</description>
 <enclosure url="https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b25c5a1d777e785cf40cc3e/master/pass/Security_Credit%20Card%20Skimmer%20Attacks%20on%20E-Commerce%20Are%20Back%20in%20a%20Big%20Way_v1.jpg" medium="image"/>
+</item>
+<item>
+<title>Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog</title>
+<link>https://www.wired.com/review/klipsch-flexus-core-300</link>
+<guid isPermaLink="false">a3778e8910788c2b1393fecb1d3184b56e0263a6f9a8c7dffed3ad46a8c6478d</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.</description>
+<enclosure url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b25be73f7141c5aa4eb5ffe/master/pass/Review--Klipsch-Flexus-Core-300-Soundbar.jpg" medium="image"/>
 </item>
 <item>
 <title>I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work</title>
@@ -2728,17 +2783,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/2026-9to5mac-gift-guide.webp?w=1600" medium="image"/>
 </item>
 <item>
-<title>Apple Watch keeps getting better with these four new AI apps</title>
-<link>https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri</link>
-<guid isPermaLink="false">b5af99c7b8bee126e6eb9f42e426ef89ccd3f79b1250469d7553c327d567064a</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
-<description>Apple Watch ( from $179, reg. $249 ) has picked up four new AI apps in less than six weeks. Here’s what each one can do, plus a tip for the AI app built into watchOS 27. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/watchos-27-dynamic-app-grid-new-siri.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/08/watchos-27-dynamic-app-grid-new-siri.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
 <title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
 <link>https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</link>
 <guid isPermaLink="false">cc0805a8f1cfd9953667aa06e20e4c594a73a1244cf6779d88f7a62459105b68</guid>
@@ -2783,17 +2827,6 @@
 <media:content url="https://media.wired.com/photos/6b2497adcaf557090d35fd36/master/pass/The-Best-Internet-and-Cell-Phone-Bundles.jpg" medium="image"/>
 </item>
 <item>
-<title>The Physics Behind How Sandworms in ‘Dune: Part Three’ Traverse the Arrakis Desert</title>
-<link>https://www.wired.com/story/physics-behind-dune-part-three-sandworms-traverse-arrakis</link>
-<guid isPermaLink="false">3b922ac7f56ea98e76f2b6ac763c498fc2a4364b374944ef805fbe71412276c3</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-<description>Sand and water have more in common than you may think.</description>
-<enclosure url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21be118c4d5bb2fd131b67/master/pass/Physics-of-Dune-Worm-Science-MCDDUNE_WB022.jpg" medium="image"/>
-</item>
-<item>
 <title>How to Prove Your AI Guardrails Stop Real Attacks</title>
 <link>https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html</link>
 <guid isPermaLink="false">f820ea709164325d8aa139190b0c94fe1cf645edb0ff939526ea6d23b55e903a</guid>
@@ -2814,17 +2847,6 @@
 <description>The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg" medium="image"/>
-</item>
-<item>
-<title>20 Best TV Shows About Technology, AI, and Sci-Fi, Picked by WIRED Editors</title>
-<link>https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time</link>
-<guid isPermaLink="false">8a4d8ca4ff7beedaaf7191f299951aa1a882db6c286ade1931511bd27e6cd54f</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
-<description>The best television shows reflect our fears and give shape to our ambitions. They also keep us informed, entertained, and—OK, we’ll admit it—soothed.</description>
-<enclosure url="https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/master/pass/Get-WIRED-TV-Culture.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/master/pass/Get-WIRED-TV-Culture.jpg" medium="image"/>
 </item>
 <item>
 <title>CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</title>
@@ -3034,27 +3056,5 @@
 <description>Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. "The incident that</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg" medium="image"/>
-</item>
-<item>
-<title>Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data</title>
-<link>https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html</link>
-<guid isPermaLink="false">708f0d816b50c7409ac7476f65ed96ead31eeb3f0f971e0ef5ed2d8d2e044cd5</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 07:14:15 +0000</pubDate>
-<description>Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg" medium="image"/>
-</item>
-<item>
-<title>Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html</link>
-<guid isPermaLink="false">3f6148b68b3bf0a628ff4051710ef89f2f7196b458085a40a1516d01e57d420f</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 05:16:22 +0000</pubDate>
-<description>A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg" medium="image"/>
 </item>
 </channel></rss>
