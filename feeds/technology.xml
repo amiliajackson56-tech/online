@@ -4,6 +4,37 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>In Memoriam: Clint Eastwood</title>
+<link>https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood</link>
+<guid isPermaLink="false">33c0dfa01d9f2189ef61c9249103fe2ba89ab36426597b08649cd231c9aabb48</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 23:10:59 +0000</pubDate>
+<description>Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg" medium="image"/>
+</item>
+<item>
+<title>OpenAI is dropping Intel Mac support for ChatGPT and Codex next month</title>
+<link>https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month</link>
+<guid isPermaLink="false">b4c2a294dc3ba0c06e441a66049d1adc1b1fabb31069d7ae4d0d0bf21005c544</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 22:26:32 +0000</pubDate>
+<description>OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/04/chatgpt-red.webp?w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/04/chatgpt-red.webp?w=1600" medium="image"/>
+</item>
+<item>
+<title>Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’</title>
+<link>https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government</link>
+<guid isPermaLink="false">d725068dc77236aefb9db8b1db061ed0150d63d305e43b275d74b7ff3cdff23b</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 22:19:38 +0000</pubDate>
+<description>"Models are now smarter than people in some important ways," Altman wrote in a post on X.</description>
+</item>
+<item>
 <title>SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’</title>
 <link>https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown</link>
 <guid isPermaLink="false">6578fc459ec331d77c6e64b8c5e13451f383ad118190447bd106a64f788515df</guid>
@@ -1525,17 +1556,6 @@
 <description>The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]</description>
 </item>
 <item>
-<title>Uh-oh—Congress is no longer reaffirming support for its favorite rocket</title>
-<link>https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system</link>
-<guid isPermaLink="false">330874ad4996cf50dc745197ad2a399b8640780331325629881c42f9aa718e19</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 15:22:25 +0000</pubDate>
-<description>Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/sls-cane-yoink-1152x648.jpg" medium="image"/>
-</item>
-<item>
 <title>iOS 28 multitasking changes, Apple Watch revamp rumors, Ask9to5Mac</title>
 <link>https://9to5mac.com/2026/12/22/happy-hour-622</link>
 <guid isPermaLink="false">5fd169fb80ac9d976317d7002e295f5ea489444b37935b8996bd8ff74a005bf3</guid>
@@ -1993,15 +2013,6 @@
 <media:content url="https://media.wired.com/photos/6ac974ffd996135719f573b5/master/pass/9%20WIRED-Approved%20Gifts%20for%20the%20Techie%20in%20Your%20Life%20102026%20top%20art%20source%20Amazon.jpg" medium="image"/>
 </item>
 <item>
-<title>Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines</title>
-<link>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines</link>
-<guid isPermaLink="false">ac92d9bcd184c0b241957cf8ad7b5b3c29bbc096321584012e31eedddae478b9</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 20:14:47 +0000</pubDate>
-<description>The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.</description>
-</item>
-<item>
 <title>Apple asks court to pause discovery in OpenAI’s countersuit</title>
 <link>https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit</link>
 <guid isPermaLink="false">4867b1a00f46423fd48dbe0c9b3068d539b83ff549ef637249c718186ebc3b26</guid>
@@ -2354,17 +2365,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg" medium="image"/>
 </item>
 <item>
-<title>‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare</title>
-<link>https://www.wired.com/story/expired-tired-wired-smartglasses-ethics</link>
-<guid isPermaLink="false">dafe3f536bd6fac1d61c77ee191a23bb71b6458f8ca689906389049bbc7014b7</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.</description>
-<enclosure url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" medium="image"/>
-</item>
-<item>
 <title>2026 Was the Year of ‘Too Big to Fire’</title>
 <link>https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo</link>
 <guid isPermaLink="false">a86cb94e559f09e04362095a1da48c03c2dffdd3293c2fb715df851acf341877</guid>
@@ -2396,6 +2396,17 @@
 <description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</description>
 <enclosure url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
+</item>
+<item>
+<title>‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare</title>
+<link>https://www.wired.com/story/expired-tired-wired-smartglasses-ethics</link>
+<guid isPermaLink="false">dafe3f536bd6fac1d61c77ee191a23bb71b6458f8ca689906389049bbc7014b7</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.</description>
+<enclosure url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" medium="image"/>
 </item>
 <item>
 <title>Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way</title>
@@ -2902,17 +2913,6 @@
 <description>If you’re looking to kick off your smart home in 2027, don’t start with a smart lock or a thermostat that requires a more complicated installation. Start with an easy-to-install smart plug. The Onvis S4AM is a new Matter over Thread smart plug that turns a lamp, fan, coffee pot, humidifier, etc., into something you can control from Apple Home, and it tracks how much power everything plugged into it is using. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley-1.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley-1.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have</title>
-<link>https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex</link>
-<guid isPermaLink="false">0571f0f4250369fdbf21cee202329b706db7d19afc4f01600049b8bcfb7c7190</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Fri, 18 Dec 2026 19:24:24 +0000</pubDate>
-<description>Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation. The makers of the popular Spotlight alternative have released a separate Mac app for longer tasks. Meanwhile, Raycast for iOS added Clipboard History in the latest update. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-agents.jpg?quality=82&amp;strip=all&amp;w=1200" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-agents.jpg?quality=82&amp;strip=all&amp;w=1200" medium="image"/>
 </item>
 <item>
 <title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
