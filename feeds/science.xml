@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays</link>
+<guid isPermaLink="false">4726f306e31c9b936b662a5602bc9631dc1837db1581be0946c58e6a79789e13</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Thu, 24 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&amp;h=1282&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&amp;h=1282&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars</title>
 <link>https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars</link>
 <guid isPermaLink="false">617acfb039327dbce34cdd941b7eb102a5f458f4d81fd7c48c36f83851b21a31</guid>
@@ -443,15 +454,6 @@
 <category>science</category>
 <pubDate>Tue, 22 Dec 2026 13:59:40 +0000</pubDate>
 <description>Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.</description>
-</item>
-<item>
-<title>APOD: 2026 December 22 – Stars Dance and Sing with Gaia</title>
-<link>https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia</link>
-<guid isPermaLink="false">c2190fce985a587fa8e6ce549583016d1a3a3cd5b5d2c45d8eb15860101dcedb</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Tue, 22 Dec 2026 05:05:00 +0000</pubDate>
-<description>APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and Sing with Gaia Explanation: How do stars move across the sky? ESA’s Gaia […]</description>
 </item>
 <item>
 <title>This bacteria-powered computer gets more powerful as it grows</title>

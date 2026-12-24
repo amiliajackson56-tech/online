@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use</title>
+<link>https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use</link>
+<guid isPermaLink="false">35c265f78fd88f8224b56a0fd6a4d94c81c0dd03a24a102f267ec9932f0c68e6</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 24 Dec 2026 07:53:55 +0000</pubDate>
+<description>SpaceX has issued a lengthy explanation on why it slowed down Ukraine's Starlink internet connection.</description>
+<enclosure url="https://www.engadget.com/img/gallery/spacex-says-it-throttled-ukraines-starlink-connection-due-to-unauthorized-drone-use/l-intro-1798098492.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/spacex-says-it-throttled-ukraines-starlink-connection-due-to-unauthorized-drone-use/l-intro-1798098492.jpg" medium="image"/>
+</item>
+<item>
+<title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
+<link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
+<guid isPermaLink="false">1d81e82624abee63893b676d1c4affce2779b5756880f793cbdc593370391c80</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 24 Dec 2026 06:32:03 +0000</pubDate>
+<description>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg" medium="image"/>
+</item>
+<item>
+<title>Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+<guid isPermaLink="false">345cdcb168dd43d053d430519ad95aa035df5fe5f4bf44af0a9e58d9c4702c31</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 24 Dec 2026 05:48:28 +0000</pubDate>
+<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg" medium="image"/>
+</item>
+<item>
 <title>In Memoriam: Clint Eastwood</title>
 <link>https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood</link>
 <guid isPermaLink="false">33c0dfa01d9f2189ef61c9249103fe2ba89ab36426597b08649cd231c9aabb48</guid>
@@ -1392,17 +1425,6 @@
 <media:content url="https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg" medium="image"/>
 </item>
 <item>
-<title>Thin laptops are great, but there are a few drawbacks to consider before buying</title>
-<link>https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying</link>
-<guid isPermaLink="false">d5beebe9dbdd833ccd4f566305277b7746695318705ab50cd9c7cee5f8bd367b</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 17:45:00 +0000</pubDate>
-<description>Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.</description>
-<enclosure url="https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg" medium="image"/>
-</item>
-<item>
 <title>Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes</title>
 <link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
 <guid isPermaLink="false">103d800d193f97bdf1c13cc3648a00fb3da04135b01c013aa6061eb81a0732f8</guid>
@@ -2365,6 +2387,17 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg" medium="image"/>
 </item>
 <item>
+<title>‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare</title>
+<link>https://www.wired.com/story/expired-tired-wired-smartglasses-ethics</link>
+<guid isPermaLink="false">dafe3f536bd6fac1d61c77ee191a23bb71b6458f8ca689906389049bbc7014b7</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
+<description>Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.</description>
+<enclosure url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" medium="image"/>
+</item>
+<item>
 <title>2026 Was the Year of ‘Too Big to Fire’</title>
 <link>https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo</link>
 <guid isPermaLink="false">a86cb94e559f09e04362095a1da48c03c2dffdd3293c2fb715df851acf341877</guid>
@@ -2396,17 +2429,6 @@
 <description>For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.</description>
 <enclosure url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1c35a2053783f18a68be7b/master/pass/121126-ETW-Why%20People%20hate%20Data%20Center.jpg" medium="image"/>
-</item>
-<item>
-<title>‘Pervert Glasses’ Are Just the Start of the Wearable Surveillance Nightmare</title>
-<link>https://www.wired.com/story/expired-tired-wired-smartglasses-ethics</link>
-<guid isPermaLink="false">dafe3f536bd6fac1d61c77ee191a23bb71b6458f8ca689906389049bbc7014b7</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:00:00 +0000</pubDate>
-<description>Some smart glasses companies are trying to make their products less creepy. But they aren’t the only devices recording everything around you.</description>
-<enclosure url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b230a3cb9f4495865797a88/master/pass/Camera%20glasses%20final.jpg" medium="image"/>
 </item>
 <item>
 <title>Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way</title>
@@ -3045,27 +3067,5 @@
 <description>Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software CVE-2026-149556 (CVSS score:</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png" medium="image"/>
-</item>
-<item>
-<title>Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution</title>
-<link>https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html</link>
-<guid isPermaLink="false">af1fcb95c075e1327ce739e6ae6852dbdcf97ebc0002e9faec9323587539c3f4</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 19:48:21 +0000</pubDate>
-<description>A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg" medium="image"/>
-</item>
-<item>
-<title>ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
-<link>https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</link>
-<guid isPermaLink="false">1a4b4bb3f56f203a280b96f051b23af7d0e6542f3a209978947f34c113ed62df</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 17 Dec 2026 18:55:47 +0000</pubDate>
-<description>How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg" medium="image"/>
 </item>
 </channel></rss>
