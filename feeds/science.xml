@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel</title>
+<link>https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel</link>
+<guid isPermaLink="false">c877da5fcc9e17378a27d3ae0b45c3ff37cf4f2d401c20d74a95910a66a90323</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Fri, 25 Dec 2026 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&amp;h=627&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&amp;h=627&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>UNESCO warns that a Mediterranean tsunami is inevitable</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261221073211.htm</link>
 <guid isPermaLink="false">4efd073787a10b56c1724dd591c1047ea9523012eb6a45f24a437f52a862fe96</guid>
@@ -443,17 +454,6 @@
 <description>Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]</description>
 <enclosure url="https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" type="image/jpeg"/>
 <media:content url="https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" medium="image"/>
-</item>
-<item>
-<title>NASA’s Golden Age: Historic 2026, From Moon to Mars</title>
-<link>https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars</link>
-<guid isPermaLink="false">b43c4263ed4f2f839a75517ba5ea738a0e98e8a418e04d116d2b61a90b5e9fd9</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Tue, 22 Dec 2026 20:29:55 +0000</pubDate>
-<description>2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]</description>
-<enclosure url="https://www.youtube.com/embed/Yp4uTeQWb1Y" type="image/jpeg"/>
-<media:content url="https://www.youtube.com/embed/Yp4uTeQWb1Y" medium="image"/>
 </item>
 <item>
 <title>A star hurtling around a black hole could reveal where Einstein’s theory breaks down</title>
