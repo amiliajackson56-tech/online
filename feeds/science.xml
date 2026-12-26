@@ -4,6 +4,33 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>AI may have solved one of math’s greatest mysteries, but no human understands the proof</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261220235615.htm</link>
+<guid isPermaLink="false">e5804e63ca0202c8a3743363feead27005a63ae73800f4f02c08f6aaf7dca343</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Sat, 26 Dec 2026 17:47:54 +0000</pubDate>
+<description>After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.</description>
+</item>
+<item>
+<title>No colonoscopy needed? New stool test detects 90% of colorectal cancer cases</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261220230524.htm</link>
+<guid isPermaLink="false">7daf4610eadb4a1442d63b88807edc56e84aaff5c3785d88175c99b3c276331f</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Sat, 26 Dec 2026 13:54:53 +0000</pubDate>
+<description>Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.</description>
+</item>
+<item>
+<title>Arctic sea ice is hiding far more life than scientists expected</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261216074043.htm</link>
+<guid isPermaLink="false">f4bf9ee288df1fc2bf19126c209238bb87064c483bb7645f27ac1050ab9a5d82</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Sat, 26 Dec 2026 06:29:17 +0000</pubDate>
+<description>The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.</description>
+</item>
+<item>
 <title>APOD: 2026 December 26 – Starry Night by Jean-François Millet</title>
 <link>https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet</link>
 <guid isPermaLink="false">7fa1abae1a260e8a9fdd46f9e7521941a36c59347c3c9ec82086911c6174c9ce</guid>
@@ -13,6 +40,15 @@
 <description>APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]</description>
 <enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&amp;h=1542&amp;fit=clip" type="image/jpeg"/>
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&amp;h=1542&amp;fit=clip" medium="image"/>
+</item>
+<item>
+<title>Scientists accidentally discover a 100-million-year-old flower hidden inside a rock</title>
+<link>https://www.sciencedaily.com/releases/2026/12/261216074035.htm</link>
+<guid isPermaLink="false">0badfc75fc9ae9fa914affaf6370f54555c02bcef40f5bb0f80440ae3d351a32</guid>
+<source>ScienceDaily</source>
+<category>science</category>
+<pubDate>Sat, 26 Dec 2026 04:28:36 +0000</pubDate>
+<description>A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.</description>
 </item>
 <item>
 <title>16,000 whales have found an unexpected feeding paradise in the Arctic</title>
@@ -51,15 +87,6 @@
 <description>APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]</description>
 <enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&amp;h=627&amp;fit=clip" type="image/jpeg"/>
 <media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&amp;h=627&amp;fit=clip" medium="image"/>
-</item>
-<item>
-<title>A common dietary fat may be fueling chronic itching</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261214215235.htm</link>
-<guid isPermaLink="false">9cb17b74f66fd2da46e947f21a57a454336fc65c953ee63c521f8048cbd36308</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Fri, 25 Dec 2026 03:27:26 +0000</pubDate>
-<description>A breakdown product of a common dietary fat may be a hidden trigger behind chronic itching in psoriasis and eczema. Scientists discovered that the molecule activates a receptor on sensory nerves, setting off a chain reaction that produces itch. Disrupting this pathway significantly reduced itching in mice.</description>
 </item>
 <item>
 <title>UNESCO warns that a Mediterranean tsunami is inevitable</title>
@@ -474,15 +501,6 @@
 <description>Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.</description>
 </item>
 <item>
-<title>How powerful forces near Japan helped rip Baja California away from Mexico</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261214215233.htm</link>
-<guid isPermaLink="false">9dd0d84b1735f53e539e0bd044b3f869e28683fc2fd69a19b4dd818bde1277dd</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Sat, 19 Dec 2026 02:35:19 +0000</pubDate>
-<description>Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.</description>
-</item>
-<item>
 <title>Scientists reveal the hidden cost of losing weight too quickly</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261216074037.htm</link>
 <guid isPermaLink="false">650f343a00565d100c12597a35812be31eb7d9db1a16d555677754689c2752e6</guid>
@@ -544,15 +562,6 @@
 <category>science</category>
 <pubDate>Fri, 18 Dec 2026 02:54:17 +0000</pubDate>
 <description>Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.</description>
-</item>
-<item>
-<title>Fluctuating blood pressure may be more dangerous than previously thought</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261214215242.htm</link>
-<guid isPermaLink="false">9ac4a1f35fb93c8c62621b02a6c29f93ab7280ba0852a91ee23bb96d071c2f54</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Thu, 17 Dec 2026 13:07:29 +0000</pubDate>
-<description>Scientists have linked fluctuating blood pressure to a higher risk of stroke and death, even after accounting for average blood pressure levels. People with type 2 diabetes and large blood pressure fluctuations faced nearly three times the risk of death compared with those with normal blood sugar and low variability.</description>
 </item>
 <item>
 <title>Vitamin B3 offers unexpected hope for children with a deadly genetic disease</title>
@@ -634,15 +643,6 @@
 <category>science</category>
 <pubDate>Wed, 16 Dec 2026 11:41:05 +0000</pubDate>
 <description>Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.</description>
-</item>
-<item>
-<title>The secret to a longer life may involve less protein, not fewer calories</title>
-<link>https://www.sciencedaily.com/releases/2026/12/261214215244.htm</link>
-<guid isPermaLink="false">d5aa058ef884a21eb9db2d0d661754c1ca34d5fa6b36b8932e0a87f6196480b6</guid>
-<source>ScienceDaily</source>
-<category>science</category>
-<pubDate>Wed, 16 Dec 2026 10:42:12 +0000</pubDate>
-<description>Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein restriction triggers a coordinated survival response involving the brain, hormones, metabolism, and even food preferences. Central to this process is a hormone called FGF21, which signals the brain when protein is scarce and helps orchestrate changes throughout the body.</description>
 </item>
 <item>
 <title>Fish, chicken, or beef? One is linked to a 17% lower risk of depression</title>

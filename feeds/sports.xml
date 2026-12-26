@@ -4,15 +4,445 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
-<title>Bristol City hold talks with Oxford boss Ramsey</title>
+<title>Jake Paul tested his limits in boxing, now he's going back to his YouTube roots</title>
+<link>https://www.espn.com/boxing/story/_/id/50875609/jake-paul-boxing-ko-loss-youtube</link>
+<guid isPermaLink="false">74b210b6433e1cae93d5fa52d52ddf0023bbfc83f620af11903e44dc8ea32872</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:19:28 +0000</pubDate>
+<description>Jake Paul blurred the line between YouTuber and boxer. Now, after a second KO loss, he's going back to his roots.</description>
+</item>
+<item>
+<title>Pochettino: Any January Man United arrivals must be ready to make immediate impact</title>
+<link>https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings</link>
+<guid isPermaLink="false">7e7ee947a52f4f0e4a175a11897dde8b9c69fbeca66543a1044c9aa9b695c21c</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.</description>
+</item>
+<item>
+<title>Alejandro Garnacho 'wants to leave' Aston Villa - Unai Emery</title>
+<link>https://www.espn.com/soccer/story/_/id/50884779/alejandro-garnacho-wants-leave-aston-villa</link>
+<guid isPermaLink="false">c4abb1ac2effaa4b6d5f3ff3ca99b539dcdb163ce34549817e5b0802d9ddc2bd</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>Aston Villa boss Unai Emery has said it is "clear" that Alejandro Garnacho "wants to leave" the club in the January transfer window.</description>
+</item>
+<item>
+<title>De Zerbi on dropping Marmoush: What he is doing is 'not enough'</title>
+<link>https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league</link>
+<guid isPermaLink="false">97ee2900481cd78a47f13de0ce0c1e8c6846c7cc93a0a7772dcb607cd29b3d26</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>Roberto De Zerbi fired a warning to his faltering Tottenham attackers after he dropped Omar Marmoush for Saturday's 1-0 home win over Bournemouth.</description>
+</item>
+<item>
+<title>USWNT star Wilson leaving Portland after 7 years: Time to say goodbye</title>
+<link>https://www.espn.com/soccer/story/_/id/50869878/sophia-wilson-leaving-portland-thorns</link>
+<guid isPermaLink="false">90a559c7579dcd206367e6d8e329ff50d9a76524d7d11c49349399bf835b7ec3</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>Portland Thorns striker Sophia Wilson won't be returning to the club for the 2027 season, she announced Wednesday.</description>
+</item>
+<item>
+<title>Premier League to axe deals with unlicensed betting firms next season</title>
+<link>https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors</link>
+<guid isPermaLink="false">69634d72aa61a962858b8832e888c972ef36f2c6f59b501758a81575626f8d12</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>Premier League clubs will need to axe their sponsorship deals with unlicensed betting firms when the next season starts, Culture Secretary Lisa Nandy has said.</description>
+</item>
+<item>
+<title>Lammens insists Man United vs. Forest is 'most important of our lives'</title>
+<link>https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league</link>
+<guid isPermaLink="false">f35c7b36c171e542c96c3598a2812d79af7c9f1947d626c999e85fb5ddab5e9c</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the "most important game of our lives."</description>
+</item>
+<item>
+<title>Chelsea re-sign goalkeeper Penders through to 2033</title>
+<link>https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders</link>
+<guid isPermaLink="false">f1230679759272a3f95d34eaba42539ace5888371d0b6ea5af78543afe282b26</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>Chelsea goalkeeper Mike Penders has extended his contract until 2033.</description>
+</item>
+<item>
+<title>Lightning strike kills 6, injures 11 at South Africa soccer tournament</title>
+<link>https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa</link>
+<guid isPermaLink="false">7bca2cf0cec90f7df1ef22fad736188e3e42ab51c1b0822bdcf80811e89574ea</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa.</description>
+</item>
+<item>
+<title>🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup</title>
+<link>https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup</link>
+<guid isPermaLink="false">83a1ec7a99b852579a688d45eb4055dbf698a6c575ce2e02c3105ca0cbbe560c</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 19:17:49 +0000</pubDate>
+<description>As Women's World Cup gets close, we look deep into the USWNT's player pool and rank the top 50 Americans.</description>
+</item>
+<item>
+<title>Pochettino wants Man Utd players to ignore transfer rumours</title>
+<link>https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">459db9c7e16e257af44875c71d7a8adef6d7c795a74ef1379c30481883e145a0</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:55:02 +0000</pubDate>
+<description>Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his "office is open 24/7" if players are concerned about their futures.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg" medium="image"/>
+</item>
+<item>
+<title>Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford</title>
+<link>https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report</link>
+<guid isPermaLink="false">cabd5acf3af62d4eb6c78d562d4d64d829e8b52857f96d23aeccc6a80ce8531a</guid>
+<source>The Guardian Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:53:46 +0000</pubDate>
+<description>Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late winning goal when a header from Issa Diop hit the crossbar. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/d0d9d5d029784b12b636ec2e3b1971ca468c23db/0_132_2258_1807/master/2258.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=98482316526bad018899f0114b296f7d" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/d0d9d5d029784b12b636ec2e3b1971ca468c23db/0_132_2258_1807/master/2258.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=98482316526bad018899f0114b296f7d" medium="image"/>
+</item>
+<item>
+<title>Kearse rooting for Jets' Bailey to break his rookie sack record</title>
+<link>https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record</link>
+<guid isPermaLink="false">b73ee2570b1ccd8ceae713a7a680c935b65dc79269bef6f1ddecbf0b282b9a0b</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Jevon Kearse is amazed that his single-season sack record for rookies has stood for 26 seasons, and now he's ready to hand it off. His message to Jets edge rusher David Bailey: Come get it, kid.</description>
+</item>
+<item>
+<title>Bronny defends LeBron, bests dad in NBA's first father-son duel</title>
+<link>https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel</link>
+<guid isPermaLink="false">a2773b4d64a239b0107fe8ddda8755a44e8deb56b2123a1108c0d16bc44bb14e</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper.</description>
+</item>
+<item>
+<title>Georgia starting safety Dinkins arrested on misdemeanor speeding charges</title>
+<link>https://www.espn.com/college-football/story/_/id/50884444/georgia-rasean-dinkins-arrested-misdemeanor-speeding-charges</link>
+<guid isPermaLink="false">b14b32050f3e2d1302f2591fb620a46dcd601f91040d731a92ab18c068a31e4a</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Georgia starting safety Rasean Dinkins was arrested on misdemeanor speeding charges on Friday, according to online jail records.</description>
+</item>
+<item>
+<title>JSN torches All-Pro McDuffie to keep pace for single-season receiving record</title>
+<link>https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record</link>
+<guid isPermaLink="false">1d4cf60c441820c4b25cc53c18bcf9751bdd2bae2fbc15728fd41cafd6a56b3b</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Seahawks star WR Jaxon Smith-Njigba made more history after torching All-Pro CB Trent McDuffie for 121 yards and the go-ahead TD.</description>
+</item>
+<item>
+<title>Steelers rule out TE Freiermuth with knee, hamstring injuries</title>
+<link>https://www.espn.com/nfl/story/_/id/50885262/steelers-rule-te-pat-freiermuth-knee-hamstring</link>
+<guid isPermaLink="false">e3dc8ced97f6d12c719e78ca869a1049831cb23825be5f82330a09a8c9898433</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Steelers tight end Pat Freiermuth has been downgraded to out for Sunday's game against the Panthers with knee and hamstring injuries.</description>
+</item>
+<item>
+<title>Packers' Franklin adamant he did not try to injure Bears RB Monangai</title>
+<link>https://www.espn.com/nfl/story/_/id/50880467/packers-franklin-adamant-did-not-try-injure-monangai</link>
+<guid isPermaLink="false">9eecc3c5727ef4d875d9ff5cdfeb1ff5dfe3b95ec25c8d37ab7af49652aa6c56</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Packers LB Zaire Franklin was adamant he didn't twist RB Kyle Monangai's leg in a play that many Bears players called dirty and that resulted in a knee injury.</description>
+</item>
+<item>
+<title>Sources: QB Joseph re-signs with Badgers after 21-TD season</title>
+<link>https://www.espn.com/college-football/story/_/id/50884502/sources-wisconsin-colton-joseph-reach-deal-27-season</link>
+<guid isPermaLink="false">b873e741fc042ab85a9eeb29320f149de8102dfb903759ebcf3683d7f2d9fdea</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Wisconsin QB Colton Joseph, who accounted for 21 touchdowns this season, has agreed to a new deal to return to the Badgers in 2027, sources told ESPN.</description>
+</item>
+<item>
+<title>McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall</title>
+<link>https://www.espn.com/nfl/story/_/id/50882495/rams-sean-mcvay-takes-blame-ill-fated-qb-sneak-loss</link>
+<guid isPermaLink="false">28d5a88ada74a2c936f16b0aaf2904e98e24136911b71bf22862c1440e4ab292</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Rams coach Sean McVay took the blame for a fourth-down playcall that tilted momentum in Friday's loss to the Seahawks.</description>
+</item>
+<item>
+<title>🎁 Why holiday gift exchanges are a marquee event in NFL</title>
+<link>https://www.espn.com/nfl/story/_/id/50860995/nfl-holiday-gift-exchanges-christmas-presents</link>
+<guid isPermaLink="false">6815ae594eb4741ddf780067a61a2b14b2da884a4fe348c1a269eecac76adeb2</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:35:40 +0000</pubDate>
+<description>Whether playing it for fun or sentiment, NFL gift exchanges can mean a lot to a locker room.</description>
+</item>
+<item>
+<title>Ramsey confirms contact over Bristol City role</title>
 <link>https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">8c983189895d5a0b27228980a1274e672a390425368be10f9e236ece4c41da4e</guid>
 <source>BBC Football</source>
 <category>sports</category>
-<pubDate>Sat, 26 Dec 2026 13:00:15 +0000</pubDate>
-<description>Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d0f/live/0368ca00-012a-11f2-b23c-992667df8a33.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d0f/live/0368ca00-012a-11f2-b23c-992667df8a33.jpg" medium="image"/>
+<pubDate>Sat, 26 Dec 2026 18:33:34 +0000</pubDate>
+<description>Oxford United boss Aaron Ramsey confirms that he will hold talks about the managerial vacancy at Bristol City.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d2d/live/d0cf2ef0-015a-11f2-bc13-2bdd798e3731.jpg" medium="image"/>
+</item>
+<item>
+<title>Performance made me proud - Ipswich caretaker head coach Aluko</title>
+<link>https://www.bbc.co.uk/sport/football/videos/cm5yy3v4lk02o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">2702140e28ec10fe7b14b7c25b9b4c48787476b0113c44d70a9b12b903c953e7</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 18:08:37 +0000</pubDate>
+<description>Ipswich Town caretaker manager Sone Aluko feels his side "battled really well" in their 0-0 draw with Brentford at Portman Road in the Premier League.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg" medium="image"/>
+</item>
+<item>
+<title>Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea</title>
+<link>https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham</link>
+<guid isPermaLink="false">4f4c6f2b7a4877e35744904cdd5b3a1807526e4638ee09584b473d7c984f7677</guid>
+<source>The Guardian Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:52:40 +0000</pubDate>
+<description>Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; Eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downward header after getting on the end of a fine cross from Jordan Ayew. Hellberg said: “We weren’t good enough in creating chances. We just didn’t create enough. [But] we missed a lot of players. We’ve had two weeks now of absolute chaos with players disappearing all the time for different reasons on the day before a game.” Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/9a18f39f15af62c6b4f279c578c578a1c56cd088/469_148_2775_2220/master/2775.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba91b5b09c02958e042a2e70f77387c8" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/9a18f39f15af62c6b4f279c578c578a1c56cd088/469_148_2775_2220/master/2775.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba91b5b09c02958e042a2e70f77387c8" medium="image"/>
+</item>
+<item>
+<title>Everton need to find way out of run we're in - Moyes</title>
+<link>https://www.bbc.co.uk/sport/football/videos/cr7885g9p498o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">6a8375cb20adb5f3349c60db8deacb50fe26abd055270fa866b86680cbde1215</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:37:58 +0000</pubDate>
+<description>David Moyes reacts to his side suffering a third-straight defeat in the Premier League, as Everton are beaten 2-0 by Sunderland at the Hill Dickinson Stadium.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg" medium="image"/>
+</item>
+<item>
+<title>Scottish roundup: Donovan digs out Celtic to deny Motherwell historic win</title>
+<link>https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen</link>
+<guid isPermaLink="false">69a27400402100db17b471820eb1d796470fecc69851410f43c63e9609acea30</guid>
+<source>The Guardian Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:19:19 +0000</pubDate>
+<description>Levitt looked to have claimed shock victory Leaders Rangers travel to Kilmarnock later Colby Donovan struck the first goal of his career four minutes into stoppage time to deny Motherwell a first win at Celtic Park in 11 years. Motherwell were heading for a shock victory when substitute Dylan Levitt drilled home through a crowded goalmouth after Celtic failed to clear an 85th-minute corner. But Donovan, another sub, fired high into the net as Celtic secured a point as they chase the leaders, Rangers, who travel to Kilmarnock later on Saturday afternoon. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/4630e3b8fe8986cb0fa980b1c64baefd2ad70ece/156_0_3658_2927/master/3658.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fd0409ee358fef1205af80f73533545a" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/4630e3b8fe8986cb0fa980b1c64baefd2ad70ece/156_0_3658_2927/master/3658.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fd0409ee358fef1205af80f73533545a" medium="image"/>
+</item>
+<item>
+<title>Premier League live updates: James Maddison powers Spurs past Bournemouth</title>
+<link>https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day</link>
+<guid isPermaLink="false">c9de2e85af51f1bfd29eac4b1a8d9b23b47ab61b2b52da1084db3253c9c1ae89</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 17:18:50 +0000</pubDate>
+<description>It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.</description>
+</item>
+<item>
+<title>NHL Tonight: Battle of Florida highlights 11-game Saturday slate</title>
+<link>https://www.espn.com/nhl/story/_/id/50878656/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting</link>
+<guid isPermaLink="false">eeca17a90db1f16869e6327ca2bfaaca7e031b766ce5d54388be6aca6da8f971</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:53:00 +0000</pubDate>
+<description>Find game previews, betting intel, broadcast information, stats and highlights here.</description>
+</item>
+<item>
+<title>Garnacho wants to leave Villa in January - Emery</title>
+<link>https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">b582805c2dd0d94c08686d9efbc227ef96ee028108d91be220cbd572f7beda29</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:51:39 +0000</pubDate>
+<description>Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg" medium="image"/>
+</item>
+<item>
+<title>NFL Saturday inactives watch: Chase Brown questionable</title>
+<link>https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50858086/fantasy-football-injuries-nfl-week-16-inactive-active</link>
+<guid isPermaLink="false">2394808718d83c1e347017ccf1b055cea11c4e5ad6d25edee1497d1bc1d26f3c</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:50:51 +0000</pubDate>
+<description>Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.</description>
+</item>
+<item>
+<title>The Playbook: Lineup locks and projected scores for every Week 16 game</title>
+<link>https://www.espn.com/fantasy/football/story/_/id/50857690/fantasy-playbook-projections-lineup-locks-week-16-shadow</link>
+<guid isPermaLink="false">a4348eccbba30b3a874055822496b1d9ed05ab4d97c942b47b4af43e953cba51</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:50:51 +0000</pubDate>
+<description>An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.</description>
+</item>
+<item>
+<title>'Absolute calamity' - where does Gruev rank in list of shocking own goals?</title>
+<link>https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">272183d87dbc7e8df93e091dedfbb714a67b5d49ee8c444daca5e409764bddf8</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:28:27 +0000</pubDate>
+<description>Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg" medium="image"/>
+</item>
+<item>
+<title>We predicted the score of every game, including the CFP</title>
+<link>https://www.espn.com/college-football/story/_/id/50667330/2026-cfp-bowl-game-predictions</link>
+<guid isPermaLink="false">0e26032ad3fa5f5ed6c5f19a9386977d1c6a5cc4f2de7f546c21179f9c5c665e</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:08:50 +0000</pubDate>
+<description>With the bowl schedule set, we tell you how every game will turn out, including the entire playoff.</description>
+</item>
+<item>
+<title>Bowl MVPs: Jackson Arnold has four-TD outing for UNLV</title>
+<link>https://www.espn.com/college-football/story/_/id/50755816/2026-bowls-mvps-every-game</link>
+<guid isPermaLink="false">2335cb0a91c29775972a82cc92340bf3ca000fbd6c92d4ff9c18b4834228f97c</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 16:08:50 +0000</pubDate>
+<description>Our college football experts will pick MVPs from all 37 non-playoff bowl games.</description>
+</item>
+<item>
+<title>Our guide to NFL Week 16 games: Matchup previews, predictions, picks and nuggets</title>
+<link>https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026</link>
+<guid isPermaLink="false">f036214902c01382afa27d5f9542a6a51115f57935aed7c0f0a8c84c90d6f8bd</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:17:04 +0000</pubDate>
+<description>Get ready for Bengals-Colts, 49ers-Chiefs, Giants-Lions and more. We have picks and more for this week's remaining games.</description>
+</item>
+<item>
+<title>Predictions for Week 16: We picked upsets, sleepers, TD scorers and more</title>
+<link>https://www.espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026</link>
+<guid isPermaLink="false">18aa0b758c5f740078a0cbdad16df7f266eea46f839076b467b3bbcb0af40b1f</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:17:04 +0000</pubDate>
+<description>Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things.</description>
+</item>
+<item>
+<title>NBA Christmas games: Reasons for hope, concern for 10 contenders</title>
+<link>https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern</link>
+<guid isPermaLink="false">8d7c772be36da4fb86806706aabbc0fb152da04c63370bb00c5c64c762194f6c</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 15:10:20 +0000</pubDate>
+<description>'Tis the season for hope. But these 10 contenders also have some coal in their stockings.</description>
+</item>
+<item>
+<title>ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer?</title>
+<link>https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah</link>
+<guid isPermaLink="false">637b8c509e2a34f4bf248d2341542e8a908cb83583da606b30e0f8fe80454e24</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:22:26 +0000</pubDate>
+<description>Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.</description>
+</item>
+<item>
+<title>Transfer rumors, news: Liverpool make move for Barcelona's Balde</title>
+<link>https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde</link>
+<guid isPermaLink="false">3a0a57bfb1675e69c1fdb8bdf6cfe3db37c54c3ec1162cf28dc3dbf89e705742</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:22:26 +0000</pubDate>
+<description>Liverpool are looking to Barcelona again in an effort to boost their back line. Transfer Talk has the latest.</description>
+</item>
+<item>
+<title>Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks</title>
+<link>https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq</link>
+<guid isPermaLink="false">8957a820b893abaeba76b8afb2a269d5c02f4043d3b018ee65a024ff1f219705</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:03:50 +0000</pubDate>
+<description>How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.</description>
+</item>
+<item>
+<title>NBA buzz: Latest news, updates and intel for the season</title>
+<link>https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals</link>
+<guid isPermaLink="false">3d16a92ba71927dadf3153abab9b3ac424c3dec26bbc8abd617c883db94a7618</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:03:50 +0000</pubDate>
+<description>We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.</description>
+</item>
+<item>
+<title>NBA Christmas Day drip, led by LeBron James and Victor Wembanyama</title>
+<link>https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion</link>
+<guid isPermaLink="false">ad9c8af83ecf26417208ddf6ac390a861a0f347e470b4440cdaedef2ef0ddc3c</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:03:29 +0000</pubDate>
+<description>The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.</description>
+</item>
+<item>
+<title>Santa Doncic: Luka surprises Lakers' arena staff with Christmas note and gift card</title>
+<link>https://www.espn.com/nba/story/_/id/50879890/luka-doncic-lakers-staff-christmas-gift</link>
+<guid isPermaLink="false">df86707f6b4c4a753f563fc7ffc964f1453cc0e34892bea89b73ce4fe11bebdb</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:03:29 +0000</pubDate>
+<description>Though Doncic was unable to play in the Lakers' matchup against the 76ers, he made sure to show appreciation for the folks that make it all work.</description>
+</item>
+<item>
+<title>Who will win the NFC North? Best bets to take the division</title>
+<link>https://www.espn.com/espn/betting/story/_/id/50865388/nfl-bets-nfc-north-playoff-race-bears-lions-vikings</link>
+<guid isPermaLink="false">0d04ae2dcea07c6444adc72583aad8bfb7692a44b4a255c5021f76fd5ca5fdc5</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:01:20 +0000</pubDate>
+<description>Three weeks remain in the NFL regular season. Who will come out on top in the hotly contested NFC North?</description>
+</item>
+<item>
+<title>NBA awards watch: Is Giannis a good long shot bet for MVP? Acuff for ROY?</title>
+<link>https://www.espn.com/espn/betting/story/_/id/50868971/nba-awards-watch-mvp-rookie-year-2026-2027</link>
+<guid isPermaLink="false">e1634a1e2d77c4ee82f9e13869c227cb9b097b584444d15be931cc8e44ecd39f</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 14:01:20 +0000</pubDate>
+<description>Andre Snellings looks at the updated odds and explains which bets to make and which to avoid.</description>
+</item>
+<item>
+<title>Seahawks play Grinch, troll Rams multiple times after Christmas win</title>
+<link>https://www.espn.com/nfl/story/_/id/50882069/seahawks-troll-rams-christmas</link>
+<guid isPermaLink="false">6e510608df95589f8fdd5d1036f83a8b3b9f5d1f49a264dd6b6f007532f81673</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 13:03:15 +0000</pubDate>
+<description>The Seattle Seahawks made sure to rub salt in the Los Angeles Rams' wounds after a Christmas victory.</description>
+</item>
+<item>
+<title>Giants tear-jerker? 'Mr. Irrelevant' movie hits home</title>
+<link>https://www.espn.com/nfl/story/_/id/50869839/mr-irrelevant-new-york-giants-movie</link>
+<guid isPermaLink="false">03344ef610ac91d03258dbeab5039907d3d4f5e47ff5a7b27a40251569ea0aa6</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 13:03:15 +0000</pubDate>
+<description>Onetime New York Giants fullback and special-teamer John Tuggle is the subject of a new movie being released in theaters nationwide on Christmas Day.</description>
 </item>
 <item>
 <title>Alexander-Arnold linked with Bayern move - Saturday's gossip</title>
@@ -37,6 +467,60 @@
 <media:content url="https://i.guim.co.uk/img/media/7fc95924cb3f2346b172436743cc7ee5c97fc952/217_0_3949_3160/master/3949.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=090971c2f0a79223a28579d82c15ca47" medium="image"/>
 </item>
 <item>
+<title>The Premier League has a transfer market bubble ... and it's going to pop</title>
+<link>https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window</link>
+<guid isPermaLink="false">c10d9b88723285120612d4bb01eb969305a994a6d7966e4cf0a0c6d33d683923</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 08:40:20 +0000</pubDate>
+<description>Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.</description>
+</item>
+<item>
+<title>January transfer needs for all 20 Premier League teams</title>
+<link>https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams</link>
+<guid isPermaLink="false">0cc03c5f71b92681cd02d68fe1641a0d896fd7499e3f54d2c405d1770c568c87</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 08:40:20 +0000</pubDate>
+<description>The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?</description>
+</item>
+<item>
+<title>ESPN FC's favorite home, away and third kits from Premier League clubs</title>
+<link>https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits</link>
+<guid isPermaLink="false">cfb9b8f228ee0269cdd9e3ee194fe1c12d8c5d288ba8954db9dbefb6f30044ca</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 08:40:01 +0000</pubDate>
+<description>We voted on our favorite home, away and third kits from the biggest Premier League clubs to come up with ESPN's favorite shirts.</description>
+</item>
+<item>
+<title>Rating 2026's ugliest Christmas sweaters from top soccer teams</title>
+<link>https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026</link>
+<guid isPermaLink="false">28c6ef33766fb16af875a5194504da0c49edbdef667685f8c4da8ccc1b48955e</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 08:40:01 +0000</pubDate>
+<description>It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.</description>
+</item>
+<item>
+<title>How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub</title>
+<link>https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship</link>
+<guid isPermaLink="false">9d29c470a6dba220909577c1f2023b1fdfbe7a80256b032922d3b8bdb59c4104</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 08:39:51 +0000</pubDate>
+<description>Midfielder Jack McGlynn missed out on the USMNT's 2026 World Cup squad, but he tells ESPN how a move to Stoke City has reinvigorated his career.</description>
+</item>
+<item>
+<title>Hiring Martínez as USMNT coach is a big risk for these three reasons</title>
+<link>https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal</link>
+<guid isPermaLink="false">f04584514198bb767b5372cd7b8364e10781bb5700981ee6c6dd08fa8f78aeec</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 08:39:51 +0000</pubDate>
+<description>If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before.</description>
+</item>
+<item>
 <title>Celtic keen on Gannon-Doak loan return - gossip</title>
 <link>https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">8d6854d28c1efe6e78fb114b2e79dbfabea0d1fe6e32af741808e7a305cc1ddc</guid>
@@ -46,17 +530,6 @@
 <description>Celtic keen on temporary deal for Scotland winger and expected to bid for France-based midfielder...</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5258/live/14e04e70-0107-11f2-857b-116d6e26972c.png" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5258/live/14e04e70-0107-11f2-857b-116d6e26972c.png" medium="image"/>
-</item>
-<item>
-<title>How to follow the Premier League on the BBC this weekend</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">f834f6530cc8a23ece96971fe2119db7e8e19277cd0855c76696b251444353ac</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 08:39:06 +0000</pubDate>
-<description>Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg" medium="image"/>
 </item>
 <item>
 <title>Why Donnarumma is struggling - and what Man City should do</title>
@@ -103,6 +576,28 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg" medium="image"/>
 </item>
 <item>
+<title>Unlicensed betting sponsors to be banned from Premier League</title>
+<link>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">28e6e1df4521213d3f45f3c9fe84c1c6776fc2ed13267ae05091ead9ea9dbf74</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Sat, 26 Dec 2026 06:07:10 +0000</pubDate>
+<description>Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg" medium="image"/>
+</item>
+<item>
+<title>United in struggle: how Lausanne, another Ineos club, also sit rock bottom</title>
+<link>https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom</link>
+<guid isPermaLink="false">e1fff01245de95ba93ba8f5488671e13e4ae7e793b27ea57051ae769f2a7e068</guid>
+<source>The Guardian Football</source>
+<category>sports</category>
+<pubDate>Fri, 25 Dec 2026 22:30:04 +0000</pubDate>
+<description>Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swiss team that wear blue and white have earned a reputation for being a yo-yo club – and this season they are staring at relegation again. Ineos, which owns a 28.94% stake in Manchester United and runs football operations there, is in full control at the Tuilière, which opened three years after the petrochemical company’s 2017 purchase of the club – Jim Ratcliffe’s first investment in professional sport. Like United in the Premier League, Lausanne are bottom of the Swiss Super League at Christmas, five points adrift after one win in 18 fixtures. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=273d95d900fee62869118a5f2f148da1" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=273d95d900fee62869118a5f2f148da1" medium="image"/>
+</item>
+<item>
 <title>66 goals in 10 games - the most remarkable day in English football history?</title>
 <link>https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">7d6b19b252146b1130502582c0fd02205fbb28eb0027143a3237f9ef95760f53</guid>
@@ -112,17 +607,6 @@
 <description>If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg" medium="image"/>
-</item>
-<item>
-<title>‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield</title>
-<link>https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield</link>
-<guid isPermaLink="false">0d5e4a5e088849e25056320dda61b2f48982fe0bff91dcc693a80841459351b8</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Fri, 25 Dec 2026 12:00:52 +0000</pubDate>
-<description>Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was deployed at right-back in Liverpool’s win against Tottenham on Saturday , captaining the team in the absence of Virgil van Dijk, who is expected to be missing again at Hull on Boxing Day with a knee problem. The Hungary captain was shifted into defence several times by Arne Slot last season but had kept his favoured midfield role under Iraola. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fe4411cfe7b0b8cffa8d088812db8219" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fe4411cfe7b0b8cffa8d088812db8219" medium="image"/>
 </item>
 <item>
 <title>How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge</title>
@@ -136,15 +620,15 @@
 <media:content url="https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1b97cdab0bbf9797fe22985cb8ad4b4" medium="image"/>
 </item>
 <item>
-<title>Aaron Ramsey is Bristol City’s top target after impressive start to managerial career</title>
-<link>https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford</link>
-<guid isPermaLink="false">0c41abbf912d088337037254ec6038b708fc0776d10689e55c7754e60311d28c</guid>
+<title>‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far</title>
+<link>https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far</link>
+<guid isPermaLink="false">be500300e485f29ca4186f725712fc6b26397799878c6faaf6276eb5ff602714</guid>
 <source>The Guardian Football</source>
 <category>sports</category>
-<pubDate>Fri, 25 Dec 2026 08:00:49 +0000</pubDate>
-<description>Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United to second in League One in his first full-time management post since retiring as a player. The former Arsenal midfielder, who turns 36 on Boxing Day, also had a three-game spell in caretaker charge of his boyhood club, Cardiff City, at the end of the 2024-25 season. Oxford would be due compensation for Ramsey, who was appointed in June. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/28182ef6ffed5b46aa965baca1b977b1e988f76a/1008_154_1831_1465/master/1831.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee248789498599cd78d9a5d2fe12c63c" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/28182ef6ffed5b46aa965baca1b977b1e988f76a/1008_154_1831_1465/master/1831.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee248789498599cd78d9a5d2fe12c63c" medium="image"/>
+<pubDate>Fri, 25 Dec 2026 08:00:48 +0000</pubDate>
+<description>The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are costing us. David Raya, Gabriel Magalhães, Declan Rice and Martin Ødegaard have shone as usual, but when even they are making occasional glaring errors you can’t help wonder whether fatigue or complacency is beginning to take a toll. Bernard Azulay onlinegooner.com ; @GoonerN5 Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8903ae5d55caa2aabb715eaa70a012a2" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8903ae5d55caa2aabb715eaa70a012a2" medium="image"/>
 </item>
 <item>
 <title>Who will be football's winners and losers in 2027? BBC Sport predictions</title>
@@ -169,6 +653,15 @@
 <media:content url="https://i.guim.co.uk/img/media/8064d72b8906ec78c5c306a8ea0e8443f01788c4/0_0_4868_3895/master/4868.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2f4d954cc23a4a2b771c30630e8807fc" medium="image"/>
 </item>
 <item>
+<title>Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?</title>
+<link>https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona</link>
+<guid isPermaLink="false">e938f9e7c5d7def8bffabd5eb0eb346131ffd374a82814e83ccfea27b370231a</guid>
+<source>ESPN Soccer</source>
+<category>sports</category>
+<pubDate>Thu, 24 Dec 2026 18:56:38 +0000</pubDate>
+<description>Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.</description>
+</item>
+<item>
 <title>'It's all emotions' - Hampden upset clouds Edinburgh derby calls</title>
 <link>https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">c4357db146d6dcd9a85bb519d6b9611c52951fbaee976574dfcc13afb6bda8fe</guid>
@@ -180,48 +673,67 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec37/live/29782f90-ff8d-11f1-9dfe-497ae87e6995.jpg" medium="image"/>
 </item>
 <item>
-<title>'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">1429f1e63b16ab483ac84b40a12ea07550422b960b05f8df5413d711e028edb0</guid>
-<source>BBC Football</source>
+<title>Power Rankings: Texas moves up following stacked weekend</title>
+<link>https://www.espn.com/womens-college-basketball/story/_/id/50853611/womens-basketball-2026-2027-power-rankings-texas</link>
+<guid isPermaLink="false">654c104c9c87dc919b74c5133f1b1047934aafdb69db053d6c59b4e604138b0f</guid>
+<source>ESPN Top News</source>
 <category>sports</category>
-<pubDate>Thu, 24 Dec 2026 16:25:39 +0000</pubDate>
-<description>Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg" medium="image"/>
+<pubDate>Thu, 24 Dec 2026 16:20:20 +0000</pubDate>
+<description>Following a weekend filled with marquee matchups, here's how our top 16 teams changed.</description>
 </item>
 <item>
-<title>Buoyant Boro, Moylan &amp; Morrison excel - Parkin's half-term Championship report</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">83370820e141c4f56a4c51be574ed3bb3971293d863c8f37bf96dccc71cff8fc</guid>
-<source>BBC Football</source>
+<title>Bracketology: The UConn seeding conundrum</title>
+<link>https://www.espn.com/espn/feature/story/_/id/30423107/ncaa-women-bracketology-2027-women-college-basketball-projections</link>
+<guid isPermaLink="false">e0003c5d96dbedd94b83437f94dce5dfc2a4dbb37cdcf53e181ee54d64090337</guid>
+<source>ESPN Top News</source>
 <category>sports</category>
-<pubDate>Thu, 24 Dec 2026 15:38:55 +0000</pubDate>
-<description>Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png" medium="image"/>
+<pubDate>Thu, 24 Dec 2026 16:20:20 +0000</pubDate>
+<description>UConn's schedule may have saved its seeding, which also may not improve as it transitions to Big East play.</description>
 </item>
 <item>
-<title>Sutton's predictions v Everything Everything drummer Michael Spearman</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">473f81e8b3931d09b611d74967e500e899d3224539579c23c27e2f77bd1aeec2</guid>
-<source>BBC Football</source>
+<title>A 12-player blockbuster? Cy Young signings? Ranking the biggest MLB Christmas week moves</title>
+<link>https://www.espn.com/mlb/story/_/id/47391685/mlb-offseason-2025-26-rankings-biggest-christmas-week-trades-signings-yamamoto-mcgwire-zito</link>
+<guid isPermaLink="false">96fb1e10d137d57f422a0d6ac9e9dc2532f6cc9beda86e50f16b6b1bcaa01198</guid>
+<source>ESPN Top News</source>
 <category>sports</category>
-<pubDate>Thu, 24 Dec 2026 13:56:24 +0000</pubDate>
-<description>BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png" medium="image"/>
+<pubDate>Thu, 24 Dec 2026 13:51:49 +0000</pubDate>
+<description>Who says the baseball offseason slows down for the holidays? Let's remember some free agent signings and trades.</description>
 </item>
 <item>
-<title>Barry to remain with England as Ipswich move off</title>
-<link>https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">438d3a60e9510d4b7b31d0924248f89812af45259eec219d1d231125ecfe2d2e</guid>
-<source>BBC Football</source>
+<title>MLB aggrieved fan index: The 10 fanbases in 2026 that have the right to be most frustrated</title>
+<link>https://www.espn.com/mlb/story/_/id/50819529/frustrated-fanbases-yankees-phillies-mets-giants</link>
+<guid isPermaLink="false">b6fd7d53f30adbfd3b3aac82b03893024b480403f340a34839f6dde8c03efc70</guid>
+<source>ESPN Top News</source>
 <category>sports</category>
-<pubDate>Thu, 24 Dec 2026 12:59:24 +0000</pubDate>
-<description>Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg" medium="image"/>
+<pubDate>Thu, 24 Dec 2026 13:51:49 +0000</pubDate>
+<description>Who has reason for jeer this holiday season? We break down which teams' fans have the most right to be mad.</description>
+</item>
+<item>
+<title>Kentucky returns for the final Power Rankings of 2026</title>
+<link>https://www.espn.com/mens-college-basketball/story/_/id/50867410/mens-college-basketball-power-rankings-kentucky</link>
+<guid isPermaLink="false">69c45d5ea9e7962808be686a73c5f5973512ceaaa720530724bdde89414ebe1a</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Thu, 24 Dec 2026 13:22:30 +0000</pubDate>
+<description>The Wildcats are back in the Power Rankings after a pre-holiday break hot streak.</description>
+</item>
+<item>
+<title>Bracketology: Houston, Arizona -- even Baylor! -- have the Big 12 thriving</title>
+<link>https://www.espn.com/espn/feature/story/_/page/bracketology/ncaa-bracketology-2027-march-madness-men-field-predictions</link>
+<guid isPermaLink="false">40864b86e22eb6de4313bb72b1ac447b51f873ecba0460cc312c68a7a47ce69a</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Thu, 24 Dec 2026 13:22:30 +0000</pubDate>
+<description>There's a lot to like about the Big 12's chances, from top-liners and title contenders to the lowest seeds.</description>
+</item>
+<item>
+<title>Third TGL season starts Sunday with Woods, McIlroy and others in action</title>
+<link>https://www.espn.com/golf/story/_/id/50858957/third-tgl-season-tiger-woods-rory-mcilroy-others-action</link>
+<guid isPermaLink="false">800250d65e0ae884d7e25f853d9dce0ed70c2b38831c925c498ab7a05db911ef</guid>
+<source>ESPN Top News</source>
+<category>sports</category>
+<pubDate>Thu, 24 Dec 2026 13:15:03 +0000</pubDate>
+<description>The season opens with Boston Common Golf vs. Motor City GC (1 p.m. ET, ESPN), followed by Jupiter Links GC vs. Los Angeles GC (3 p.m. ET, ABC).</description>
 </item>
 <item>
 <title>Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’</title>
@@ -235,17 +747,6 @@
 <media:content url="https://i.guim.co.uk/img/media/b472e0a9dcfdeca96c1257d5569466af850f8a8a/2025_907_3270_2616/master/3270.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e8c440f3353873d305de0b12c3f69e8e" medium="image"/>
 </item>
 <item>
-<title>Quiz: Can you guess our EFL festive footballers XI?</title>
-<link>https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">3cc0a77ebb1997b7fb7788714f1bd30fc8c965d7121dbb8a234b23fa088ec323</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 12:12:02 +0000</pubDate>
-<description>Can you guess our EFL Festive Footballer XI?</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg" medium="image"/>
-</item>
-<item>
 <title>Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis</title>
 <link>https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer</link>
 <guid isPermaLink="false">81bba07e1b56a7e6a4823a1b4e99e6c658763a2b02adf05f4cf9c0b455716bc2</guid>
@@ -255,28 +756,6 @@
 <description>Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson told the club’s website in advance of the Boxing Day game at West Ham: “Before anything else, I want to send my very best wishes to Philippe and his family. His health is what matters most, and we are all behind him. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d1d990541e811cadea23f0def36c4062" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d1d990541e811cadea23f0def36c4062" medium="image"/>
-</item>
-<item>
-<title>Liverpool favour Fajardo as new technical director</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">c6ec69ada48f5b89a2948db58241f491c9b2c3fba0250fb751d4284548d999aa</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 12:01:03 +0000</pubDate>
-<description>Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg" medium="image"/>
-</item>
-<item>
-<title>Norwich appoint Tomasson head coach in Clement's absence</title>
-<link>https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">fcdf8059ee16d4b5bd3726db4e248ed792c8541dd62d0612f99384fddba88a74</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 12:00:35 +0000</pubDate>
-<description>Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg" medium="image"/>
 </item>
 <item>
 <title>Brazil dream turns to nightmare for crisis-hit Indian football</title>
@@ -301,17 +780,6 @@
 <media:content url="https://i.guim.co.uk/img/media/68d949f1414ee31d6d08350481dfc4b0ebb80629/253_79_2949_2360/master/2949.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=184698d67621d4886716eed38b3b1d26" medium="image"/>
 </item>
 <item>
-<title>'Right place for me' - winger Gassama extends Rangers stay</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">610e4d8a89ea282f38d069e209ad4ef32939f9ff9caf10d58f877fe6e4e20234</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 10:04:16 +0000</pubDate>
-<description>Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg" medium="image"/>
-</item>
-<item>
 <title>Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026</title>
 <link>https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics</link>
 <guid isPermaLink="false">17d868d5b1eef8d0d9c2e60e902f63dbc28fba5509ff0da11135810b769d5539</guid>
@@ -321,17 +789,6 @@
 <description>Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them are positive. Here’s a look at five for the Premier League in 2026. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/4e0a28624683ea35ca58c9f7fe2c337746f41f02/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=253d847221ce8179a2040407006ce8fa" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/4e0a28624683ea35ca58c9f7fe2c337746f41f02/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=253d847221ce8179a2040407006ce8fa" medium="image"/>
-</item>
-<item>
-<title>Have Arsenal been underwhelming? Three big questions for the Premier League leaders</title>
-<link>https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta</link>
-<guid isPermaLink="false">7ccdcd5faf3f246076b32db4c66624f755476448720d3bb01ca66260ebe192c5</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Thu, 24 Dec 2026 10:00:03 +0000</pubDate>
-<description>The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, Mikel Arteta and his players are seemingly strolling to a second successive title. So why does it all feel so underwhelming? Now that the Pep Guardiola and Jürgen Klopp eras in the Premier League are over, Arteta is English soccer’s most formidable managerial force. His Arsenal team are setting the standard and it’s difficult to imagine any other league rival getting close to them in the near future. Not since the Invincibles season more than two decades ago have the Gunners been in such a position. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/b66e2dd2242fa409a62dc20182415caf66f851c9/0_0_4171_3336/master/4171.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5a285369d0abe9da0ace2b7a68314e88" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/b66e2dd2242fa409a62dc20182415caf66f851c9/0_0_4171_3336/master/4171.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5a285369d0abe9da0ace2b7a68314e88" medium="image"/>
 </item>
 <item>
 <title>The 100 best male footballers 2026: what we learned from the data</title>
@@ -389,50 +846,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png" medium="image"/>
 </item>
 <item>
-<title>Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54</title>
-<link>https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54</link>
-<guid isPermaLink="false">290cabfcc7a6607bd1cb05eaeceab922e7aac364a898fd9b9aced4cbfd69bb97</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 23:26:01 +0000</pubDate>
-<description>Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver condition, in September 2023, before learning in August 2024 that he had stage four bile duct cancer. Tributes poured in from across English football following the news, led by West Brom, where he spent the defining years of his career. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/ac264c354e74f087d86c6b2f785c41237146353a/0_0_1511_1208/master/1511.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52ddbc2e1b33fd74314b1649b63f7f07" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/ac264c354e74f087d86c6b2f785c41237146353a/0_0_1511_1208/master/1511.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52ddbc2e1b33fd74314b1649b63f7f07" medium="image"/>
-</item>
-<item>
-<title>West Brom 'great escape' hero Hoult dies aged 54</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">ce899230950ab5b97961c61f96769c232868553d35ffb51382ca39d159fbf703</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 21:14:42 +0000</pubDate>
-<description>West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg" medium="image"/>
-</item>
-<item>
-<title>Ronaldo scores 992nd goal as Al-Nassr win Super Cup</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">deacf38e93d1580c74477e2ec6039d8f44b8480b3610245b3390764d8d538c3d</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 19:20:34 +0000</pubDate>
-<description>Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg" medium="image"/>
-</item>
-<item>
-<title>Cody Gakpo divides opinion but he is an effective player for Liverpool</title>
-<link>https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player</link>
-<guid isPermaLink="false">eb71a34a93ee175f552afc101221ea2f92b99e244b3b9d41a4ba9e48801eacf0</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 19:00:40 +0000</pubDate>
-<description>The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s side. Yet this is a player Liverpool reportedly tried to sell in the summer. Gakpo has never seemed like a main character at Anfield, often being a useful partner to higher profile attackers and producing a steady stream of goals rather than a significant number of them. He managed an impressive 18 goals in 49 games in all competitions in 2024-25, with a shot conversion rate of 20.5%, helping Liverpool to win the Premier League title. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8baabfd096748969234f3798ecf3f44b" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8baabfd096748969234f3798ecf3f44b" medium="image"/>
-</item>
-<item>
 <title>Who is in Ballon d'Or contention at halfway point?</title>
 <link>https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">43d02b581c99fcfe4f52adbb50bb66d24ff9d93ec5774caab065914195c7c23f</guid>
@@ -442,17 +855,6 @@
 <description>We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg" medium="image"/>
-</item>
-<item>
-<title>Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing</title>
-<link>https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing</link>
-<guid isPermaLink="false">020c3ba937b092d23e34a9c2015c46eacc5a58fbdad9b9ad99d7ae92b5b599a8</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 13:05:42 +0000</pubDate>
-<description>34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and stabbing his cousin during an argument. The 34-year-old former winger was found guilty by an Amsterdam court in 2024 of helping to smuggle 1,363kg (3,000lb) of cocaine from Brazil in 2020. The Amsterdam court of appeal sentenced him to seven years in prison for the drug trafficking offence, one year more than the six-year sentence handed down in February 2024, ruling that his “criminal involvement” had been proven. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/7767de23c5e80efedb7e345dfc2ef2c89fc61a4c/363_0_3568_2855/master/3568.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9a4be5edd5d9a4d2a8761f2b7c970242" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/7767de23c5e80efedb7e345dfc2ef2c89fc61a4c/363_0_3568_2855/master/3568.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9a4be5edd5d9a4d2a8761f2b7c970242" medium="image"/>
 </item>
 <item>
 <title>‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini</title>
@@ -486,28 +888,6 @@
 <description>Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg" medium="image"/>
-</item>
-<item>
-<title>'What happened to us can happen today' - Man Utd's relegation warning</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">714e624155fa8a55a66b8e5827386f7d7a669dc9190e7dd2e352ed0cef1ea20c</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 06:57:24 +0000</pubDate>
-<description>Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg" medium="image"/>
-</item>
-<item>
-<title>After review: a clear and obvious history of football’s first decade with VAR</title>
-<link>https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var</link>
-<guid isPermaLink="false">44f1ab1bcfbce550a6ffb67d043793de9846034f6dd3fad1c51a3e390538436d</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Wed, 23 Dec 2026 06:00:25 +0000</pubDate>
-<description>From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International Football Association Board (Ifab), football’s rule-making body, authorised trials of video refereeing technology. It allowed officials to assess “clear errors in match-changing situations” across four areas: goals, penalties, red cards and cases of mistaken identity. The Dutch football association (KNVB), longtime enthusiasts for the technology, ran the first trial during a friendly between PSV and FC Eindhoven in July. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/75c8eaf64ae22c5bb16dc5c861004b8a662b0132/645_0_4093_3275/master/4093.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b7445c002027ba7629292b43e6a03d24" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/75c8eaf64ae22c5bb16dc5c861004b8a662b0132/645_0_4093_3275/master/4093.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b7445c002027ba7629292b43e6a03d24" medium="image"/>
 </item>
 <item>
 <title>Ruiz leaves Brighton after only four months</title>
@@ -708,17 +1088,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg" medium="image"/>
 </item>
 <item>
-<title>Manchester United, take heart: the teams bottom on Christmas Day who beat the drop</title>
-<link>https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league</link>
-<guid isPermaLink="false">2a1cbc818f041f7025c9f4c848a858aafa5e3e2bb4b015602527c9a276fdab17</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Mon, 21 Dec 2026 19:15:27 +0000</pubDate>
-<description>Only four clubs in United’s dire position have escaped relegation – and this is how they did it Manchester United fans, do you want the good news or the bad news? Well, the latter is that only four teams loitering at the bottom of the Premier League table at Christmas have avoided relegation. The good news is that all four of those plucky teams had 10 points on Christmas Day – and you have 11. So there’s hope! Here is a recap of those four survival stories, which Mauricio Pochettino could perhaps pin to the dressing‑room wall for United’s clash against Nottingham Forest on Sunday. Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/55ef698d944826b36ec03e8f4c650d837730b5dc/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6c31a54acbf0a6d58f752066ced3b872" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/55ef698d944826b36ec03e8f4c650d837730b5dc/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6c31a54acbf0a6d58f752066ced3b872" medium="image"/>
-</item>
-<item>
 <title>BBC Women's Football Weekly</title>
 <link>https://www.bbc.co.uk/sounds/play/m00362gj?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">b1471c7460e0353e0dec988ed99fb84e6779d96cc04dc1fc4880dc4f032cef6f</guid>
@@ -807,17 +1176,6 @@
 <media:content url="https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e32115d6ce210a898da69ae652ad1a8f" medium="image"/>
 </item>
 <item>
-<title>'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision</title>
-<link>https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">3bb0654c3938e6bad7ad25acad70057a222d89f543d3b4be9998b9a7561073e3</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Mon, 21 Dec 2026 00:00:44 +0000</pubDate>
-<description>Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United defender was looking to go to ground in anticipation of the contact from the Arsenal centre half.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg" medium="image"/>
-</item>
-<item>
 <title>Man Utd players need to acknowledge relegation battle - Rooney</title>
 <link>https://www.bbc.co.uk/sport/football/videos/cm4ggdll5g5do?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">6ad2bfdf85400390f279f3df118fd7f603ce46bd5eb320cda204886d9f28a1d8</guid>
@@ -838,17 +1196,6 @@
 <description>Manchester City's Beth Mead and Arsenal's Alessia Russo are among the goalscorers in matchweek 13, as the Women's Super League signs off for the winter break.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/723d/live/7affde80-fcc2-11f1-b462-6bbda1ac84cb.jpg" medium="image"/>
-</item>
-<item>
-<title>State of play as European football enters winter break</title>
-<link>https://www.bbc.co.uk/sport/football/articles/c6800ekrn2j1o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">be2087d83f24cddf5228e020715af02ebacbf81729fe0cee072d2b6c57ef8a20</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Sun, 20 Dec 2026 22:18:55 +0000</pubDate>
-<description>As many of Europe's top leagues pause for a winter break, BBC Sport looks at the state of play across the continent.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg" medium="image"/>
 </item>
 <item>
 <title>Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay</title>
@@ -882,17 +1229,6 @@
 <description>Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four points.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da5a/live/46eb7f30-fc83-11f1-83aa-1be806eb3ef7.jpg" medium="image"/>
-</item>
-<item>
-<title>Arsenal sweep past Charlton for third win in a row under Clarke-Reed</title>
-<link>https://www.bbc.co.uk/sport/football/videos/ckx22e43vdl7o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">19caf545dfdc85814c4eb0bf6370d38c2c0744fcf442dc44737644ec0fafc93a</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Sun, 20 Dec 2026 17:58:24 +0000</pubDate>
-<description>Arsenal make it three wins from three under interim boss Melissa Clarke-Reed, defeating Charlton 3-0 in their final Women's Super League match before the winter break.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0c2/live/02591b00-fc85-11f1-857b-116d6e26972c.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0c2/live/02591b00-fc85-11f1-857b-116d6e26972c.jpg" medium="image"/>
 </item>
 <item>
 <title>Xaver Schlager: ‘We train our body every day but we should also train our mind’</title>
