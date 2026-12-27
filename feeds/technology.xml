@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Apple brings blind boxes to Japan’s New Year sale with six AirTag cases</title>
+<link>https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box</link>
+<guid isPermaLink="false">04f05981a323002d1c90d7edfd66f223bafc75372333739ec543526fedee8db4</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Sun, 27 Dec 2026 04:47:59 +0000</pubDate>
+<description>Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600" medium="image"/>
+</item>
+<item>
 <title>Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry</title>
 <link>https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on</link>
 <guid isPermaLink="false">1b34e09c19c51dc20f2c3dfb4783f8bfa92a01d2f0f1ebe89c0ad99020466747</guid>
@@ -439,17 +450,6 @@
 <media:content url="https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg" medium="image"/>
 </item>
 <item>
-<title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
-<link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change</link>
-<guid isPermaLink="false">f25f67a2da13a4bcaba38982b83bc471ac908d0eea935ec38e5b1236aade7d73</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
-<description>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</description>
-<enclosure url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" medium="image"/>
-</item>
-<item>
 <title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
 <link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use</link>
 <guid isPermaLink="false">aa2d3172dc2dfba8415ecf152112224c3faac3407b4e336d235cfab5b90cf84c</guid>
@@ -459,6 +459,17 @@
 <description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
 <enclosure url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" medium="image"/>
+</item>
+<item>
+<title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
+<link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change</link>
+<guid isPermaLink="false">f25f67a2da13a4bcaba38982b83bc471ac908d0eea935ec38e5b1236aade7d73</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
+<description>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</description>
+<enclosure url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" medium="image"/>
 </item>
 <item>
 <title>You’ll Need to Update Your Phone More Often Now</title>
@@ -1806,17 +1817,6 @@
 <media:content url="https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png" medium="image"/>
 </item>
 <item>
-<title>The Waymo Wars Are Just Beginning</title>
-<link>https://www.wired.com/story/expired-tired-wired-uber-robotaxi</link>
-<guid isPermaLink="false">2b82a53eebae319c829f0dde76907f97379a7787e720010021dac6bea158d3ea</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
-<description>This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.</description>
-<enclosure url="https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg" medium="image"/>
-</item>
-<item>
 <title>The Internet Is Barreling Toward Cyber-Conflict ‘Hell’</title>
 <link>https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet</link>
 <guid isPermaLink="false">2fc406544d631c4bfdcb619860286ab9969fbbd0489eb13c71942fa073461bd0</guid>
@@ -1826,6 +1826,17 @@
 <description>In 2026, all-out cyber conflict became not just a future to fear but a very present reality. Welcome to the “Clockwork Orange” internet.</description>
 <enclosure url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1b044aee22e44273dd0848/master/pass/Security_Welcome%20to%20the%20%E2%80%98Clockwork%20Orange%E2%80%99%20Internet.jpg" medium="image"/>
+</item>
+<item>
+<title>The Waymo Wars Are Just Beginning</title>
+<link>https://www.wired.com/story/expired-tired-wired-uber-robotaxi</link>
+<guid isPermaLink="false">2b82a53eebae319c829f0dde76907f97379a7787e720010021dac6bea158d3ea</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 23 Dec 2026 11:00:00 +0000</pubDate>
+<description>This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.</description>
+<enclosure url="https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b230a3c10addacf3aedd322/master/pass/Waymo%20wars%20final.jpg" medium="image"/>
 </item>
 <item>
 <title>Bose Lifestyle Ultra Speaker Review: Modern Makeover</title>
@@ -3056,16 +3067,5 @@
 <description>Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission . more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28</title>
-<link>https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad</link>
-<guid isPermaLink="false">9f835b4cb9ea39a41b631b8a49eab953fd6c14614b9ba42211b2749a83ab1f1d</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 17:17:42 +0000</pubDate>
-<description>iPhone Duo has been a wonderful phone to use , but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the software side of things, though, there’s a handful of things I’d like to see Apple improve on. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 </channel></rss>
