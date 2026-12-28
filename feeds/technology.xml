@@ -4,6 +4,105 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups</title>
+<link>https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html</link>
+<guid isPermaLink="false">fe5e5d7699d51489a637dade5c2e1eea8803a5da7fb7b01dda44a88100a46601</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 05:46:55 +0000</pubDate>
+<description>A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg" medium="image"/>
+</item>
+<item>
+<title>Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved</title>
+<link>https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html</link>
+<guid isPermaLink="false">c9236509423e6aa4a46ed0621d40f396762b17738c93c72b067b63f230642332</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 04:34:56 +0000</pubDate>
+<description>An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg" medium="image"/>
+</item>
+<item>
+<title>Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled</title>
+<link>https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html</link>
+<guid isPermaLink="false">7554ecbe47e372d1516c610cdbfb08a7076ab168f093c008027abe195b52a444</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 04:16:20 +0000</pubDate>
+<description>A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg" medium="image"/>
+</item>
+<item>
+<title>Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public</title>
+<link>https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html</link>
+<guid isPermaLink="false">6b6899539012a11970f6d81c177291e577782929bc0b6207f05af69f700aa7ad</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 03:49:24 +0000</pubDate>
+<description>Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg" medium="image"/>
+</item>
+<item>
+<title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</title>
+<link>https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html</link>
+<guid isPermaLink="false">a7016433e97b5adcb89b71e2b639ad01685f9e258143e5945693b2b4137d6e77</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 03:04:29 +0000</pubDate>
+<description>Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg" medium="image"/>
+</item>
+<item>
+<title>Is there room in the Mac desktop lineup for an even cheaper model?</title>
+<link>https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo</link>
+<guid isPermaLink="false">8cb42b03f32219d32b3c608c2a3094b537bc6248ef646e1f4f9b3e2fdea40854</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 02:39:52 +0000</pubDate>
+<description>When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of storage. It was an incredible deal for any Apple computer. Now, because of the memory crisis, the M6 Mac mini starts at $899 for the same amount of storage and memory. It’s unfortunately no longer a great value. Could Apple fix that? more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve</title>
+<link>https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes</link>
+<guid isPermaLink="false">5181551f1efcd431dfcd4b755d356d709787ee62d6a62380639524f87c015156</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 02:25:44 +0000</pubDate>
+<description>Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>The purpose of the four colored dots button on your Samsung remote</title>
+<link>https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose</link>
+<guid isPermaLink="false">7e1176d9f2fa30b1ca0d35cdd2d65c7fac594535390a030cec42abf377f40f29</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 02:15:00 +0000</pubDate>
+<description>Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" medium="image"/>
+</item>
+<item>
+<title>The One UI 9 features missing from the Samsung Galaxy S24 Ultra</title>
+<link>https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra</link>
+<guid isPermaLink="false">379908904e488ee11a4351de2a57dc2f5bc832ad76dfae490e9708ce2c1fce39</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Mon, 28 Dec 2026 01:30:00 +0000</pubDate>
+<description>Despite having the hardware capabilities, the S24 isn't getting several of the new features.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/l-intro-1797089613.jpg" medium="image"/>
+</item>
+<item>
 <title>The sound system setup mistakes you do not want to make</title>
 <link>https://www.engadget.com/2354144/sound-system-setup-mistakes</link>
 <guid isPermaLink="false">1afb0c2feb41a7c32cbb474c3b12ab3728c69bbec73ee123bee36827116ea619</guid>
@@ -258,28 +357,6 @@
 <description>A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.</description>
 <enclosure url="https://www.engadget.com/img/gallery/6-of-the-biggest-issues-with-buying-digital-only-ps5-and-xbox-consoles/l-intro-1796927060.jpg" type="image/jpeg"/>
 <media:content url="https://www.engadget.com/img/gallery/6-of-the-biggest-issues-with-buying-digital-only-ps5-and-xbox-consoles/l-intro-1796927060.jpg" medium="image"/>
-</item>
-<item>
-<title>This annoying MacBook Pro desktop feature has an easy fix</title>
-<link>https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop</link>
-<guid isPermaLink="false">48650589250dab8da0a515b08f6a87dbc1e97ce865432a9f66b75a36b54faa5a</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-<description>By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.</description>
-<enclosure url="https://www.engadget.com/img/gallery/this-annoying-macbook-pro-desktop-feature-has-an-easy-fix/l-intro-1797922158.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/this-annoying-macbook-pro-desktop-feature-has-an-easy-fix/l-intro-1797922158.jpg" medium="image"/>
-</item>
-<item>
-<title>Which Android phones are most similar to the Nothing Phone 4a Pro?</title>
-<link>https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro</link>
-<guid isPermaLink="false">5460d501d88df80d5f5defc65ef674acb460dfdc859469767f595eb66fc67f2e</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 18:45:00 +0000</pubDate>
-<description>Nothing's Phone 4a Pro circles the $500 price point, but what are your other options?</description>
-<enclosure url="https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-nothing-phone-4a-pro/l-intro-1797417983.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-nothing-phone-4a-pro/l-intro-1797417983.jpg" medium="image"/>
 </item>
 <item>
 <title>Vodafone says cyberattack affected ‘limited information about some customers’</title>
@@ -2937,17 +3014,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More</title>
-<link>https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html</link>
-<guid isPermaLink="false">d25667245801918d64180c7937bf29f3dbda143a227ce3dc568f5d1975d203fb</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 15:10:41 +0000</pubDate>
-<description>Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg" medium="image"/>
-</item>
-<item>
 <title>Apple Photos could soon get another app redesign, here’s what it looks like</title>
 <link>https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like</link>
 <guid isPermaLink="false">1be2af93456e2a22c530102ac2ca849f50b4d61625362bcc1cac985283def8e0</guid>
@@ -2992,28 +3058,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Open-Ai-Skydive-costs-and-risks.webp?w=1600" medium="image"/>
 </item>
 <item>
-<title>Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer</title>
-<link>https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html</link>
-<guid isPermaLink="false">2d8286c6ac5c37eb924929bf2d7901e23f87985937d25cfe0d7564d2554251fb</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 12:29:54 +0000</pubDate>
-<description>Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg" medium="image"/>
-</item>
-<item>
-<title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
-<link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
-<guid isPermaLink="false">bf4cbc5b8cc44b00e091dbe9c44cf842f4bc96302c1af6d59d21cce5c1731ed8</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 12:21:36 +0000</pubDate>
-<description>Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg" medium="image"/>
-</item>
-<item>
 <title>Halide developer weighs in on whether the iPhone Duo cameras are good enough</title>
 <link>https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough</link>
 <guid isPermaLink="false">25818609cd63c4cbeec64232f1d0345464d31f77c285a2464ccd91fef22e574d</guid>
@@ -3023,49 +3067,5 @@
 <description>One of the biggest compromises you have to make when choosing the iPhone Duo over the iPhone 18 Pro are the photographic ones. You’d expect the developer of Halide to be particularly critical of these, but Ben Sandofsky’s photographic review of the device is rather balanced, including pointing out a couple of areas where the iPhone Duo wins out … more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps</title>
-<link>https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</link>
-<guid isPermaLink="false">295a25a62ac8a25985c8c870bc1a6202d8b8e8c2f18da56861f5248b0728e1fe</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:30:25 +0000</pubDate>
-<description>Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg" medium="image"/>
-</item>
-<item>
-<title>Your Post-Quantum Migration Needs Five Deadlines</title>
-<link>https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html</link>
-<guid isPermaLink="false">e8f9bf2ae1bbb7c2e25dce2f8690a7f43786c8010221fca97308c70f084e5ba2</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Mon, 21 Dec 2026 11:30:00 +0000</pubDate>
-<description>Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg" medium="image"/>
-</item>
-<item>
-<title>Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards</title>
-<link>https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on</link>
-<guid isPermaLink="false">3dc8c34d2f65e99828f391374ddd97f23549ccb111d870340719ea0e146399ef</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 23:40:00 +0000</pubDate>
-<description>iPhone Duo, because of its shorter form factor, doesn’t work with most MagSafe accessories on the market. Belkin, along with many other accessory makers, have started producing accessories made for the iPhone Duo, and today we’ll be looking at their MagSafe wallet . more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04470-2048x1024.jpg.jpeg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04470-2048x1024.jpg.jpeg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>These are the best MacBook deals right now: December 2026 Buyer’s Guide</title>
-<link>https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026</link>
-<guid isPermaLink="false">84122f9fdcf8a27898f45ed0e160874667754b6065975947ff3cfca1f1b750cd</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Sun, 20 Dec 2026 22:21:43 +0000</pubDate>
-<description>In recent years, Macs had been getting more and more affordable. Cheaper starting points, more memory and storage per dollar, and the introduction of MacBook Neo. For the first time, Apple had started to become one of the best values on the market. While Apple did drastically increase its prices earlier this year as a result of the ongoing memory shortage, we’re starting to finally see some pricing improvements, down from the initial sting. For the holiday season, we’re seeing some of the best discounts in quite some time. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-top-down.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-top-down.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 </channel></rss>
