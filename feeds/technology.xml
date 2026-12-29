@@ -4,6 +4,123 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>CISA confirms SonicWall auth bypass now exploited in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks</link>
+<guid isPermaLink="false">ff2e8fa86f463bbfd5f44d6867864f7ffb94bd73a30337ecb7ffb02d431b0eed</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 09:16:32 +0000</pubDate>
+<description>The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]</description>
+</item>
+<item>
+<title>Citrix discloses breach, urges customers to rotate credentials</title>
+<link>https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach</link>
+<guid isPermaLink="false">04e6f5c442c7d68edb860459418487c4edf83970ba1d23b429bd5bc058bf5841</guid>
+<source>BleepingComputer</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 08:14:58 +0000</pubDate>
+<description>Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]</description>
+</item>
+<item>
+<title>Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html</link>
+<guid isPermaLink="false">342f77946780c1c80571b029dac980be1121ec87fce42b0d90f0095aaacdee3f</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 07:50:25 +0000</pubDate>
+<description>A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg" medium="image"/>
+</item>
+<item>
+<title>Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers</title>
+<link>https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html</link>
+<guid isPermaLink="false">456897b9712a47f61416af4fd0e4a00dc6c1ee5514b82041ff5e113b6434ccf7</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 04:18:04 +0000</pubDate>
+<description>Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPxaUQOIcWFYmMpbAc9xiLug0R7W2zdc10q95I2mjt-6q-r8BS-a_wxUzQU_YbdioReNLph2vwgdR8-G6r1uVz_uXktMS1n1K2cBDvYvy-nar4zqy1ZrTkckk-zsrkSWu5F9vFsp3RKpkQX75PYISRitWvtWUC4i7wad2gJ7KEYweeHNuD3v5cyLxotZqU/s1600/halo2shell.jpg" medium="image"/>
+</item>
+<item>
+<title>Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One</title>
+<link>https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html</link>
+<guid isPermaLink="false">3bc5bd7cdf7740126638ece6a57b0359cb66f5d0c5195fc66ce082ab1c80decf</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 04:07:44 +0000</pubDate>
+<description>Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxdcNf5raE8fE6NEBNbUtPdpUXfeihYJwFnwnFrtWiyjtJC5LBveaBrhPFjw2y2q3wj3miQBQ6UIxCNCtuMleaFDm8kVQY-q_YOp7gRg8Iu0jBvUiODR9qDXMfFyXJVU0WOjWx4wb54b5V7xb3Xi3B7XJ5qRlgNLuNFkyD7XddJnry-WbXSaYljp4hg4A/s1600/green.png" medium="image"/>
+</item>
+<item>
+<title>Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation</title>
+<link>https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html</link>
+<guid isPermaLink="false">25292a9e203e600b8c91f2aee344233399568ab7118d34e70045be2d30787d26</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 03:48:40 +0000</pubDate>
+<description>An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg" medium="image"/>
+</item>
+<item>
+<title>PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution</title>
+<link>https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html</link>
+<guid isPermaLink="false">2eedbe0bb410e440b0d0d4f60c825dbfe642ea76fb2eb53c05fbb37a215fa2b5</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 03:36:54 +0000</pubDate>
+<description>PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim9AOV9Ds3vDeSAyQIhf64QMoqvnfmgLPKzymlgFXQ73u8RIQNOmz6T-ZMS9z_T1dc6oBy5Byd3kg6dE5dblN6yuBnFkfyK97U614YzJXZFWHKJkoNLzBcE19mPCBzQifIdyXY-m7aRtofe5mQW8KfWCd2QCXyV_DAj4bIYCwNYg4JCftER2XMioL-9Lw/s1600/papercut-exploits.jpg" medium="image"/>
+</item>
+<item>
+<title>What Happens When Security Teams Give AI a Goal Instead of a Task</title>
+<link>https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html</link>
+<guid isPermaLink="false">507c76e35e2e8a71079f7c82bbfa59778169c24162b493321065ce3930022472</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 03:18:00 +0000</pubDate>
+<description>At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCuWfWrDWgwR8xEkVlwuPvFvj-Sgp3k-aBtlIMpRWgSjPa3MXxbNjDH-6amkQ-tahBhb-WYK4QBPlauEATQ8OhdsNt0aGLonLG4tnBJcqZ8gYgn25kGF1CvFBOjuMo35ila0axuwK-cGmG7zxaQkeBfoiFPS4WuVjPExnHuy-0yi9S7LIyJXg7AY9KoeU/s1600/vega.png" medium="image"/>
+</item>
+<item>
+<title>Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens</title>
+<link>https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html</link>
+<guid isPermaLink="false">4421ce592d73d19df656c9f74df836577b270a3361cdbbaeb0f5785e0b9b29a3</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 03:17:05 +0000</pubDate>
+<description>Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity said yesterday. The last of the uploads queries Galaxy's database for users' GitHub OAuth tokens, the access keys created when someone signs in to Galaxy with a GitHub account.</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png" medium="image"/>
+</item>
+<item>
+<title>mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server</title>
+<link>https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html</link>
+<guid isPermaLink="false">cd012c811f7ff589031790a29ddc51499cebd40aa9660dc663146714cc6444e2</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 03:01:25 +0000</pubDate>
+<description>Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets anyone read files inside the SOGo container without signing in, and it says the information in those files can give access to every mailbox on the server. The only release with</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjh4BX9q6Jz3hyxZIjIFXE-MRS7Q6RVLKRZcXECjjdgqyTbzWxtxlRWHXUYRoXCrxuyjeWHYDdzX26BQSa75vnjXBUrpTp0BfsN_PQu14r0v4DG-xEpDutPMglLcSMd_CQfnN9UDPSYp84KHLZQG_sqNGn__czMc6tEUSoPhuyHigNYVkL3v-AzksQi2vI/s1600/mailcow.jpg" medium="image"/>
+</item>
+<item>
+<title>Pentagon removes Chinese RAM manufacturer CXMT from its blacklist</title>
+<link>https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist</link>
+<guid isPermaLink="false">687780a8267d991529f0e674c200f45ca8fccc7019533c6625b86d0481d3952b</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 02:51:38 +0000</pubDate>
+<description>The US Defense Department has removed CXMT from the list of companies with ties to the Chinese military. Apple is reportedly looking to use its memory chips.</description>
+<enclosure url="https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/pentagon-removes-chinese-ram-manufacturer-cxmt-from-its-blacklist/l-intro-1798512395.jpg" medium="image"/>
+</item>
+<item>
 <title>Here's how much a cell phone plan cost in 2016 vs 2026</title>
 <link>https://www.engadget.com/2354122/how-much-cell-phone-plan-cost-2016-vs-2026</link>
 <guid isPermaLink="false">e69628c22adaa1089e30dc4f66de589fea848a041f75edd8b4831a8f48f94369</guid>
@@ -360,7 +477,7 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg" medium="image"/>
 </item>
 <item>
-<title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More</title>
+<title>⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More</title>
 <link>https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html</link>
 <guid isPermaLink="false">38d99e058ae2809964c2550bdb4ecf7b3d3ce59cd3bd042c1364a0994141219e</guid>
 <source>The Hacker News</source>
@@ -421,7 +538,7 @@
 <source>The Hacker News</source>
 <category>technology</category>
 <pubDate>Mon, 28 Dec 2026 16:27:40 +0000</pubDate>
-<description>Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address ("</description>
+<description>Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity, according to Lupovis, involved two different operators and two different entry points, but targeted the same database table at the end of both routes. "One reached a company's</description>
 <enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg" type="image/jpeg"/>
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg" medium="image"/>
 </item>
@@ -914,17 +1031,6 @@
 <description>Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>The purpose of the four colored dots button on your Samsung remote</title>
-<link>https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose</link>
-<guid isPermaLink="false">7e1176d9f2fa30b1ca0d35cdd2d65c7fac594535390a030cec42abf377f40f29</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 02:15:00 +0000</pubDate>
-<description>Samsung TV remotes have a button with four colored dots and no explanation. Here's what each color does and whether the button works on your TV.</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-purpose-of-the-four-colored-dots-button-on-your-samsung-remote/l-intro-1797590025.jpg" medium="image"/>
 </item>
 <item>
 <title>These are the first things I do when setting up a new Mac</title>
@@ -1478,15 +1584,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg" medium="image"/>
 </item>
 <item>
-<title>Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</title>
-<link>https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux</link>
-<guid isPermaLink="false">70af9ebc88de0d38f3e88e19662b11942e36187f473775a6fe8d250bd62e2987</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Fri, 25 Dec 2026 15:21:32 +0000</pubDate>
-<description>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]</description>
-</item>
-<item>
 <title>What’s new with the Carv digital ski coach and how it’s making me better</title>
 <link>https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better</link>
 <guid isPermaLink="false">fb3eb5a20893048f72c08ed858960f061a9291161674206623482eb9b631829b</guid>
@@ -1672,15 +1769,6 @@
 <description>One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV right now. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-tv-4k-4th-gen-3.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-tv-4k-4th-gen-3.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Singapore healthcare data breach impacts 1.1 million people</title>
-<link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people</link>
-<guid isPermaLink="false">a6fe285158f80e59833dc5737f3201957ecd602b22252ed4bc2a36590ed51c0a</guid>
-<source>BleepingComputer</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate>
-<description>Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]</description>
 </item>
 <item>
 <title>Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’</title>
@@ -2695,17 +2783,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg" medium="image"/>
 </item>
 <item>
-<title>New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA</title>
-<link>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</link>
-<guid isPermaLink="false">4ec7d1bac5d1045a9c6abe63a5789f644a132394a57be50a22e7c569e0798e2c</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 17:31:20 +0000</pubDate>
-<description>Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg" medium="image"/>
-</item>
-<item>
 <title>Security Bite Podcast: A peak into today’s infostealers and DADBOD with Stuart Ashenbrenner (Part 1)</title>
 <link>https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1</link>
 <guid isPermaLink="false">1ec82079d8a2ed71228108853df01fc5f81fccb4ed9925bccc8e521989321cc5</guid>
@@ -2770,17 +2847,6 @@
 <description>Benjamin and Chance return for the penultimate episode of the year, with a big Ask9to5Mac segment covering your questions, about the future of Apple, AI, weather apps, and so much more. Also, Bloomberg reports on major revamps coming to the Apple Watch and apparently significant multitasking changes coming as part of iOS 28. And in Happy Hour Plus, Chance has found his new favorite Apple TV show and Benjamin is mad at BBC iPlayer. Subscribe at 9to5mac.com/join , and save 20% on an annual Happy Hour Plus plan with code HOLIDAY at checkout through January 1. Sponsored by Lexar : Meet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone creators on the go. Sponsored by Framer : Build a production-ready website without the handoffs. Visit framer.com/happyhour for 30% off a Framer Pro annual plan. Sponsored by Copilot Money : Cop</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
-<link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
-<guid isPermaLink="false">cff8b466aade372bcc0443c95b2b47678ebb7587263024a5c827267c4998c0c3</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
-<description>Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg" medium="image"/>
 </item>
 <item>
 <title>Apple explains how to take care of your iPhone Duo</title>
@@ -2849,28 +2915,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600" medium="image"/>
 </item>
 <item>
-<title>Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</title>
-<link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
-<guid isPermaLink="false">333b82c6454640ef9b194e9785623a58f55dc797c7478b892afdb22339d933b3</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 12:01:04 +0000</pubDate>
-<description>Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. "Like previous models, Opus 5.6 and Sonnet 5.6</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg" medium="image"/>
-</item>
-<item>
-<title>Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</title>
-<link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
-<guid isPermaLink="false">02c455e249e08c9af7aa025b65f93861141d77d8abc61613c89c482732d7faf2</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-<description>Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg" medium="image"/>
-</item>
-<item>
 <title>Massive AT&amp;T data breach to cost carrier $371M, customers get $177M of it</title>
 <link>https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it</link>
 <guid isPermaLink="false">d253e0d60ac782684a8f0cad134695f9b970650ad70b037b945a4b5cad3789cd</guid>
@@ -2891,50 +2935,6 @@
 <description>Apple @ Work is exclusively brought to you by Mosyle , the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage &amp; protect Apple devices at work. Over 45,000 organizations trust Mosyle to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . In this episode of Apple @ Work, Rob Calvert from Second Son Consulting joins the show to talk about 23 years of managing Macs for businesses. We talk about how COVID turned a two-hour LA client radius into a national remote workforce overnight, and why an MSP needs multi-tenant device management. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access</title>
-<link>https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html</link>
-<guid isPermaLink="false">5afb29413c9a6b4e79ee42620ed56a08eb0a1944349f6af27a09de2c12cd1444</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 08:51:20 +0000</pubDate>
-<description>OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg" medium="image"/>
-</item>
-<item>
-<title>U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies</title>
-<link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
-<guid isPermaLink="false">01f3694520c7c083ba344e260e324eca0ad82dcc7797c332256885619a5cfa0c</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 07:33:08 +0000</pubDate>
-<description>The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg" medium="image"/>
-</item>
-<item>
-<title>Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
-<link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
-<guid isPermaLink="false">1275d9a358d9f7db2ddaed1bd6b2241c6f5b4944d216063c4f5b71bfe1ad5237</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 02:39:40 +0000</pubDate>
-<description>Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg" medium="image"/>
-</item>
-<item>
-<title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
-<link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
-<guid isPermaLink="false">03e08597edede43fb38fb514d345c2e710a9d382f20478bd8b9851c844e259ae</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 02:28:11 +0000</pubDate>
-<description>Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. "The activity involved unauthorized access and use of application credentials used to access</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg" medium="image"/>
 </item>
 <item>
 <title>WhatsApp is testing a new way to alert you about incoming messages and calls</title>
