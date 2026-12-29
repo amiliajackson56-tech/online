@@ -4,6 +4,39 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Football Daily</title>
+<link>https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">81bb1b562f679b874ccc414478adcfc58e0e5cac88c841cf4dc23c85ce372ef8</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Mon, 28 Dec 2026 21:55:00 +0000</pubDate>
+<description>David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?</description>
+<enclosure url="https://ichef.bbci.co.uk/images/ic/240x135/p0pwgdss.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/images/ic/240x135/p0pwgdss.jpg" medium="image"/>
+</item>
+<item>
+<title>Liverpool &amp; Chelsea eye Carreras - Tuesday's gossip</title>
+<link>https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">aabc2adedeb3f6718deb5b02997737a179929ea7ee4d34bf7bf9b6112df17bed</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Mon, 28 Dec 2026 20:08:37 +0000</pubDate>
+<description>Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22dd/live/d9f36730-02f4-11f2-b972-61ff98af3d16.png" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22dd/live/d9f36730-02f4-11f2-b972-61ff98af3d16.png" medium="image"/>
+</item>
+<item>
+<title>EFL preview: Goodbye or good riddance to 2026?</title>
+<link>https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">2b9806351cbd8898165dec4c6c8ef213c7c237064a6761828543697e12d74240</guid>
+<source>BBC Football</source>
+<category>sports</category>
+<pubDate>Mon, 28 Dec 2026 19:25:13 +0000</pubDate>
+<description>BBC Sport highlights five things to look out for in the last English Football League action of 2026.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ec8/live/c7fa6ea0-02d3-11f2-b462-6bbda1ac84cb.png" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ec8/live/c7fa6ea0-02d3-11f2-b462-6bbda1ac84cb.png" medium="image"/>
+</item>
+<item>
 <title>Ipswich in advanced talks with Carlos Corberán over becoming head coach</title>
 <link>https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach</link>
 <guid isPermaLink="false">8c6bb6e4b7bff202823dbafcc1b4a4ad3b3a33e4eb622e9849ed220504083435</guid>
@@ -13,17 +46,6 @@
 <description>Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replace Gary O’Neil, who was fired on 20 December, after negotiations with Anthony Barry collapsed before last Saturday’s home game against Brentford. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/749be34512640a5766748fa289228d3d59861042/136_159_2361_1889/master/2361.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0bd9aa48c988ecafa768a09f85636e8" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/749be34512640a5766748fa289228d3d59861042/136_159_2361_1889/master/2361.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0bd9aa48c988ecafa768a09f85636e8" medium="image"/>
-</item>
-<item>
-<title>Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo</title>
-<link>https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">334efa263ae1b3c570a61504b08a3fa1dc1fec4abf290d004549efaa1ec91777</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Mon, 28 Dec 2026 17:40:29 +0000</pubDate>
-<description>Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg" medium="image"/>
 </item>
 <item>
 <title>Man Utd transfer stance could open door to Amad exit</title>
@@ -48,15 +70,15 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86a0/live/d9f02b50-02d2-11f2-abcf-c1c05d62fe1b.jpg" medium="image"/>
 </item>
 <item>
-<title>Hibs hit with double stand closure over pyrotechnics displays</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">b2eaab99abb94eeac7507e537509e2a82663ec3102e3b138f7405f204946bdfb</guid>
+<title>Sunderland great Kerr dies aged 79</title>
+<link>https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">6def4f81cde9723796e34d5ab10192b7fe8f68d605c7b460eea4e209faa10e6d</guid>
 <source>BBC Football</source>
 <category>sports</category>
-<pubDate>Mon, 28 Dec 2026 15:30:19 +0000</pubDate>
-<description>Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg" medium="image"/>
+<pubDate>Mon, 28 Dec 2026 15:41:22 +0000</pubDate>
+<description>Former Sunderland captain Bobby Kerr dies at the age of 79.</description>
+<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg" type="image/jpeg"/>
+<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db4e/live/b5194b10-02d5-11f2-abcf-c1c05d62fe1b.jpg" medium="image"/>
 </item>
 <item>
 <title>The 13 rules of being a good football captain: stay calm, keep learning and never skip karaoke</title>
@@ -76,7 +98,7 @@
 <source>The Guardian Football</source>
 <category>sports</category>
 <pubDate>Mon, 28 Dec 2026 14:00:21 +0000</pubDate>
-<description>The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a home-grown replacement Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So when the Socceroos dispersed following the November international window, there was genuine mystery as to his future as national team boss. With the Asian Cup postponed until December 2027, it was no secret he was off contract; on the eve of the World Cup his deal was extended to lead Australia’s men into that tournament, but that agreement always ended in March, rather than after the continental showpiece. Yet he offered scant indication of what might come next, with his answers at what was to be his final press conference suggesting both a return and a departure. Continue reading...</description>
+<description>The coach’s expected return to clubland has left FA needing to be decisive in its pursuit of a homegrown replacement Throughout his coaching career, Tony Popovic has always kept his cards close to his chest. What goes on inside camp is sacrosanct, with outsiders kept at arm’s length. So when the Socceroos dispersed following the November international window, there was genuine mystery as to his future as national team boss. With the Asian Cup postponed until December 2027, it was no secret he was off contract; on the eve of the World Cup his deal was extended to lead Australia’s men into that tournament, but that agreement always ended in March, rather than after the continental showpiece. Yet he offered scant indication of what might come next, with his answers at what was to be his final press conference suggesting both a return and a departure. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/31a6dd24486aae74ae82069d45d73e1708cfd567/548_0_2872_2300/master/2872.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c7033934ff2579ad9927fed6c8f4556" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/31a6dd24486aae74ae82069d45d73e1708cfd567/548_0_2872_2300/master/2872.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c7033934ff2579ad9927fed6c8f4556" medium="image"/>
 </item>
@@ -109,7 +131,7 @@
 <source>The Guardian Football</source>
 <category>sports</category>
 <pubDate>Mon, 28 Dec 2026 13:00:20 +0000</pubDate>
-<description>‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more ­difficult competition. The goalkeeper was fuming to concede an 80th-minute equaliser at Crystal Palace on Sunday as Arsenal drew for the fifth time in seven league matches, putting their lead at the top over ­Manchester City at four points. Palace had kicked off bottom but the hard-earned result lifted them to 19th. Arsenal played the last-placed team in their previous game and were made to fight all the way by ­Manchester United en route to a 3-2 win . Their next two fixtures are Fulham away on Wednesday and Ipswich at home on Saturday – those teams sit 18th and 20th respectively. Continue reading...</description>
+<description>‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeeper was fuming to concede an 80th-minute equaliser at Crystal Palace on Sunday as Arsenal drew for the fifth time in seven league matches, putting their lead at the top over Manchester City at four points. Palace had kicked off bottom but the hard-earned result lifted them to 19th. Arsenal played the then last-placed team in their previous game and were made to fight all the way by Manchester United en route to a 3-2 win . Their next two fixtures are Fulham away on Wednesday and Ipswich at home on Saturday – those teams sit 18th and 20th respectively. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/be83831ace78a9054b00a559d7c9eb46ac5015dc/157_0_2750_2201/master/2750.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c3580b1a4b75bede0cb5c1265aa77259" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/be83831ace78a9054b00a559d7c9eb46ac5015dc/157_0_2750_2201/master/2750.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c3580b1a4b75bede0cb5c1265aa77259" medium="image"/>
 </item>
@@ -233,17 +255,6 @@
 <description>Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png" medium="image"/>
-</item>
-<item>
-<title>Football Daily</title>
-<link>https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">95885d66f84c88667a7d02b1323107a6f919c8cea48b5c73da4719b132c7e691</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Mon, 28 Dec 2026 00:34:00 +0000</pubDate>
-<description>It’s been a bleak midwinter. Matt Jones &amp; Adam Clery join Rick &amp; Lloyd for a closer look.</description>
-<enclosure url="https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg" medium="image"/>
 </item>
 <item>
 <title>Who has made Troy's Premier League team of the week?</title>
@@ -411,28 +422,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg" medium="image"/>
 </item>
 <item>
-<title>Disasi defiant, Tzolis struggles - Palace v Arsenal ratings</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">7c3bb07448a3de2405a16dd7c801237e9e4919531564707dc73e93694319fa02</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Sun, 27 Dec 2026 21:09:17 +0000</pubDate>
-<description>How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16b6/live/d746e710-023f-11f2-83aa-1be806eb3ef7.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16b6/live/d746e710-023f-11f2-83aa-1be806eb3ef7.jpg" medium="image"/>
-</item>
-<item>
-<title>Inter weigh up Donnarumma move - Monday's gossip</title>
-<link>https://www.bbc.co.uk/sport/football/articles/c65yyd0nne8no?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">016c1cca1bb63a5559c538635c829416bb73d9eee7dce2a9c5fc443bd1ff8064</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Sun, 27 Dec 2026 20:48:13 +0000</pubDate>
-<description>Manchester City goalkeeper Gianluigi Donnarumma a target for Inter Milan, Arsenal revive interest in Juventus winger Kenan Yildiz, Liverpool cool enthusiasm for Milan centre-back Koni de Winter, plus more.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7020/live/3c32e4f0-0234-11f2-ba97-611a076c63cf.png" medium="image"/>
-</item>
-<item>
 <title>Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin</title>
 <link>https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack</link>
 <guid isPermaLink="false">d74c4bc49916c99f657706992901633021e8f2aeeef94ce0cbbd7f02ea549be6</guid>
@@ -554,17 +543,6 @@
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg" medium="image"/>
 </item>
 <item>
-<title>Will Rangers motor on after contrasting Boxing Day in title race?</title>
-<link>https://www.bbc.co.uk/sport/football/articles/c6700elxl58wo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">29146e9ffe2b6030ba646d03cdd11f869e121c7e3046f52f02e24efc835bf586</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 21:33:58 +0000</pubDate>
-<description>Rangers open up a four-point lead at the top of the Scottish Premiership with a 10th successive victory as Celtic slip up.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0a7/live/a3ce7c10-0170-11f2-b118-b398feeac5c9.jpg" medium="image"/>
-</item>
-<item>
 <title>Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal</title>
 <link>https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&amp;at_campaign=rss</link>
 <guid isPermaLink="false">913d34f17a64173a4b7483943f2e0bc225f0e2410ec6121d194e983a0e89cebe</guid>
@@ -607,17 +585,6 @@
 <description>A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the weekend; going into the first weekend of December, only Newcastle had. If nobody can put any sort of run together, that does sound like a season in which nobody can find form. Explanations are easy to find. The first few months after a major tournament, particularly a World Cup, always feel slightly anticlimactic; a lot of players – as well as journalists and fans – are weary and an early-season league game is never going to match the operatic drama of Mexico v England in the Azteca or Argentina v Egypt in Atlanta . As tournaments have expanded, and calendars been tweaked, there has been a sense of fatigue about the Premier League, arguably since it resumed after the Covid break in 2020. For various rea</description>
 <enclosure url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=177ff0fb831e5b13c5b25bd2200be4e1" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=177ff0fb831e5b13c5b25bd2200be4e1" medium="image"/>
-</item>
-<item>
-<title>Rooney says Moyes criticism is unfair, but can he survive latest slump?</title>
-<link>https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">ae6967ecf37af876dd30fe7254b8848910487660c79f1bbd67d085941df0eb30</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Sat, 26 Dec 2026 19:22:15 +0000</pubDate>
-<description>Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce5/live/377beba0-017b-11f2-857b-116d6e26972c.jpg" medium="image"/>
 </item>
 <item>
 <title>Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea</title>
@@ -706,17 +673,6 @@
 <description>Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”. “In the South and East most of the holiday period will be mild during the day with a chance of slight frost and fog at night,” we wrote. Readers went to bed that night reassured. They woke up to chaos. Much of England had pea soup for Christmas that year, served up in lavish portions for breakfast, lunch and dinner. “It was,” the Express reported, “Christmas night all day.” Newspapers that week were full of tales of yuletide fog-based madness. In London, the fire brigade set out to deal with a factory conflagration but failed to find the factory. Cross-channel ferries were forced to anchor out at sea, because they could not see their ports. “Last night the sky cleared to</description>
 <enclosure url="https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1b97cdab0bbf9797fe22985cb8ad4b4" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1b97cdab0bbf9797fe22985cb8ad4b4" medium="image"/>
-</item>
-<item>
-<title>‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far</title>
-<link>https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far</link>
-<guid isPermaLink="false">be500300e485f29ca4186f725712fc6b26397799878c6faaf6276eb5ff602714</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Fri, 25 Dec 2026 08:00:48 +0000</pubDate>
-<description>The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks, and their January window wish lists Story so far Absolutely delighted to have a six-point cushion at the top – even if it’s largely by default, thanks to rivals struggling for consistency. We’ve produced some sparkling football, but it’s been in fits and spurts. The backbone of our title win was the defence compensating for failings up front with 19 clean sheets; this season some sloppy defensive lapses are costing us. David Raya, Gabriel Magalhães, Declan Rice and Martin Ødegaard have shone as usual, but when even they are making occasional glaring errors you can’t help wonder whether fatigue or complacency is beginning to take a toll. Bernard Azulay onlinegooner.com ; @GoonerN5 Continue reading...</description>
-<enclosure url="https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8903ae5d55caa2aabb715eaa70a012a2" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8903ae5d55caa2aabb715eaa70a012a2" medium="image"/>
 </item>
 <item>
 <title>Who will be football's winners and losers in 2027? BBC Sport predictions</title>
@@ -838,6 +794,17 @@
 <description>Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.</description>
 <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg" type="image/jpeg"/>
 <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg" medium="image"/>
+</item>
+<item>
+<title>After review: a clear and obvious history of football’s first decade with VAR</title>
+<link>https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var</link>
+<guid isPermaLink="false">44f1ab1bcfbce550a6ffb67d043793de9846034f6dd3fad1c51a3e390538436d</guid>
+<source>The Guardian Football</source>
+<category>sports</category>
+<pubDate>Wed, 23 Dec 2026 06:00:25 +0000</pubDate>
+<description>From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International Football Association Board (Ifab), football’s rule-making body, authorised trials of video refereeing technology. It allowed officials to assess “clear errors in match-changing situations” across four areas: goals, penalties, red cards and cases of mistaken identity. The Dutch football association (KNVB), longtime enthusiasts for the technology, ran the first trial during a friendly between PSV and FC Eindhoven in July. Continue reading...</description>
+<enclosure url="https://i.guim.co.uk/img/media/75c8eaf64ae22c5bb16dc5c861004b8a662b0132/645_0_4093_3275/master/4093.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b7445c002027ba7629292b43e6a03d24" type="image/jpeg"/>
+<media:content url="https://i.guim.co.uk/img/media/75c8eaf64ae22c5bb16dc5c861004b8a662b0132/645_0_4093_3275/master/4093.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b7445c002027ba7629292b43e6a03d24" medium="image"/>
 </item>
 <item>
 <title>Ruiz leaves Brighton after only four months</title>
@@ -1016,17 +983,6 @@
 <media:content url="https://i.guim.co.uk/img/media/2605ceaa95ae0647b34862001462806407623a32/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0a98f52728aa34eb009ccb1d9b8df575" medium="image"/>
 </item>
 <item>
-<title>Duran lashes in 13th goal in 18 games for Celtic</title>
-<link>https://www.bbc.co.uk/sport/football/videos/cjzxx61670dxo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">b2473339154bc5ae9c7771feb65df165e58af4b624db99ac584c0cc12e0fc5a8</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Mon, 21 Dec 2026 07:11:48 +0000</pubDate>
-<description>Camilo Duran nets for Celtic at Aberdeen - a 13th goal in 18 appearances - with the defending champions going on to win 3-0.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bb6/live/b48be960-fc99-11f1-83aa-1be806eb3ef7.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bb6/live/b48be960-fc99-11f1-83aa-1be806eb3ef7.jpg" medium="image"/>
-</item>
-<item>
 <title>Premier League: 10 talking points from the weekend’s action</title>
 <link>https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action</link>
 <guid isPermaLink="false">8f8f394fe44ef49537d1c692f6c443a9dc988fb75e1bd460f2c41e475e2bfd69</guid>
@@ -1047,17 +1003,6 @@
 <description>Manchester United repeatedly cut through the heart of the champions as Mikel Arteta’s defence and midfield malfunctioned This was a strange game between two strange teams. Then again, we are now at the midwinter point of a genuinely strange Premier League season and this was an afternoon at the Emirates Stadium where, like Manchester City’s accounts, something just didn’t add up. Shortly after half-time Arsenal were 3-1 up, Kai Havertz scoring their final goal in what would end up a 3-2 win . At which point Arsenal seemed to be prancing, romping, gambolling through the game. Manchester United, meanwhile, had the familiar sense of contagion about them, heavy clouds, fear looming over them like a figure with a scythe in a Quentin Blake cartoon. Continue reading...</description>
 <enclosure url="https://i.guim.co.uk/img/media/e70da7012c4fad22ba2aa633ce943a89c0f654bc/418_0_3257_2605/master/3257.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ebdc1eb2a6354b8f61a12775a2b285bd" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/e70da7012c4fad22ba2aa633ce943a89c0f654bc/418_0_3257_2605/master/3257.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ebdc1eb2a6354b8f61a12775a2b285bd" medium="image"/>
-</item>
-<item>
-<title>Almada scores delicate chip in River Plate's Champions Trophy win</title>
-<link>https://www.bbc.co.uk/sport/football/videos/cwddd7zqdjl3o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">4aa5f7d5fd4d9c4dde65ca6745ce3da2fcf37f3d20009d745827e27747dd98fe</guid>
-<source>BBC Football</source>
-<category>sports</category>
-<pubDate>Sun, 20 Dec 2026 22:06:06 +0000</pubDate>
-<description>Thiago Almada scores a lovely dink over the Belgrano goalkeeper in River Plate's 4-0 win in the Argentina Champions Trophy Final.</description>
-<enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81b2/live/44ea4440-fcc0-11f1-83aa-1be806eb3ef7.jpg" type="image/jpeg"/>
-<media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81b2/live/44ea4440-fcc0-11f1-83aa-1be806eb3ef7.jpg" medium="image"/>
 </item>
 <item>
 <title>Spurs make WSL strides as Man Utd seek forward power</title>
@@ -1113,17 +1058,6 @@
 <description>Plus: which team has the most festive squad (names) and is Queen of the South the only football team mentioned in the Bible? Mail us with all of your questions and answers “We all know about the goal glut on Boxing Day 1963 , but what year were the festive fixtures more Scrooge-like, with fewest goals scored in the English top flight ( 10 fixtures minimum)?” asks Jim Hearson. “As a side quest, have any other countries had games over the Christmas period that have been more goal-filled than the oft-quoted standout?” There were 66 goals in 10 games on Boxing Day 1963, easily a record for the English top-flight. The next best is 55 in 11 games in 1955 , the only other time there have been 50+ goals. Arsenal 0-0 Cardiff Blackburn Rovers 3-0 Preston North End Huddersfield Town 2-0 Manchester City Liverpool 1-0 Newcastle United Manchester United 0-1 Burnley Middlesbrough 0-1 Chelsea Oldham Athletic 0-0 Bolton Wanderers Sheffield United 2-3 Aston Villa Sunderland 1-2 Everton Tottenham Hotspur</description>
 <enclosure url="https://i.guim.co.uk/img/media/58f91f80b98a3279a311e8f32cdc735de4729184/466_0_3333_2668/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=86d902a2277c0cc410d842c6af0a4584" type="image/jpeg"/>
 <media:content url="https://i.guim.co.uk/img/media/58f91f80b98a3279a311e8f32cdc735de4729184/466_0_3333_2668/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=86d902a2277c0cc410d842c6af0a4584" medium="image"/>
-</item>
-<item>
-<title>Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’</title>
-<link>https://www.theguardian.com/football/2026/dec/14/charlie-nicholas-arsenal-celtic-aberdeen-interview</link>
-<guid isPermaLink="false">92ed660c975115424632690b89a995204f4c2af22b7b404f8d4bd8157da420ae</guid>
-<source>The Guardian Football</source>
-<category>sports</category>
-<pubDate>Mon, 14 Dec 2026 08:00:27 +0000</pubDate>
-<description>The former Celtic star answers your questions about his big move to London, why he should have chosen Anfield and his relationship with George Graham You’ve spoken about Danny McGrain being almost a father figure to you coming through at Celtic. Is there a story about him supporters might not have heard? Conleth Gordon, Arizona The greatest Celtic player of my lifetime. I was a very fortunate boy. I lived in a working-class area in Maryhill, and Danny used to drive past there and pick me up. I remember we got beat in my Old Firm debut, 3-0, and the game passed me by. I couldn’t breathe, it just suffocated me. And I was really on the floor for about four or five days and he picked me up every day and encouraged me. We played the next game at Celtic Park and I scored two and we won 3-1 and you can’t actually explain it truly because it was the game you always wanted to be involved in as a Celtic fan. Everyone was patting me on the back, patting me on the head, saying: ‘Well done, that wa</description>
-<enclosure url="https://i.guim.co.uk/img/media/f8d1dd484ad802ea9ccf586dd170ffd4d2d9173a/1395_465_6246_4999/master/6246.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9acc0b8b5cc58fcc7b2d1d8afa33e865" type="image/jpeg"/>
-<media:content url="https://i.guim.co.uk/img/media/f8d1dd484ad802ea9ccf586dd170ffd4d2d9173a/1395_465_6246_4999/master/6246.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9acc0b8b5cc58fcc7b2d1d8afa33e865" medium="image"/>
 </item>
 <item>
 <title>‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026</title>
