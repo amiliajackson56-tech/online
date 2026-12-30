@@ -4,6 +4,79 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials</title>
+<link>https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html</link>
+<guid isPermaLink="false">fcefd9a3dd7ae26d76b076be3127ff2358057494c5f286a6d9a8345be71de035</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 02:38:42 +0000</pubDate>
+<description>An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg" medium="image"/>
+</item>
+<item>
+<title>How to block any website on Chrome</title>
+<link>https://www.engadget.com/2355973/how-to-block-websites-on-chrome</link>
+<guid isPermaLink="false">8c47526a56ff7dd231003651f723a2b8e6df85f72818b01276a11ee1e69e0f26</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 01:00:00 +0000</pubDate>
+<description>The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.</description>
+<enclosure url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg" medium="image"/>
+</item>
+<item>
+<title>Apple rolls out age confirmation for new Apple Accounts in California</title>
+<link>https://9to5mac.com/2026/12/29/apple-account-age-requirement-california</link>
+<guid isPermaLink="false">4a34e1a8e485a1d315574d87b0d2390bddea423ef1bb63d72e0b69dccca1a76a</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 00:14:24 +0000</pubDate>
+<description>Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</title>
+<link>https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture</link>
+<guid isPermaLink="false">307960b2b7004a7526bd354c2fe816932d456fca8e7bb1dd6bad1850a9193d8a</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 00:02:26 +0000</pubDate>
+<description>If you think anything is private anymore, ask Alexandr Wang how his day is going.</description>
+</item>
+<item>
+<title>The reason why some USB ports are white</title>
+<link>https://www.engadget.com/2354142/reason-why-usb-ports-white</link>
+<guid isPermaLink="false">0932f90e2a5fabe737825162aeca5a9865ac683d7955e6831e7ba40bf5061b56</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<description>Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.</description>
+<enclosure url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump’s strikes on Cuba put key energy shipping routes at risk</title>
+<link>https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs</link>
+<guid isPermaLink="false">86f0d9a90acb306dfdfda13c16ec2cb5e9a739f0d0a8aa58b2c530295a40ba77</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 23:24:45 +0000</pubDate>
+<description>The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>We dug, we pestered, we published: our favorite scoops of 2026</title>
+<link>https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026</link>
+<guid isPermaLink="false">38c697830291ac26fc78604719a99930ee13bfbe6615c469a94f0ae1afea6f1e</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 23:23:56 +0000</pubDate>
+<description>Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.</description>
+</item>
+<item>
 <title>Bizarre AirPods Pro 3 bug may be stealing your iPhone storage</title>
 <link>https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone</link>
 <guid isPermaLink="false">40308ad4392822dc5cee1517042239eb281b6403ef67653548839b09e8b94495</guid>
@@ -574,28 +647,6 @@
 <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
-<title>5 smartphone releases you can expect in 2027</title>
-<link>https://www.engadget.com/2358549/expected-smartphone-releases-in-2027</link>
-<guid isPermaLink="false">8e7fdfdfb35fc1f97c58852743dcd1074c9b384891def7d0cc7841d89a9dc680</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 13:45:00 +0000</pubDate>
-<description>A new year, as ever, brings with it a range of new smartphones vying for your hard-earned dollar. Here are some standouts to look out for in 2027.</description>
-<enclosure url="https://www.engadget.com/img/gallery/5-smartphone-releases-you-can-expect-in-2027/l-intro-1798522190.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/5-smartphone-releases-you-can-expect-in-2027/l-intro-1798522190.jpg" medium="image"/>
-</item>
-<item>
-<title>How you can give your old router new life as a guest network access point</title>
-<link>https://www.engadget.com/2354309/how-you-can-give-your-old-router-new-life-guest-network-access-point</link>
-<guid isPermaLink="false">e3327b19e9ddc0c02992dbb7af8f155643c4dd5800358e0a2a966257323aeadf</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 13:15:00 +0000</pubDate>
-<description>Instead of rotting in a landfill, your old router's new life will be generating a wireless guest network that people visiting your home can log into.</description>
-<enclosure url="https://www.engadget.com/img/gallery/how-you-can-give-your-old-router-new-life-as-a-guest-network-access-point/l-intro-1797960832.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/how-you-can-give-your-old-router-new-life-as-a-guest-network-access-point/l-intro-1797960832.jpg" medium="image"/>
-</item>
-<item>
 <title>A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.</title>
 <link>https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr</link>
 <guid isPermaLink="false">b41b729e14ae0d9223de92a8dcb9de8196366937354a08090906a765fbb8978e</guid>
@@ -735,17 +786,6 @@
 <description>Here’s everything you need to know about choosing between a Chromebook, a similarly priced Windows laptop, and the new Googlebook.</description>
 <enclosure url="https://media.wired.com/photos/68d4d39bf831ba27b0048ddd/master/pass/Should%20You%20Buy%20a%20Chromebook%20or%20a%20Windows%20Laptop_.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/68d4d39bf831ba27b0048ddd/master/pass/Should%20You%20Buy%20a%20Chromebook%20or%20a%20Windows%20Laptop_.png" medium="image"/>
-</item>
-<item>
-<title>Anthropic removes Claude feature that silently scanned your devices</title>
-<link>https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner</link>
-<guid isPermaLink="false">5f7be6b405c87c77a556d0be1a0be0be18d7d0981ac2e14b4883eff0f5a171d1</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 11:11:29 +0000</pubDate>
-<description>Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as "spyware." The undisclosed "Umber Finch" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned</title>
@@ -1566,24 +1606,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC04170.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 <item>
-<title>Elizabeth Holmes has a new legal team</title>
-<link>https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team</link>
-<guid isPermaLink="false">9dc08f7585fa39da3aa3836a248aa88b4ee17aa66dbdadf2eb3a6d94dfd051f1</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 20:46:37 +0000</pubDate>
-<description>Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.</description>
-</item>
-<item>
-<title>Google says it’s adding guardrails to prevent Gemini from weakening cryptography</title>
-<link>https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography</link>
-<guid isPermaLink="false">20ffc8394e1413d47cb26cc0eba4dee7a0531e7aaa019cba02032672cf2ad1b3</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Sun, 27 Dec 2026 19:32:22 +0000</pubDate>
-<description>It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.</description>
-</item>
-<item>
 <title>Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch</title>
 <link>https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027</link>
 <guid isPermaLink="false">cdbed2c4eda4a673ad25c1c9d63f53b8f40d97a73b205c20409a94a3579b9e60</guid>
@@ -1815,17 +1837,6 @@
 <media:content url="https://media.wired.com/photos/6b230a3c86bb47ba2f9c7448/master/pass/Reality%20prediction%20markets%20FINAL.jpg" medium="image"/>
 </item>
 <item>
-<title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
-<link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use</link>
-<guid isPermaLink="false">aa2d3172dc2dfba8415ecf152112224c3faac3407b4e336d235cfab5b90cf84c</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
-<description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
-<enclosure url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" medium="image"/>
-</item>
-<item>
 <title>She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change</title>
 <link>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change</link>
 <guid isPermaLink="false">f25f67a2da13a4bcaba38982b83bc471ac908d0eea935ec38e5b1236aade7d73</guid>
@@ -1835,6 +1846,17 @@
 <description>For two decades, Rachel Zaslow has trained midwives to provide care in remote regions of East Africa, but rising temperatures are making pregnancy and the lives of newborns deadlier.</description>
 <enclosure url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b058198ef6c1ecf22c14239/master/pass/%CE%91%CE%BD%CF%89%CC%81%CE%BD%CF%85%CE%BC%CE%BF-%CF%83%CF%87%CE%B5%CC%81%CE%B4%CE%B9%CE%BF-1-2048x1155.jpg" medium="image"/>
+</item>
+<item>
+<title>Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use</title>
+<link>https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use</link>
+<guid isPermaLink="false">aa2d3172dc2dfba8415ecf152112224c3faac3407b4e336d235cfab5b90cf84c</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Sat, 26 Dec 2026 10:30:00 +0000</pubDate>
+<description>Level up your AI interactions, even if you’re not on a paid Gemini plan.</description>
+<enclosure url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg" medium="image"/>
 </item>
 <item>
 <title>You’ll Need to Update Your Phone More Often Now</title>
@@ -2684,17 +2706,6 @@
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/FTC-sues-Roblox-for-devastating-consequences-of-failing-to-protect-children.webp?w=1600" medium="image"/>
 </item>
 <item>
-<title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
-<link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
-<guid isPermaLink="false">48b1fa654dd59d510b0d936d885a2952e5d25ca23c08d139cfc34713ed201a52</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 12:16:48 +0000</pubDate>
-<description>The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg" medium="image"/>
-</item>
-<item>
 <title>Craighill’s Swingtop Lighter Is Pure Mechanical Joy</title>
 <link>https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy</link>
 <guid isPermaLink="false">c4b0d8c472a91c38133f6ad75829d56b40242f0b655af4b25f4a8cc43fddb016</guid>
@@ -3056,16 +3067,5 @@
 <description>AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone. To be clear, this isn’t an emulator, it’s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit with some limitations … more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27-running-on-a-Samsung-Galaxy-S26-without-an-emulator.webp?w=1376" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27-running-on-a-Samsung-Galaxy-S26-without-an-emulator.webp?w=1376" medium="image"/>
-</item>
-<item>
-<title>iPhone 18 camera changes intended to cut costs, says leaker</title>
-<link>https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker</link>
-<guid isPermaLink="false">750cad79e924b30072e5a702cb1556485ab6c1c21058a76b27d593d697053c41</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 12:15:11 +0000</pubDate>
-<description>Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the case. We now have a plausible explanation for this … more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600" medium="image"/>
 </item>
 </channel></rss>
