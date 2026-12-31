@@ -4,6 +4,61 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Trump signs Death Bets Act banning prediction market wagers on wars and death</title>
+<link>https://www.engadget.com/2360764/trump-signs-death-bets-act</link>
+<guid isPermaLink="false">191ab6a7681463c9ff4eeb97a7442c2c5dd0e2e55a2cd43041debb970deeb6a7</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 05:06:20 +0000</pubDate>
+<description>The The Death Bets Act has been signed into law.</description>
+<enclosure url="https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg" medium="image"/>
+</item>
+<item>
+<title>NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</title>
+<link>https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html</link>
+<guid isPermaLink="false">153918d6176a89fe97497bc097bc87f9bb77ae66470953e7d2b9a1c4608e90d8</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 02:17:50 +0000</pubDate>
+<description>The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQbqt77OhwCGxuGimqJlbPN53vt-v2XsTxhqGXnD-Q8VLt0t56h8IKxSKkxucGI9prjoeYzuQR_8t_Hq4JPpihiyiHw9EYHum6yFeMTxHwKAAT44DcgY_CmY9vz-vlBxgzX1PInzRSIKEivj0yyTtczOT_kR3KenR1cFrxGuj6aC0bjGF8vSXSJ9UO2LE/s1600/nsa-2.jpg" medium="image"/>
+</item>
+<item>
+<title>Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</title>
+<link>https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html</link>
+<guid isPermaLink="false">04d40ad366e0b0aff18e07a45f244c2f804cba51584a3db361e1d469bc07cff7</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 01:18:44 +0000</pubDate>
+<description>Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the system where we keep our customer records," the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjy4zWAON7zNgrhrq5x8BCtWyn1F4KkS7M5O-VPOW7tG1J5JR1VcTWCAILOic8K3LUNi5wvJL5LBtsPqd9W-T3UOGZvitEV2M803rKrLLeu2WDLEfEF-ziDWsSTeiMEyesVb3R2mpiPF2gU35D0l-Xcuw5PZYPAhGnqDkEW96SpAI2eAsZQlr0LGgCFyqI/s1600/zoho-breach.png" medium="image"/>
+</item>
+<item>
+<title>AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</title>
+<link>https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html</link>
+<guid isPermaLink="false">2dc73d200a53e785bea4799027332f988c0296471d709b05cbe7e06e0113c0b2</guid>
+<source>The Hacker News</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 01:14:13 +0000</pubDate>
+<description>An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST "/api/</description>
+<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg" type="image/jpeg"/>
+<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg" medium="image"/>
+</item>
+<item>
+<title>Basecamp and HEY maker discloses data breach affecting 76,000 accounts</title>
+<link>https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts</link>
+<guid isPermaLink="false">ac5f65e6cdc7069594d490958fb44ac529ee50159d88d8e778c903e8c6824ffe</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 01:04:52 +0000</pubDate>
+<description>37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
 <title>Mozilla says Europe’s DMA helped Firefox gain 8 million users</title>
 <link>https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users</link>
 <guid isPermaLink="false">dbfcbe60bc262e6a3e757dccb5c07553c28c2cd3b47af8fe3de526088667d3b2</guid>
@@ -497,17 +552,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg" medium="image"/>
 </item>
 <item>
-<title>Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’</title>
-<link>https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy</link>
-<guid isPermaLink="false">82a9876b36cf5e093873d2dc7a1a58b8197ec209afb6da2f59248df362637e29</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 11:30:00 +0000</pubDate>
-<description>Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.</description>
-<enclosure url="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" medium="image"/>
-</item>
-<item>
 <title>Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot</title>
 <link>https://www.wired.com/story/best-pet-hair-vacuums</link>
 <guid isPermaLink="false">2d6a90e017770100f0b4c991e8309c8e6eeb38d878cf69b3c8358db6792b76c9</guid>
@@ -517,6 +561,17 @@
 <description>Cordless, handheld, robot, and traditional—we tested them all to find the best vacuum for fur.</description>
 <enclosure url="https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg" medium="image"/>
+</item>
+<item>
+<title>Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’</title>
+<link>https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy</link>
+<guid isPermaLink="false">82a9876b36cf5e093873d2dc7a1a58b8197ec209afb6da2f59248df362637e29</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 11:30:00 +0000</pubDate>
+<description>Nine tranches of government reports and videos of unidentified anomalous phenomena have yielded some interesting data points but nothing close to a smoking gun.</description>
+<enclosure url="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b2ab503b2b59eb4429987ae/master/pass/Trump-UAP-Roundup-Science.jpg" medium="image"/>
 </item>
 <item>
 <title>Google pulls yet another Pixel AI feature that it hyped at launch</title>
@@ -921,17 +976,6 @@
 <media:content url="https://www.engadget.com/img/gallery/why-your-gopro-webcam-app-wont-open-and-how-to-fix-it/l-intro-1797522374.jpg" medium="image"/>
 </item>
 <item>
-<title>The meaning behind the little arrow icons on your Android phone</title>
-<link>https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone</link>
-<guid isPermaLink="false">a5c4024a4bd0827644d93187842ae2b88928f24122f532e23868d245499eb6e5</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 17:45:00 +0000</pubDate>
-<description>Understanding the up and down arrows on your Android phone, or an arrow with a phone symbol in the status bar, is easy with a few simple tips</description>
-<enclosure url="https://www.engadget.com/img/gallery/the-meaning-behind-the-little-arrow-icons-on-your-android-phone/l-intro-1798046556.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/the-meaning-behind-the-little-arrow-icons-on-your-android-phone/l-intro-1798046556.jpg" medium="image"/>
-</item>
-<item>
 <title>Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]</title>
 <link>https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video</link>
 <guid isPermaLink="false">cc51c7a1795e01a6d586ef9c1e6e5f5923f6ab02f67a45101177764132c8f3eb</guid>
@@ -1222,17 +1266,6 @@
 <media:content url="https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg" medium="image"/>
 </item>
 <item>
-<title>Get Ready for AI in Your Brain</title>
-<link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai</link>
-<guid isPermaLink="false">af09fbd2c364816bbb16591ced7ae193b3b5ae8a73cfa59ace9db8401b9988c7</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
-<enclosure url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" medium="image"/>
-</item>
-<item>
 <title>Getting Government Contracts Is the New Government Efficiency</title>
 <link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts</link>
 <guid isPermaLink="false">5f9e8e1e7e99b9cf5f78afbe2a4205db0b8bc8090232c2bd25e7b835d6deb308</guid>
@@ -1242,6 +1275,17 @@
 <description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
 <enclosure url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
+</item>
+<item>
+<title>Get Ready for AI in Your Brain</title>
+<link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai</link>
+<guid isPermaLink="false">af09fbd2c364816bbb16591ced7ae193b3b5ae8a73cfa59ace9db8401b9988c7</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
+<enclosure url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" medium="image"/>
 </item>
 <item>
 <title>Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins</title>
@@ -2629,28 +2673,6 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg" medium="image"/>
 </item>
 <item>
-<title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
-<link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
-<guid isPermaLink="false">1d81e82624abee63893b676d1c4affce2779b5756880f793cbdc593370391c80</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 06:32:03 +0000</pubDate>
-<description>Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg" medium="image"/>
-</item>
-<item>
-<title>Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
-<guid isPermaLink="false">345cdcb168dd43d053d430519ad95aa035df5fe5f4bf44af0a9e58d9c4702c31</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Thu, 24 Dec 2026 05:48:28 +0000</pubDate>
-<description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg" medium="image"/>
-</item>
-<item>
 <title>OpenAI is dropping Intel Mac support for ChatGPT and Codex next month</title>
 <link>https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month</link>
 <guid isPermaLink="false">b4c2a294dc3ba0c06e441a66049d1adc1b1fabb31069d7ae4d0d0bf21005c544</guid>
@@ -2704,17 +2726,6 @@
 <description>iOS 27.4 is coming soon as the next major iPhone update, here’s when to expect the new software’s public release. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
-<link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
-<guid isPermaLink="false">97dd3880847afd9a35e3aa4d061070e403e6963f1b45fe969e17e5d9d90b42e9</guid>
-<source>The Hacker News</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 19:36:16 +0000</pubDate>
-<description>Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all</description>
-<enclosure url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg" type="image/jpeg"/>
-<media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg" medium="image"/>
 </item>
 <item>
 <title>Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users</title>
@@ -3056,16 +3067,5 @@
 <description>Apple is working on a second-generation iPhone Air, and it could address several key limitations of the current model. Here’s everything we know about the iPhone Air 2, including features, release date, and more. 9to5Mac is supported by Sony : The Sony ULT FIELD 1 portable speaker delivers powerful bass, room-filling sound, and up to 12 hours of battery life. It’s currently over 50% off. Shop now! more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Grok Bot comes to iMessage with support for group chats</title>
-<link>https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats</link>
-<guid isPermaLink="false">97bcfccb6c50abf207e9a3d037d18d2f485f83b0703730aa27826e03a67d33b0</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Tue, 22 Dec 2026 18:19:54 +0000</pubDate>
-<description>Grok Bot now works with iMessage. You can text your bot directly in Apple’s Messages app or add it to a group chat with friends. more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-in-imessage.png?w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-in-imessage.png?w=1600" medium="image"/>
 </item>
 </channel></rss>
