@@ -4,6 +4,70 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor</title>
+<link>https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor</link>
+<guid isPermaLink="false">c25e8fdbe08397e0d89ad84ca3426c6e14c04f53311f56aa3452c304280c6ae8</guid>
+<source>Engadget</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 22:36:00 +0000</pubDate>
+<description>Anthropic said the data includes chat titles, page addresses and device locations from various Claude apps.</description>
+<enclosure url="https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg" type="image/jpeg"/>
+<media:content url="https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg" medium="image"/>
+</item>
+<item>
+<title>Plaud says a hacker may have accessed your private recordings and conversations</title>
+<link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+<guid isPermaLink="false">866a936d2cbc04786895d1e0037e935ccfb5c3f4248500764529aadb20b12f90</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
+<description>Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out</title>
+<link>https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out</link>
+<guid isPermaLink="false">e81006b16faac2080a71dbe3f395645677a237253ae4873f577216f26aa7d99d</guid>
+<source>9to5Mac</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 19:58:00 +0000</pubDate>
+<description>Adaptive Lighting is one of my favorite features in Apple Home, and it’s still frustrating that so few third-party lights support it. Once you get used to it, a lamp stuck at one color temperature all day feels broken. Aqara’s new smart lighting lineup includes six new products with plenty of great use cases. more…</description>
+<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Aqara-adaptive-lighting.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
+<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Aqara-adaptive-lighting.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
+</item>
+<item>
+<title>Exotic quantum vortexes can be modeled with soap bubbles</title>
+<link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles</link>
+<guid isPermaLink="false">833c886cffe13f7874f3f27a51f4b0277fabaafd7acd7d96c986a9c0d27dcb1a</guid>
+<source>Ars Technica</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 19:01:50 +0000</pubDate>
+<description>Math describing a soap solution flowing past an obstacle matches quantum behavior.</description>
+<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg" type="image/jpeg"/>
+<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg" medium="image"/>
+</item>
+<item>
+<title>Google raises Pixel 11 prices by up to $350</title>
+<link>https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</link>
+<guid isPermaLink="false">36acc1d6577328877e2890c3523b3bec6c94a709cc83ddf346504304fc9df211</guid>
+<source>The Verge</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 18:03:32 +0000</pubDate>
+<description>Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]</description>
+<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
+<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
+</item>
+<item>
+<title>How to regain control of your feed if you’re sticking with social media</title>
+<link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms</link>
+<guid isPermaLink="false">ab2c18cb3db2a7db4c611e8c333c8ce900ba3d3dfa51bedc4c55a02005e9a53f</guid>
+<source>TechCrunch</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+<description>Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.</description>
+</item>
+<item>
 <title>My Apple Watch tips for New Year’s Day, from setup to closing your rings</title>
 <link>https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027</link>
 <guid isPermaLink="false">3dac73ca9235ec9b2fc6d33a1d687e9712affc4586261cb326e55fa3ec69f072</guid>
@@ -286,24 +350,24 @@
 <media:content url="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg" medium="image"/>
 </item>
 <item>
-<title>30% Off Canon Promo Codes | January 2026</title>
-<link>https://www.wired.com/story/canon-promo-code</link>
-<guid isPermaLink="false">b7b297c4c57110a535ebb7e21ce3aa1ad5547e25ec9499eef52e4ec8f670dea2</guid>
+<title>50% Off DoorDash Promo Code | January 2027</title>
+<link>https://www.wired.com/story/doordash-promo-code</link>
+<guid isPermaLink="false">54a4250e31be61ae89f53ae16f0a8f0ceda653a6186ea8ed96286551f14c01f1</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.</description>
-<enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
+<description>Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.</description>
+<enclosure url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" medium="image"/>
 </item>
 <item>
-<title>Columbia Promo Codes: 15% Off | January 2027</title>
-<link>https://www.wired.com/story/columbia-promo-code</link>
-<guid isPermaLink="false">d92e3430c244b8595ae0d27d600500f05e5700a4e6d129483bcece5c94194657</guid>
+<title>Top Home Depot Promo Codes: 30% Off in January 2027</title>
+<link>https://www.wired.com/story/home-depot-promo-code</link>
+<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.</description>
+<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.</description>
 <enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
 </item>
@@ -317,6 +381,39 @@
 <description>Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.</description>
 <enclosure url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg" medium="image"/>
+</item>
+<item>
+<title>TurboTax Full Service Coupons This January 2027</title>
+<link>https://www.wired.com/story/turbotax-coupon</link>
+<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
+<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
+</item>
+<item>
+<title>Disney Plus Discount Codes: 52% Off January 2027</title>
+<link>https://www.wired.com/story/disney-plus-discounts</link>
+<guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</description>
+<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
+</item>
+<item>
+<title>Columbia Promo Codes: 15% Off | January 2027</title>
+<link>https://www.wired.com/story/columbia-promo-code</link>
+<guid isPermaLink="false">d92e3430c244b8595ae0d27d600500f05e5700a4e6d129483bcece5c94194657</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.</description>
+<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
 </item>
 <item>
 <title>Google Workspace Promo Codes: 14% Off for January 2027</title>
@@ -374,68 +471,13 @@
 <media:content url="https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg" medium="image"/>
 </item>
 <item>
-<title>50% Off DoorDash Promo Code | January 2027</title>
-<link>https://www.wired.com/story/doordash-promo-code</link>
-<guid isPermaLink="false">54a4250e31be61ae89f53ae16f0a8f0ceda653a6186ea8ed96286551f14c01f1</guid>
+<title>30% Off Canon Promo Codes | January 2026</title>
+<link>https://www.wired.com/story/canon-promo-code</link>
+<guid isPermaLink="false">b7b297c4c57110a535ebb7e21ce3aa1ad5547e25ec9499eef52e4ec8f670dea2</guid>
 <source>Wired</source>
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.</description>
-<enclosure url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg" medium="image"/>
-</item>
-<item>
-<title>Top Home Depot Promo Codes: 30% Off in January 2027</title>
-<link>https://www.wired.com/story/home-depot-promo-code</link>
-<guid isPermaLink="false">194487bd0d2583291cef395302bd20699a61ec10fde045728e85ee48c842cdb5</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.</description>
-<enclosure url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png" medium="image"/>
-</item>
-<item>
-<title>TurboTax Full Service Coupons This January 2027</title>
-<link>https://www.wired.com/story/turbotax-coupon</link>
-<guid isPermaLink="false">80d04aa731f128bbf642a31f154ec69591d7abc25cd478a59b0982e21d21eb43</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.</description>
-<enclosure url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg" medium="image"/>
-</item>
-<item>
-<title>Disney Plus Discount Codes: 52% Off January 2027</title>
-<link>https://www.wired.com/story/disney-plus-discounts</link>
-<guid isPermaLink="false">67fb0b1c6bb330f792063948f727d159439722426ed98d8513dbdb11e57b97c4</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</description>
-<enclosure url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg" medium="image"/>
-</item>
-<item>
-<title>Squarespace Promo Codes: 20% Off in January 2027</title>
-<link>https://www.wired.com/story/squarespace-promo-code</link>
-<guid isPermaLink="false">55256078d050194f83531e6f3a6edf20b6885f87f579f1157a1880e62ae4a802</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Get 20% off your next website, 10% off with an exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.</description>
-<enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
-</item>
-<item>
-<title>Whoop Promo Codes: 20% Off This January 2027</title>
-<link>https://www.wired.com/story/whoop-promo-code</link>
-<guid isPermaLink="false">7c04637af369d539c1abe707bdc74904b614218285b3ed90dd35c575f2c93897</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
-<description>Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.</description>
+<description>Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this January 2027.</description>
 <enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
 </item>
@@ -458,6 +500,28 @@
 <category>technology</category>
 <pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
 <description>Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.</description>
+<enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
+</item>
+<item>
+<title>Squarespace Promo Codes: 20% Off in January 2027</title>
+<link>https://www.wired.com/story/squarespace-promo-code</link>
+<guid isPermaLink="false">55256078d050194f83531e6f3a6edf20b6885f87f579f1157a1880e62ae4a802</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Get 20% off your next website, 10% off with an exclusive Squarespace discount code, 50% off plans, and more top coupons from WIRED.</description>
+<enclosure url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg" medium="image"/>
+</item>
+<item>
+<title>Whoop Promo Codes: 20% Off This January 2027</title>
+<link>https://www.wired.com/story/whoop-promo-code</link>
+<guid isPermaLink="false">7c04637af369d539c1abe707bdc74904b614218285b3ed90dd35c575f2c93897</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Fri, 01 Jan 2027 06:00:00 +0000</pubDate>
+<description>Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.</description>
 <enclosure url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg" medium="image"/>
 </item>
@@ -937,17 +1001,6 @@
 <media:content url="https://www.engadget.com/img/gallery/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/l-intro-1798717002.jpg" medium="image"/>
 </item>
 <item>
-<title>Best Air Purifier of 2027: Tested Picks for Every Room</title>
-<link>https://www.wired.com/story/best-air-purifiers</link>
-<guid isPermaLink="false">8553fff8ce27430268143d17f23c6a0fe61572c5193af6ab7bac673402ad0553</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Thu, 31 Dec 2026 11:30:00 +0000</pubDate>
-<description>Protect your home against allergens and more with the best air purifiers, tested firsthand.</description>
-<enclosure url="https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg" medium="image"/>
-</item>
-<item>
 <title>Razer Basilisk V4 Pro Review: Excellent for Work and Play</title>
 <link>https://www.wired.com/review/razer-basilisk-v4-pro</link>
 <guid isPermaLink="false">2f2c6ce4a47aa89172aa60614698d7926d3c369c70e98e2df8da38023c21cbdc</guid>
@@ -957,6 +1010,17 @@
 <description>Ultra-light mice are great for gaming, but a more well-rounded mouse like the Razer Basilisk V4 Pro is as good for work as it is for play.</description>
 <enclosure url="https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2b36ee05bc92cfa15a6c02/master/pass/DSCF6535.JPG" medium="image"/>
+</item>
+<item>
+<title>Best Air Purifier of 2027: Tested Picks for Every Room</title>
+<link>https://www.wired.com/story/best-air-purifiers</link>
+<guid isPermaLink="false">8553fff8ce27430268143d17f23c6a0fe61572c5193af6ab7bac673402ad0553</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Thu, 31 Dec 2026 11:30:00 +0000</pubDate>
+<description>Protect your home against allergens and more with the best air purifiers, tested firsthand.</description>
+<enclosure url="https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b29cd9c25bcb3bf15035345/master/pass/I-Filled-a-Tent-With-Smoke-to-Find-the-Best-Air-Purifiers.jpg" medium="image"/>
 </item>
 <item>
 <title>Sennheiser Momentum True Wireless 5 Review: Fit and Finish</title>
@@ -1166,17 +1230,6 @@
 <media:content url="https://www.engadget.com/img/gallery/the-tvs-from-ces-2027-that-have-been-announced-so-far/l-intro-1798671080.jpg" medium="image"/>
 </item>
 <item>
-<title>The EPA won’t pull the plug on its online archive just yet</title>
-<link>https://www.theverge.com/policy/1063798/epa-web-archive-delay</link>
-<guid isPermaLink="false">e681fa02979704aeb607b7484413ebc1f347b37d9bf83d10e0ddc828f47ab0e5</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 22:59:07 +0000</pubDate>
-<description>After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
-</item>
-<item>
 <title>Where iMessage stands as the NSA pushes for post-quantum encryption</title>
 <link>https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning</link>
 <guid isPermaLink="false">c3746661e15be10412b97e2cd0abf08c69c259b05bbd28d5c1627fadf17448bf</guid>
@@ -1292,17 +1345,6 @@
 <description>Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2025/06/apple-wallet-app-ios-26.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2025/06/apple-wallet-app-ios-26.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
-</item>
-<item>
-<title>Trump signs ban on prediction market gambling involving war and death</title>
-<link>https://www.theverge.com/news/1063637/death-bets-prediction-market-law</link>
-<guid isPermaLink="false">222bf6488e27452ecea41acee8fdf330d5eed2dbcaa6d8d2e55ceb59a20bdf85</guid>
-<source>The Verge</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 18:25:25 +0000</pubDate>
-<description>On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]</description>
-<enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/jpeg"/>
-<media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image"/>
 </item>
 <item>
 <title>Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?</title>
@@ -1529,17 +1571,6 @@
 <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/08/PDP-AF105-Carousel-07-1152x648.webp" medium="image"/>
 </item>
 <item>
-<title>Grado GW200 review: Open-back sound that sizzles, with the usual caveats</title>
-<link>https://www.engadget.com/2359214/grado-gw200-review</link>
-<guid isPermaLink="false">0a2624ab2894024f9218547d95c0452d1944407db74ba2b949dd3c47b7de6640</guid>
-<source>Engadget</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 13:00:00 +0000</pubDate>
-<description>The GW200's open-back design delivers a rare "in the room" feel without wires, as long as you don't mind everyone else hearing it too.</description>
-<enclosure url="https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg" type="image/jpeg"/>
-<media:content url="https://www.engadget.com/img/gallery/grado-gw200-review-open-back-sound-that-sizzles-with-the-usual-caveats/l-intro-1798569739.jpg" medium="image"/>
-</item>
-<item>
 <title>26-year-old Linux glibc flaw gives hackers root on most distros</title>
 <link>https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros</link>
 <guid isPermaLink="false">1ce9c63233bb0ebaa7f1091cb046e269ba27ceef5a9c2bf73e4e21abe0572694</guid>
@@ -1604,17 +1635,6 @@
 <media:content url="https://media.wired.com/photos/6b29e30e95eb42a0adae45fc/master/pass/Do-You-Need-a-Pet-Hair-Vacuum-.jpg" medium="image"/>
 </item>
 <item>
-<title>AI Agents Are Destroying Online Privacy in Entirely New Ways</title>
-<link>https://www.wired.com/story/expired-tired-wired-ai-agents-privacy</link>
-<guid isPermaLink="false">53c01cd0dc2baef2497f1816cc6ab3a352e8fbd24b17f7d27246ab7fadd137be</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
-<description>If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.</description>
-<enclosure url="https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif" medium="image"/>
-</item>
-<item>
 <title>Focal Diva Mezza Utopia Review: A Class of One</title>
 <link>https://www.wired.com/review/focal-diva-mezza-utopia</link>
 <guid isPermaLink="false">95d7298a51e52ba61d96b65b4f85fbc076d89cc681c601b9b9e1726bc31672dd</guid>
@@ -1624,6 +1644,17 @@
 <description>The Focal Diva Mezza Utopia might be the best all-in-one speakers I’ve ever tested, and that’s saying a lot.</description>
 <enclosure url="https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b2b2bfd5673e6d9cb0c0869/master/pass/Review--Focal-Diva-Mezza-Utopia.jpg" medium="image"/>
+</item>
+<item>
+<title>AI Agents Are Destroying Online Privacy in Entirely New Ways</title>
+<link>https://www.wired.com/story/expired-tired-wired-ai-agents-privacy</link>
+<guid isPermaLink="false">53c01cd0dc2baef2497f1816cc6ab3a352e8fbd24b17f7d27246ab7fadd137be</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Wed, 30 Dec 2026 11:00:00 +0000</pubDate>
+<description>If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.</description>
+<enclosure url="https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif" medium="image"/>
 </item>
 <item>
 <title>The Year That MAHA Crashed and Burned</title>
@@ -1949,15 +1980,6 @@
 <description>Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.</description>
 </item>
 <item>
-<title>The 18 top logistics and industrial startups from Disrupt Startup Battlefield</title>
-<link>https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield</link>
-<guid isPermaLink="false">e35dad2579907501186e88ebd6846c1eb82f53665b41f05dcc9be09c26aa2ee9</guid>
-<source>TechCrunch</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
-<description>Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.</description>
-</item>
-<item>
 <title>New details arrive for iPhone 20 Pro, iPhone Air 2, and more</title>
 <link>https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more</link>
 <guid isPermaLink="false">352c862b0e51e9d468c44f750ad9a92a787e2ad07abdb68e656bdb167f97fafa</guid>
@@ -2101,17 +2123,6 @@
 <media:content url="https://media.wired.com/photos/6b2991f07b6c2fec667f8ed9/master/pass/260301_FW26_IceClimb_LukaLindic_Slovenia_MarkoPrezelj_DSCF1694_shrp.jpg" medium="image"/>
 </item>
 <item>
-<title>Getting Government Contracts Is the New Government Efficiency</title>
-<link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts</link>
-<guid isPermaLink="false">5f9e8e1e7e99b9cf5f78afbe2a4205db0b8bc8090232c2bd25e7b835d6deb308</guid>
-<source>Wired</source>
-<category>technology</category>
-<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
-<description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
-<enclosure url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" type="image/jpeg"/>
-<media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
-</item>
-<item>
 <title>Get Ready for AI in Your Brain</title>
 <link>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai</link>
 <guid isPermaLink="false">af09fbd2c364816bbb16591ced7ae193b3b5ae8a73cfa59ace9db8401b9988c7</guid>
@@ -2121,6 +2132,17 @@
 <description>AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.</description>
 <enclosure url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" type="image/jpeg"/>
 <media:content url="https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg" medium="image"/>
+</item>
+<item>
+<title>Getting Government Contracts Is the New Government Efficiency</title>
+<link>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts</link>
+<guid isPermaLink="false">5f9e8e1e7e99b9cf5f78afbe2a4205db0b8bc8090232c2bd25e7b835d6deb308</guid>
+<source>Wired</source>
+<category>technology</category>
+<pubDate>Tue, 29 Dec 2026 11:00:00 +0000</pubDate>
+<description>More than a year after the so-called Department of Government Efficiency tried to cut US spending by eliminating contracts, its architects are looking to be government contractors themselves.</description>
+<enclosure url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" type="image/jpeg"/>
+<media:content url="https://media.wired.com/photos/6b1c901b7bb089146df349c7/master/pass/politics_government_contracts_efficiency.jpg" medium="image"/>
 </item>
 <item>
 <title>Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins</title>
@@ -2495,17 +2517,6 @@
 <description>AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the last couple of weeks. Here are a few of my top tips and tricks for new AirPods Pro and AirPods 5 users. more…</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-vs-airpods-pro-holiday.jpg.webp?w=1600" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-vs-airpods-pro-holiday.jpg.webp?w=1600" medium="image"/>
-</item>
-<item>
-<title>Pigeons in mo-cap gear show how attention spreads predator alerts</title>
-<link>https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts</link>
-<guid isPermaLink="false">2e125ccb62e6ad8665c9ba122500ed69dbb464fc5901423aae7379af0732a169</guid>
-<source>Ars Technica</source>
-<category>technology</category>
-<pubDate>Mon, 28 Dec 2026 14:00:34 +0000</pubDate>
-<description>Awareness of predators seems to spread like a contagion through gaze networks.</description>
-<enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg" type="image/jpeg"/>
-<media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg" medium="image"/>
 </item>
 <item>
 <title>iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro</title>
@@ -3056,16 +3067,5 @@
 <description>9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform . Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated Hardening &amp; Compliance, Next Generation EDR, AI-powered Zero Trust, and exclusive Privilege Management with the most powerful and modern Apple MDM on the market. The result is a totally automated Apple Unified Platform currently trusted by over 45,000 organizations to make millions of Apple devices work-ready with no effort and at an affordable cost. Request your EXTENDED TRIAL today and understand why Mosyle is everything you need to work with Apple . In this second half of my conversation with Stuart Ashenbrenner , we talk about getting started in macOS security, including what Stuart would learn in his first 90 days if he were starting over, how to practice on real malware samples safely</description>
 <enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500" type="image/jpeg"/>
 <media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500" medium="image"/>
-</item>
-<item>
-<title>iPhone 20 Pro: Three new features coming next year</title>
-<link>https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year</link>
-<guid isPermaLink="false">889fc5f0c9c3a4ed1ba32fca463ee2ab1cbe807b52b11a7637f2a92f4ba0b531</guid>
-<source>9to5Mac</source>
-<category>technology</category>
-<pubDate>Wed, 23 Dec 2026 15:19:29 +0000</pubDate>
-<description>Apple has a big iPhone update reportedly coming next year for the product’s 20th anniversary. Here are three rumored features of the ‘iPhone 20 Pro.’ more…</description>
-<enclosure url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/jpeg"/>
-<media:content url="https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image"/>
 </item>
 </channel></rss>
