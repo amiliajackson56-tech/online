@@ -4,6 +4,17 @@
 <link>https://example.com/</link>
 <description>Aggregated headlines linking to original publishers</description>
 <item>
+<title>APOD: 2027 January 2 – Galaxies in Space</title>
+<link>https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space</link>
+<guid isPermaLink="false">9ac45e5e2f28525dba270a29556f20088b5c512e04310efd128eeba587fe944d</guid>
+<source>NASA Breaking News</source>
+<category>science</category>
+<pubDate>Sat, 02 Jan 2027 05:05:00 +0000</pubDate>
+<description>APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]</description>
+<enclosure url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&amp;h=2731&amp;fit=clip" type="image/jpeg"/>
+<media:content url="https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&amp;h=2731&amp;fit=clip" medium="image"/>
+</item>
+<item>
 <title>A natural molecule could help you lose weight without losing the joy of eating</title>
 <link>https://www.sciencedaily.com/releases/2026/12/261218221253.htm</link>
 <guid isPermaLink="false">a98c7c37de4731f53318cd5733129175de31b484c21b88082128201b74fddd6a</guid>
@@ -173,17 +184,6 @@
 <description>Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]</description>
 <enclosure url="https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" type="image/jpeg"/>
 <media:content url="https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint" medium="image"/>
-</item>
-<item>
-<title>TB 26-11: Woven Fabric for Use in a High Oxygen Environment</title>
-<link>https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment</link>
-<guid isPermaLink="false">7740538aa82959d0082e380fa50c3d33f80ffea2c87cdc37a7d983207f0e9bf2</guid>
-<source>NASA Breaking News</source>
-<category>science</category>
-<pubDate>Wed, 30 Dec 2026 19:07:59 +0000</pubDate>
-<description>For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]</description>
-<enclosure url="https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490" type="image/jpeg"/>
-<media:content url="https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490" medium="image"/>
 </item>
 <item>
 <title>The secret to exercise’s brain-protecting power may be hiding in your blood</title>
